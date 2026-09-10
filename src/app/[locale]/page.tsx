@@ -8,6 +8,13 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { WeatherWidget } from "@/components/WeatherWidget";
 import { StructuredData } from "@/components/StructuredData";
 import galleryImagesData from "@/gallery-data.json";
+import {
+  ATTRACTION_FULL_NAME,
+  CITY_NAME,
+  COUNTRY_NAME,
+  STREET_ADDRESS,
+  TELEPHONE,
+} from "@/site-config";
 
 const MAPS_URL = "https://maps.app.goo.gl/5qCYWLKm9uo4G8Jh9";
 
@@ -330,7 +337,8 @@ function Visiting() {
         </ScrollReveal>
         
         <ScrollReveal>
-          <p className="about-text" style={{ whiteSpace: "pre-line", marginBottom: "3rem" }}>{renderText(t.visiting.intro)}</p>
+          <p className="about-text" style={{ whiteSpace: "pre-line", marginBottom: "1.5rem" }}>{renderText(t.visiting.intro)}</p>
+          <p className="disambiguation-note">{t.visiting.disambiguation}</p>
         </ScrollReveal>
 
         <ScrollReveal>
@@ -338,7 +346,7 @@ function Visiting() {
             {cards.map((c, i) => (
               <div className="info-card" key={i}>
                 <div style={{ fontSize: "2rem", marginBottom: "1rem" }}>{c.icon}</div>
-                <div className="info-card-title">{c.title}</div>
+                <h3 className="info-card-title">{c.title}</h3>
                 <div className="info-card-content" style={{ whiteSpace: "pre-line" }}>{renderText(c.content)}</div>
                 <div className="info-card-note">{renderText(c.note)}</div>
               </div>
@@ -348,7 +356,7 @@ function Visiting() {
 
         <ScrollReveal>
           <div className="bring-section" style={{ marginTop: "3rem" }}>
-            <div className="bring-title">{t.visiting.tips.title}</div>
+            <h3 className="bring-title">{t.visiting.tips.title}</h3>
             <ul className="bring-list">
               {t.visiting.tips.items.map((item: string, i: number) => (
                 <li key={i}>{item}</li>
@@ -406,7 +414,7 @@ function Transportation() {
                 style={{ cursor: "default" }}
               >
                 <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
-                  <span style={{ color: "var(--color-deep)", fontWeight: 600 }}>{sec.title}</span>
+                  <h3 style={{ color: "var(--color-deep)", fontWeight: 600, margin: 0, fontSize: "1rem" }}>{sec.title}</h3>
                 </div>
               </div>
               <div className="faq-answer">
@@ -642,11 +650,12 @@ function FAQ() {
           <div className="faq-list">
             {faqItems.map((item: { question: string; answer: string }, i: number) => (
               <div className={`faq-item ${expandedIndex === i ? "expanded" : ""}`} key={i}>
-                <button
-                  className="faq-question"
-                  onClick={() => setExpandedIndex(expandedIndex === i ? null : i)}
-                >
-                  <span style={{ color: "var(--color-deep)", fontWeight: 600 }}>{item.question}</span>
+                <h3 style={{ margin: 0 }}>
+                  <button
+                    className="faq-question"
+                    onClick={() => setExpandedIndex(expandedIndex === i ? null : i)}
+                  >
+                    <span style={{ color: "var(--color-deep)", fontWeight: 600 }}>{item.question}</span>
                   <svg
                     width="24"
                     height="24"
@@ -658,7 +667,8 @@ function FAQ() {
                   >
                     <path d="M6 9l6 6 6-6" />
                   </svg>
-                </button>
+                  </button>
+                </h3>
                 {expandedIndex === i && (
                   <div className="faq-answer">
                     {item.answer.split("\n\n").map((paragraph: string, j: number) => (
@@ -727,6 +737,13 @@ function Footer() {
           ))}
         </div>
       </div>
+      <address className="footer-nap">
+        <span className="footer-nap-name">{ATTRACTION_FULL_NAME}</span>
+        <span>
+          {STREET_ADDRESS}, {CITY_NAME}, {COUNTRY_NAME}
+        </span>
+        <a href={`tel:${TELEPHONE}`}>{TELEPHONE}</a>
+      </address>
       <div className="footer-legal" style={{ maxWidth: "1100px", margin: "0 auto", padding: "1rem 2rem 0", textAlign: "center" }}>
         <Link href="/privacy" style={{ color: "rgba(255,255,255,0.5)", textDecoration: "none", fontSize: "0.8rem", marginRight: "1.5rem" }}>
           Privacy Policy

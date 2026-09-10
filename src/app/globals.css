@@ -1141,3 +1141,41 @@ body {
     padding: 1.25rem;
   }
 }
+
+/* 实体消歧提示：强调这是玻利维亚拉巴斯的月亮谷，而非智利/阿根廷同名景点 */
+.disambiguation-note {
+  max-width: 720px;
+  margin: 0 0 2.5rem;
+  padding: 0.9rem 1.2rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-earth);
+  background: rgba(212, 165, 116, 0.14);
+  border-left: 3px solid var(--color-gold);
+  border-radius: 2px;
+}
+
+/* Footer NAP：与 Google 商家资料保持一致的名称 / 地址 / 电话 */
+.footer-nap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 2rem;
+  font-style: normal;
+  font-size: 0.9rem;
+  color: inherit;
+  opacity: 0.75;
+}
+.footer-nap-name {
+  color: var(--color-gold);
+  font-weight: 600;
+  opacity: 1;
+}
+.footer-nap a {
+  color: inherit;
+  text-decoration: none;
+}
+.footer-nap a:hover {
+  color: var(--color-gold);
+}

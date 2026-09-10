@@ -24,10 +24,29 @@ export function generateSchema(locale: string) {
       {
         "@type": ["TouristAttraction", "Place"],
         "name": name,
-        "alternateName": ["Valle de la Luna", "Moon Valley", "月亮谷", "Killa Llaqta"],
+        "alternateName": [
+          "Valle de la Luna",
+          "Parque Valle de la Luna",
+          "El Valle de la Luna en La Paz",
+          "Valle de la Luna La Paz",
+          "Moon Valley",
+          "Moon Valley La Paz",
+          "月亮谷",
+          "拉巴斯月亮谷",
+          "Killa Llaqta"
+        ],
         "description": description,
         "url": localUrl,
         "image": `${baseUrl}/gallery/valle-de-la-luna (1).jpg`,
+        "@id": `${localUrl}#touristattraction`,
+        "telephone": "+59178937547",
+        "hasMap": "https://maps.app.goo.gl/5qCYWLKm9uo4G8Jh9",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.4",
+          "reviewCount": "6330",
+          "bestRating": "5"
+        },
         
         // 精确地理坐标（拉巴斯月亮谷）
         "geo": {

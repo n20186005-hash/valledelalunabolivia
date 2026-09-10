@@ -12,7 +12,7 @@ export type Translations = {
   architecture: { title: string; intro: string; specs: { structure: { title: string; content: string }; design: { title: string; content: string }; optics: { title: string; content: string } }; plaque: { title: string; items: { label: string; value: string }[] } };
   monuments: { title: string; intro: string; items: { name: string; description: string }[] };
   contrast: { title: string; intro: string; before: string; after: string };
-  visiting: { title: string; intro: string; hours: { title: string; content: string; note: string }; price: { title: string; content: string; note: string }; duration: { title: string; content: string; note: string }; tips: { title: string; items: string[] } };
+  visiting: { title: string; intro: string; disambiguation: string; hours: { title: string; content: string; note: string }; price: { title: string; content: string; note: string }; duration: { title: string; content: string; note: string }; tips: { title: string; items: string[] } };
   transportation: { title: string; airport: { title: string; content: string; options: TransportOption[] }; publicTransport?: { title: string; content: string; options: { name: string; description: string; steps: string[] }[] }; cycling?: { title: string; content: string }; localTransport?: { title: string; description?: string; content?: string; steps?: string[] }; city: { title: string; content: string; steps: string[] }; tips: { title: string; items: string[] } };
   gallery: { title: string; viewMore: string };
   reviews: { title: string; subtitle: string; viewMore: string; nearbyTitle: string; nearbyIntro: string; nearbyItems: { name: string; description: string }[] };
@@ -24,7 +24,7 @@ export type Translations = {
 export const translations: Record<Locale, Translations> = {
   zh: {
     nav: { history: "地质历史", architecture: "地貌特色", monuments: "地质奇观", visiting: "游览信息", transportation: "交通指南", gallery: "照片集锦", reviews: "游客评价", faq: "常见问题", location: "地图位置" },
-    hero: { tags: ["自然奇观", "地质公园", "拉巴斯必游"], tagline: "玻利维亚 · 拉巴斯", title: "Valle de la Luna", subtitle: "月亮谷 · 月球地表 · 独特地质奇观", cta: "探索月亮谷" },
+    hero: { tags: ["自然奇观", "地质公园", "拉巴斯必游"], tagline: "玻利维亚 · 拉巴斯", title: "月亮谷 · 玻利维亚拉巴斯", subtitle: "月球地表 · 独特地质奇观 · 高原地貌", cta: "探索月亮谷" },
     rating: { reviews: "条评价", source: "Google 评论" },
     history: {
       title: "地质历史与形成",
@@ -71,6 +71,7 @@ export const translations: Record<Locale, Translations> = {
     visiting: {
       title: "实用游览指南",
       intro: "月亮谷是探索拉巴斯自然风光的理想去处。为了获得最佳体验，请参考以下实用信息。",
+      disambiguation: "⚠️ 注意区分：这里是玻利维亚拉巴斯的月亮谷（Valle de la Luna，位于 Mallasa 区），不是智利阿塔卡马沙漠的月亮谷。两者相距上千公里，是完全不同的两个景点。搜索时请认准 “La Paz, Bolivia”。",
       hours: { title: "开放时间", content: "09:00 - 17:00（每天）", note: "建议日落前 2 小时到达，可欣赏最佳光线。" },
       price: { title: "门票信息", content: "外国人：15 玻利维亚诺 | 本国公民：3 玻利维亚诺", note: "价格可能会有变动，建议现场确认。差异化定价体现对本地社区的支持。" },
       duration: { title: "游览路线与时长", content: "短线（Punto del Diablo / 恶魔角）：约 15 分钟，适合体力有限的游客，可俯瞰全景。\n长线：约 45 分钟，深入峡谷内部，可近距离穿梭在迷宫般的尖塔中。", note: "两条路线均可欣赏到月亮谷的精华部分，请根据自身体力选择。" },
@@ -144,7 +145,7 @@ export const translations: Record<Locale, Translations> = {
   },
   en: {
     nav: { history: "Geology", architecture: "Features", monuments: "Formations", visiting: "Visit Info", transportation: "Transportation", gallery: "Gallery", reviews: "Reviews", faq: "FAQ", location: "Location" },
-    hero: { tags: ["Natural Wonder", "Geological Park", "La Paz Must-See"], tagline: "Bolivia · La Paz", title: "Valle de la Luna", subtitle: "Moon Valley · Lunar Landscape · Unique Geological Wonder", cta: "Explore the Valley" },
+    hero: { tags: ["Natural Wonder", "Geological Park", "La Paz Must-See"], tagline: "Bolivia · La Paz", title: "Valle de la Luna in La Paz, Bolivia", subtitle: "Moon Valley · Lunar Landscape · Unique Geological Wonder", cta: "Explore the Valley" },
     rating: { reviews: "reviews", source: "Google Reviews" },
     history: {
       title: "Geological History & Formation",
@@ -191,6 +192,7 @@ export const translations: Record<Locale, Translations> = {
     visiting: {
       title: "Plan Your Visit",
       intro: "Valle de la Luna is an ideal destination for exploring La Paz's natural scenery. For the best experience, please refer to the following practical information.",
+      disambiguation: "⚠️ Not to be confused: this is Valle de la Luna in La Paz, Bolivia (Mallasa district), not the Valle de la Luna in the Atacama Desert, Chile. They are over 1,000 km apart and are two completely different places. When searching, look for “La Paz, Bolivia”.",
       hours: { title: "Opening Hours", content: "09:00 - 17:00 (Daily)", note: "Arrive 2 hours before sunset for the best light." },
       price: { title: "Entrance Fee", content: "Foreigners: 15 Bolivianos | Bolivian Citizens: 3 Bolivianos", note: "Prices may vary; please confirm on-site. Differentiated pricing reflects support for the local community." },
       duration: { title: "Trails & Suggested Duration", content: "**Short Trail** (Punto del Diablo / Devil's Horn): ~15 minutes, suitable for visitors with limited mobility, offers panoramic views.\n**Long Trail**: ~45 minutes, goes deep into the canyon, allowing close exploration among labyrinthine spires.", note: "Both trails offer highlights of Moon Valley. Please choose according to your physical condition." },
@@ -264,7 +266,7 @@ export const translations: Record<Locale, Translations> = {
   },
   es: {
     nav: { history: "Geología", architecture: "Características", monuments: "Formaciones", visiting: "Información", transportation: "Transporte", gallery: "Galería", reviews: "Reseñas", faq: "FAQ", location: "Ubicación" },
-    hero: { tags: ["Maravilla Natural", "Parque Geológico", "Imperdible en La Paz"], tagline: "Bolivia · La Paz", title: "Valle de la Luna", subtitle: "Valle de la Luna · Paisaje Lunar · Maravilla Geológica", cta: "Explorar" },
+    hero: { tags: ["Maravilla Natural", "Parque Geológico", "Imperdible en La Paz"], tagline: "Bolivia · La Paz", title: "Valle de la Luna en La Paz, Bolivia", subtitle: "Paisaje Lunar · Formaciones de arcilla · Maravilla Geológica", cta: "Explorar" },
     rating: { reviews: "reseñas", source: "Google Reseñas" },
     history: {
       title: "Historia Geológica y Formación",
@@ -311,6 +313,7 @@ export const translations: Record<Locale, Translations> = {
     visiting: {
       title: "Planifica Tu Visita",
       intro: "El Valle de la Luna es un destino ideal para explorar el paisaje natural de La Paz. Para obtener la mejor experiencia, consulte la siguiente información práctica.",
+      disambiguation: "⚠️ No confundir: este es el Valle de la Luna de La Paz, Bolivia (zona de Mallasa), no el Valle de la Luna del desierto de Atacama, Chile. Están a más de 1.000 km y son dos lugares totalmente distintos. Al buscar, fíjate en “La Paz, Bolivia”.",
       hours: { title: "Horario de Apertura", content: "09:00 - 17:00 (Todos los días)", note: "Llegue 2 horas antes del atardecer para la mejor luz." },
       price: { title: "Entrada", content: "Extranjeros: 15 Bolivianos | Ciudadanos Bolivianos: 3 Bolivianos", note: "Los precios pueden variar; confirme en el lugar. La fijación de precios diferenciada refleja el apoyo a la comunidad local." },
       duration: { title: "Senderos y Duración Sugerida", content: "**Sendero Corto** (Punto del Diablo / Cuerno del Diablo): ~15 minutos, adecuado para visitantes con movilidad limitada, ofrece vistas panorámicas.\n**Sendero Largo**: ~45 minutos, se adentra en el cañón, permitiendo la exploración cercana entre agujas laberínticas.", note: "Ambos senderos ofrecen los aspectos más destacados del Valle de la Luna. Por favor, elija según su condición física." },
@@ -384,7 +387,7 @@ export const translations: Record<Locale, Translations> = {
   },
   qu: {
     nav: { history: "Ñawpaq", architecture: "Ruwasqa", monuments: "Rikuykuna", visiting: "Puriy", transportation: "Chaykamuy", gallery: "Rikuy", reviews: "Niykuna", faq: "Tapuykuna", location: "Maypi" },
-    hero: { tags: ["Natural", "Geológico", "La Paz"], tagline: "Bolivia · La Paz", title: "Valle de la Luna", subtitle: "Killa Llaqta · Lunar Landscape · Geológico", cta: "Rikuy" },
+    hero: { tags: ["Natural", "Geológico", "La Paz"], tagline: "Bolivia · La Paz", title: "Valle de la Luna, La Paz, Bolivia", subtitle: "Killa Llaqta · Lunar Landscape · Geológico", cta: "Rikuy" },
     rating: { reviews: "niykuna", source: "Google niykuna" },
     history: {
       title: "Ñawpaq Kawsay",
@@ -429,6 +432,7 @@ export const translations: Record<Locale, Translations> = {
     visiting: {
       title: "Puriy",
       intro: "Valle de la Luna purinapaq allin.",
+      disambiguation: "⚠️ Ama pantaychu: kayqa Valle de la Luna, La Paz, Bolivia (Mallasa). Manam Atacama, Chile vallechu. La Paz, Bolivia nisqata maskay.",
       hours: { title: "Punchaw", content: "09:00 - 17:00", note: "Sunset before 2 hours." },
       price: { title: "Qullqi", content: "Foreigners: 15 Bs | Bolivians: 3 Bs", note: "Different price." },
       duration: { title: "Hayk'aq", content: "Short trail: 15 min. Long trail: 45 min.", note: "Short: panoramic. Long: deep canyon." },

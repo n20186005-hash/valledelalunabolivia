@@ -45,17 +45,30 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const hreflangs = getHreflangAlternates(baseUrl);
+
+  // TDK：标题与描述必须明确 "La Paz, Bolivia"，以区别于智利阿塔卡马 / 阿根廷的同名月亮谷
+  const seoTitle =
+    locale === "es"
+      ? "Valle de la Luna La Paz, Bolivia | Horarios, Entradas y Cómo Llegar"
+      : locale === "zh"
+      ? "月亮谷（玻利维亚拉巴斯）| 开放时间、门票价格与交通指南"
+      : locale === "qu"
+      ? "Valle de la Luna La Paz, Bolivia | Horario, Entradas"
+      : "Valle de la Luna La Paz, Bolivia | Hours, Tickets and How to Get There";
+
+  const seoDescription =
+    locale === "es"
+      ? "Guía del Valle de la Luna en La Paz, Bolivia: horarios, precios de entradas, cómo llegar y consejos para tu visita al parque geológico de Mallasa."
+      : locale === "zh"
+      ? "玻利维亚拉巴斯月亮谷游玩指南：开放时间、门票价格、交通方式与游览贴士。注意这是拉巴斯的月亮谷，不是智利阿塔卡马的那个。"
+      : locale === "qu"
+      ? "Valle de la Luna, La Paz, Bolivia. Horario, entradas, imaynata chayamuy."
+      : "Guide to Valle de la Luna in La Paz, Bolivia: opening hours, entrance fees, how to get there and tips for your visit.";
+
   return {
     metadataBase: new URL(baseUrl),
     title: {
-      default:
-        locale === "es"
-          ? "Valle de la Luna — La Paz, Bolivia"
-          : locale === "zh"
-          ? "月亮谷 — 玻利维亚拉巴斯"
-          : locale === "qu"
-          ? "Killa Llaqta — La Paz, Bolivia"
-          : "Valle de la Luna — La Paz, Bolivia",
+      default: seoTitle,
       template:
         locale === "es"
           ? "%s | Valle de la Luna"
@@ -65,22 +78,23 @@ export async function generateMetadata({
           ? "%s | Killa Llaqta"
           : "%s | Valle de la Luna",
     },
-    description:
-      locale === "es"
-        ? "Guía de viaje al Valle de la Luna en La Paz, Bolivia. Paisaje lunar único con formaciones rocosas impresionantes."
-        : locale === "zh"
-        ? "月亮谷旅行指南——探索玻利维亚拉巴斯的独特月球地貌，欣赏令人叹为观止的岩石景观。"
-        : locale === "qu"
-        ? "Valle de la Luna rikuy, La Paz, Bolivia. Unique lunar landscape."
-        : "A travel guide to Valle de la Luna in La Paz, Bolivia. Unique moon-like landscape with breathtaking rock formations.",
+    description: seoDescription,
     keywords: [
       "Valle de la Luna",
+      "Valle de la Luna La Paz",
+      "Valle de la Luna Bolivia",
+      "parque de la luna",
+      "valle de la luna horario",
+      "valle de la luna entradas",
+      "cómo llegar a valle de la luna",
       "Moon Valley",
+      "Moon Valley La Paz Bolivia",
       "La Paz tourism",
       "Bolivia tourism",
       "Geological park",
       "La Paz attractions",
       "月亮谷",
+      "拉巴斯月亮谷",
       "拉巴斯旅游",
     ],
     authors: [{ name: "Valle de la Luna Travel Guide" }],
@@ -100,22 +114,8 @@ export async function generateMetadata({
           (l) => l !== (localeConfig[locale]?.ogLocale || "es_BO")
         ),
       url: `${baseUrl}/${locale}`,
-      title:
-        locale === "es"
-          ? "Valle de la Luna — La Paz, Bolivia"
-          : locale === "zh"
-          ? "月亮谷 — 玻利维亚拉巴斯"
-          : locale === "qu"
-          ? "Killa Llaqta — La Paz, Bolivia"
-          : "Valle de la Luna — La Paz, Bolivia",
-      description:
-        locale === "es"
-          ? "Guía de viaje al Valle de la Luna en La Paz, Bolivia. Paisaje lunar único."
-          : locale === "zh"
-          ? "月亮谷旅行指南——探索玻利维亚拉巴斯的月球地貌。"
-          : locale === "qu"
-          ? "Valle de la Luna rikuy, La Paz."
-          : "A travel guide to Valle de la Luna in La Paz, Bolivia.",
+      title: seoTitle,
+      description: seoDescription,
       siteName:
         locale === "es"
           ? "Valle de la Luna Guía de Viaje"
@@ -142,22 +142,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title:
-        locale === "es"
-          ? "Valle de la Luna — La Paz, Bolivia"
-          : locale === "zh"
-          ? "月亮谷 — 玻利维亚拉巴斯"
-          : locale === "qu"
-          ? "Killa Llaqta — La Paz, Bolivia"
-          : "Valle de la Luna — La Paz, Bolivia",
-      description:
-        locale === "es"
-          ? "Guía de viaje al Valle de la Luna en La Paz, Bolivia."
-          : locale === "zh"
-          ? "月亮谷旅行指南——探索玻利维亚拉巴斯。"
-          : locale === "qu"
-          ? "Valle de la Luna rikuy, La Paz."
-          : "A travel guide to Valle de la Luna in La Paz, Bolivia.",
+      title: seoTitle,
+      description: seoDescription,
       images: ["/gallery/valle-de-la-luna (1).jpg"],
     },
     robots: {
