@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "valledelalunabolivia",
+  "compatibility_date": "2026-09-10",
+  "observability": {
+    "enabled": true
+  },
+  // 本站是 next.config.ts 中 output: "export" 的纯静态站点，
+  // 因此不使用 OpenNext / SSR Worker，只把构建产物 out/ 作为静态资源部署。
+  // 注意：一旦仓库里存在 wrangler.jsonc，`wrangler deploy` 就不会再自动跑
+  // @opennextjs/cloudflare migrate（那一步会去找 .next/standalone，
+  // 而静态导出根本不生成该目录，这正是之前构建失败的原因）。
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
