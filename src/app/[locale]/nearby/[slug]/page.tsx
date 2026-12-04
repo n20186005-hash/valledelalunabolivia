@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { nearbyEssentials } from "@/i18n/nearby-essentials";
 import { visitorPlan } from "@/i18n/nearby-planning";
 import { detailCopy, operatorFor } from "@/i18n/nearby-operators";
 import { nearbyCopy } from "@/i18n/nearby-copy";
@@ -39,6 +40,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 export default async function NearbyPlace(props: Props) {
   const { locale, place } = await guideParams(props);
   const t = nearbyCopy[locale];
+  const basics = nearbyEssentials(place, locale);
   const name = place.name[locale];
   const description = place.tip[locale];
   const [arrival, advice, framing] = visitorPlan(place, locale);
@@ -53,6 +55,9 @@ export default async function NearbyPlace(props: Props) {
   const map = placeMap(place);
   const source = placeTourism(place);
   const visit = nearbyVisit[place.slug]?.[locale];
+  const hours = visit?.hours ?? basics.hours;
+  const tickets = visit?.tickets ?? basics.tickets;
+  const admissionInfo = !visit?.tickets && basics.linkAdmission ? <a href={source}>{tickets}</a> : tickets;
   const rating = nearbyRatings[place.slug];
   const numberLocale = locale === "qu" ? "es-BO" : locale;
   const reviewCount = { es: "opiniones", en: "reviews", zh: "条评价", qu: "niykuna" };
@@ -61,12 +66,13 @@ export default async function NearbyPlace(props: Props) {
   const url = absoluteUrl(nearbyPath(locale, place.slug));
   const related = nearbyPlaces.filter((other) => other.slug !== place.slug && other.zone === place.zone);
   related.sort((a, b) => Number(b.area === place.area) - Number(a.area === place.area));
-  const questions = [...t.questions, copy.combine, copy.landmark];
+  const questions = [...t.questions, copy.combine, copy.landmark, basics.label("durationQuestion"), basics.label("practicalQuestion"), basics.label("stayQuestion")];
   const answers = [
     address, detail.focus[locale], <>{arrival} <a href={placeDirections(place)}>{copy.directions}</a></>,
-    visit ? `${visit.hours} ${visit.tickets}` : <a href={source}>{t.updates}</a>,
+    <>{hours} {admissionInfo}</>,
     rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>,
     nextLink, <a href={map}>{placeQuery(place)}</a>,
+    basics.time, basics.practice, basics.stay,
   ];
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction",
@@ -78,10 +84,23 @@ export default async function NearbyPlace(props: Props) {
     <Guide locale={locale} slug={place.slug} title={name} description={description}
       heroLinks={<>
         <a href={map}>{copy.map} · {address}</a>
-        {visit && <span>{visit.hours}</span>}
+        <a href="#opening-hours">{hours}</a>
         {rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>}
       </>}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      <section>
+        <h2 className="section-title">{basics.label("explore")}</h2>
+        <p>{description}</p>
+      </section>
+      <section>
+        <h2 className="section-title">{t.plan}</h2>
+        <p>{advice}</p>
+        <p><strong>{basics.label("stop")}</strong> · {basics.time}</p>
+      </section>
+      <section>
+        <h2 className="section-title">{basics.label("see")}</h2>
+        <p>{detail.focus[locale]}</p>
+      </section>
       <section className="nearby-info" aria-labelledby="nearby-management">
         <h2 id="nearby-management" className="section-title">{copy.about} {name}</h2>
         <p><strong>{copy.manager}</strong> · {operator.text}</p>
@@ -91,11 +110,23 @@ export default async function NearbyPlace(props: Props) {
       <section>
         <h2 className="section-title">{t.info}</h2>
         <dl className="nearby-info">
+          <div><dt>{basics.label("type")}</dt><dd>{basics.kind}</dd></div>
+          <div><dt>{basics.label("locality")}</dt><dd>La Paz, Bolivia</dd></div>
           <div><dt>{t.address}</dt><dd>{address}</dd></div>
-          <div><dt>{t.hours}</dt><dd>{visit?.hours || <a href={source}>{t.updates}</a>}</dd></div>
-          <div><dt>{t.tickets}</dt><dd>{visit?.tickets || <a href={source}>{t.ticketUpdates}</a>}</dd></div>
+          <div><dt>{copy.manager}</dt><dd>{visit?.operator ?? operator.text}</dd></div>
+          <div><dt>{basics.label("stop")}</dt><dd>{basics.time}</dd></div>
+          <div><dt>{copy.reviews}</dt><dd><a href={rating?.url || map}>{ratingLabel || t.reviews}</a></dd></div>
         </dl>
         <a href={source}>{t.source}</a>
+      </section>
+      <section id="opening-hours">
+        <h2 className="section-title">{t.hours}</h2>
+        <p>{hours}</p>
+        <a href={source}>{t.source}</a>
+      </section>
+      <section>
+        <h2 className="section-title">{t.tickets}</h2>
+        <p>{admissionInfo}</p>
       </section>
       <section>
         <h2 className="section-title">{t.transport}</h2>
@@ -103,12 +134,13 @@ export default async function NearbyPlace(props: Props) {
         <p><a href={placeDirections(place)}>{copy.directions}</a> · <a href={map}>{copy.map}</a></p>
       </section>
       <section>
-        <h2 className="section-title">{t.plan}</h2>
-        <p>{advice}</p>
-      </section>
-      <section>
         <h2 className="section-title">{copy.highlights}</h2>
+        <h3>{basics.label("history")}</h3>
+        <p>{detail.background[locale]}</p>
+        <h3>{basics.label("form")}</h3>
         <p>{detail.focus[locale]}</p>
+        <h3>{basics.label("experience")}</h3>
+        <p>{description}</p>
       </section>
       <section>
         <h2 className="section-title">{t.route}</h2>
@@ -119,9 +151,17 @@ export default async function NearbyPlace(props: Props) {
         </ol>
       </section>
       <section>
+        <h2 className="section-title">{basics.label("practice")}</h2>
+        <p>{basics.practice}</p>
+      </section>
+      <section>
         <h2 className="section-title">{copy.photo}</h2>
         <p>{framing}</p>
         {photo && <p><a href={photo.source}>{t.photoSource}</a></p>}
+      </section>
+      <section>
+        <h2 className="section-title">{basics.label("stay")}</h2>
+        <p>{basics.stay}</p>
       </section>
       <section>
         <h2 className="section-title">{copy.reviews}</h2>
@@ -132,6 +172,11 @@ export default async function NearbyPlace(props: Props) {
         {questions.map((question, index) => (
           <details key={question}><summary>{question}</summary><p>{answers[index]}</p></details>
         ))}
+      </section>
+      <section>
+        <h2 className="section-title">{basics.label("navigation")}</h2>
+        <address>{address}</address>
+        <p><a href={map}>{copy.map}</a> · <a href={placeDirections(place)}>{copy.directions}</a></p>
       </section>
       {related.length > 0 && <section>
         <h2 className="section-title">{t.related}</h2>

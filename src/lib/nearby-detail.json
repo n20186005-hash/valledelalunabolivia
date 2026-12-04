@@ -34,7 +34,7 @@
     }
   },
   "jardin-japones": {
-    "address": "Avenida Ballivián, Calacoto",
+    "address": "Avenida Ballivián esquina calle 8, Calacoto",
     "manager": "parks",
     "related": "laguna-cota-cota",
     "background": {
@@ -425,7 +425,7 @@
     }
   },
   "museo-metales-preciosos": {
-    "address": "Calle Apolinar Jaén, complejo municipal",
+    "address": "Calle Apolinar Jaén 777",
     "manager": "municipal-museum",
     "related": "museo-instrumentos-musicales",
     "background": {

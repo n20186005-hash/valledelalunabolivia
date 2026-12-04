@@ -54,6 +54,10 @@ export function placeDirections(destination: Place, origin?: Place, walking = fa
 }
 
 export function placeTourism(place: Place) {
+  if (place.slug === "valle-de-las-animas") return "https://lapaz.bo/turismo/sur-valle-de-las-animas/";
+  if (place.slug === "jardin-japones") return "https://lapaz.bo/turismo/sur-jardin-japones/";
+  if (place.slug === "tambo-quirquincho") return "https://lapaz.bo/agendajiwaki/tambo-quirquincho/";
+  if (["museo-litoral", "museo-costumbrista", "museo-metales-preciosos", "casa-murillo"].includes(place.slug)) return "https://lapaz.bo/agendajiwaki/contactos/";
   if (place.slug === "museo-nacional-de-arte") return "https://www.museonacionaldearte.gob.bo/";
   if (place.slug === "mallasa-zoologico") return "https://lapaz.bo/turismo/mallasa-bioparque-vesty-pakos/";
   if (place.slug === "musef") return "https://www.musef.gob.bo/contacto";

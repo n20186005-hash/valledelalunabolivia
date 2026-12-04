@@ -1,9 +1,27 @@
 import type { NearbyLocale } from "./nearby";
 
-type Visit = { hours: string; tickets: string; operator?: string };
+type Visit = { hours: string; tickets?: string; operator?: string };
 type LocalVisit = Record<NearbyLocale, Visit>;
 
 export const nearbyVisit: Partial<Record<string, LocalVisit>> = {
+  "valle-de-las-animas": {
+    es: { hours: "Acceso abierto. Planifica la salida antes de las 16:00.", tickets: "Entrada gratuita." },
+    en: { hours: "Open access. Plan to leave by 16:00.", tickets: "Free admission." },
+    zh: { hours: "对公众开放，建议在 16:00 前离开谷地。", tickets: "免费入场。" },
+    qu: { hours: "Yaykuna kichasqa. 16:00 manaraq kaptin lluqsiy.", tickets: "Qullqinnaq yaykuy." },
+  },
+  "faro-murillo": {
+    es: { hours: "Todos los días 07:00–21:00.", tickets: "Entrada Bs 2." },
+    en: { hours: "Daily 07:00–21:00.", tickets: "Admission Bs 2." },
+    zh: { hours: "每日 07:00–21:00。", tickets: "门票 2 玻利维亚诺。" },
+    qu: { hours: "Sapa punchaw 07:00–21:00.", tickets: "Yaykuna qullqi Bs 2." },
+  },
+  "tambo-quirquincho": {
+    es: { hours: "Mar–vie 09:00–12:30 y 14:30–19:00; sáb 09:00–17:00." },
+    en: { hours: "Tue–Fri 09:00–12:30 and 14:30–19:00; Sat 09:00–17:00." },
+    zh: { hours: "周二至周五 09:00–12:30、14:30–19:00，周六 09:00–17:00。" },
+    qu: { hours: "Atipachawmanta ch'askachawkama 09:00–12:30, 14:30–19:00; k'uychichawpi 09:00–17:00." },
+  },
   musef: {
     es: { hours: "Lun–vie 08:30–16:30; sáb–dom 09:00–13:00", tickets: "Nacionales y residentes Bs 5; extranjeros Bs 35; menores de 18 años gratis.", operator: "Fundación Cultural del Banco Central de Bolivia" },
     en: { hours: "Mon–Fri 08:30–16:30; Sat–Sun 09:00–13:00", tickets: "Bolivian nationals and residents Bs 5; international visitors Bs 35; under 18 free.", operator: "Cultural Foundation of the Central Bank of Bolivia" },
