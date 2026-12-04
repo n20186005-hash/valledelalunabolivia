@@ -1,8 +1,10 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { visitorPlan } from "@/i18n/nearby-planning";
+import { detailCopy, operatorFor } from "@/i18n/nearby-operators";
 import { nearbyCopy } from "@/i18n/nearby-copy";
-import { isNearbyLocale, nearbyAlternates, nearbyPath, nearbyPhotos, nearbyPlaces, nearbyRatings, placeMap, placeTourism } from "@/lib/nearby";
+import { isNearbyLocale, nearbyAlternates, nearbyDetails, nearbyPath, nearbyPhotos, nearbyPlaces, nearbyRatings, placeAddress, placeDirections, placeMap, placeQuery, placeTourism } from "@/lib/nearby";
 import { nearbyVisit } from "@/lib/nearby-visit";
 import { absoluteUrl } from "@/site-config";
 import { Guide, PlaceCards } from "../Guide";
@@ -40,7 +42,14 @@ export default async function NearbyPlace(props: Props) {
   const name = place.name[locale];
   const description = place.tip[locale];
   const [arrival, advice, framing] = visitorPlan(place, locale);
-  const address = `${place.area}, La Paz, Bolivia`;
+  const copy = detailCopy[locale];
+  const detail = nearbyDetails[place.slug];
+  const operator = operatorFor(detail.manager, locale);
+  const nextPlace = nearbyPlaces.find((entry) => entry.slug === detail.related);
+  const onFoot = !["valle-de-las-animas", "muela-del-diablo", "jardin-japones", "killi-killi", "faro-murillo", "mallasa-zoologico"].includes(place.slug);
+  const nextRoute = nextPlace ? placeDirections(nextPlace, place, onFoot) : null;
+  const nextLink = nextPlace && <Link href={nearbyPath(locale, nextPlace.slug)}>{nextPlace.name[locale]}</Link>;
+  const address = placeAddress(place);
   const map = placeMap(place);
   const source = placeTourism(place);
   const visit = nearbyVisit[place.slug]?.[locale];
@@ -52,33 +61,36 @@ export default async function NearbyPlace(props: Props) {
   const url = absoluteUrl(nearbyPath(locale, place.slug));
   const related = nearbyPlaces.filter((other) => other.slug !== place.slug && other.zone === place.zone);
   related.sort((a, b) => Number(b.area === place.area) - Number(a.area === place.area));
+  const questions = [...t.questions, copy.combine, copy.landmark];
   const answers = [
-    address, description, arrival,
-    visit ? `${visit.hours} ${visit.tickets}` : t.updates,
-    <a href={map} key="reviews">{t.reviews}</a>,
+    address, detail.focus[locale], <>{arrival} <a href={placeDirections(place)}>{copy.directions}</a></>,
+    visit ? `${visit.hours} ${visit.tickets}` : <a href={source}>{t.updates}</a>,
+    rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>,
+    nextLink, <a href={map}>{placeQuery(place)}</a>,
   ];
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction",
     name, description, url, hasMap: map,
-    address: { "@type": "PostalAddress", streetAddress: place.area, addressLocality: "La Paz", addressCountry: "BO" },
+    address: { "@type": "PostalAddress", streetAddress: detail.address, addressLocality: "La Paz", addressCountry: "BO" },
     ...(photo ? { image: absoluteUrl(photo.image) } : {}),
   };
   return (
     <Guide locale={locale} slug={place.slug} title={name} description={description}
       heroLinks={<>
-        <a href={map}>{address} · {t.map}</a>
+        <a href={map}>{copy.map} · {address}</a>
         {visit && <span>{visit.hours}</span>}
         {rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>}
       </>}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      <section>
-        <h2 className="section-title">{t.about}</h2>
-        <p>{advice}</p>
+      <section className="nearby-info" aria-labelledby="nearby-management">
+        <h2 id="nearby-management" className="section-title">{copy.about} {name}</h2>
+        <p><strong>{copy.manager}</strong> · {operator.text}</p>
+        <p>{detail.background[locale]}</p>
+        <p><a href={detail.manager === "civic" || place.slug === "museo-nacional-de-arte" ? source : operator.source}>{t.source}</a></p>
       </section>
       <section>
         <h2 className="section-title">{t.info}</h2>
         <dl className="nearby-info">
-          {visit?.operator && <div><dt>{t.operator}</dt><dd>{visit.operator}</dd></div>}
           <div><dt>{t.address}</dt><dd>{address}</dd></div>
           <div><dt>{t.hours}</dt><dd>{visit?.hours || <a href={source}>{t.updates}</a>}</dd></div>
           <div><dt>{t.tickets}</dt><dd>{visit?.tickets || <a href={source}>{t.ticketUpdates}</a>}</dd></div>
@@ -88,24 +100,36 @@ export default async function NearbyPlace(props: Props) {
       <section>
         <h2 className="section-title">{t.transport}</h2>
         <p>{arrival}</p>
-        <p><a href={map}>{t.map}</a></p>
+        <p><a href={placeDirections(place)}>{copy.directions}</a> · <a href={map}>{copy.map}</a></p>
       </section>
       <section>
         <h2 className="section-title">{t.plan}</h2>
-        <p>{description}</p>
+        <p>{advice}</p>
+      </section>
+      <section>
+        <h2 className="section-title">{copy.highlights}</h2>
+        <p>{detail.focus[locale]}</p>
       </section>
       <section>
         <h2 className="section-title">{t.route}</h2>
-        <ol><li>{t.start}</li><li>{description}</li>{related.length > 0 && <li>{t.next}</li>}</ol>
+        <ol>
+          <li><a href={map}>{detail.address}</a></li>
+          <li>{description}</li>
+          {nextRoute && <li>{copy.continue} {nextLink}. <a href={nextRoute}>{onFoot ? copy.walk : copy.transfer}</a></li>}
+        </ol>
       </section>
       <section>
-        <h2 className="section-title">{t.photo}</h2>
+        <h2 className="section-title">{copy.photo}</h2>
         <p>{framing}</p>
         {photo && <p><a href={photo.source}>{t.photoSource}</a></p>}
       </section>
       <section>
+        <h2 className="section-title">{copy.reviews}</h2>
+        <p><a href={rating?.url || map}>{ratingLabel || t.reviews}</a></p>
+      </section>
+      <section>
         <h2 className="section-title">{t.faq}</h2>
-        {t.questions.map((question, index) => (
+        {questions.map((question, index) => (
           <details key={question}><summary>{question}</summary><p>{answers[index]}</p></details>
         ))}
       </section>

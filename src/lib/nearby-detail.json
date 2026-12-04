@@ -1,0 +1,529 @@
+{
+  "valle-de-las-animas": {
+    "address": "Ovejuyo, acceso al Valle de las Ánimas",
+    "manager": "protected",
+    "related": "muela-del-diablo",
+    "background": {
+      "es": "Las agujas son restos de material erosionado por el agua y el viento.",
+      "en": "Water and wind carved the surviving spires.",
+      "zh": "水流与风侵蚀出成片石针。",
+      "qu": "Unu wayrapas qaqa puntakunata rurarqanku."
+    },
+    "focus": {
+      "es": "En el fondo de la quebrada, compara las paredes acanaladas con las torres aisladas y encuadra ambas desde el camino.",
+      "en": "From the ravine floor, compare the fluted walls with the isolated towers and frame both from the path.",
+      "zh": "走到谷底，对照带沟槽的岩壁和脱离山体的石塔，站在步道上把两种形态拍进同一张照片。",
+      "qu": "Wayq'u urayninmanta k'aspisqa qaqa perqata sapallan sayaq qaqakunawan tupachiy."
+    }
+  },
+  "muela-del-diablo": {
+    "address": "Pedregal, calle 4",
+    "manager": "protected",
+    "related": "valle-de-las-animas",
+    "background": {
+      "es": "El peñasco sobresale sobre Pedregal y su silueta le da el nombre.",
+      "en": "The rock rises above Pedregal and takes its name from its outline.",
+      "zh": "岩峰突起在佩德雷加尔上方，名字来自它的轮廓。",
+      "qu": "Qaqa Pedregalpa hawanpi sayan; rikch'ayninmanta sutinta chaskin."
+    },
+    "focus": {
+      "es": "Desde un punto bajo, incluye una ladera en el encuadre para mostrar cuánto se levanta la roca sobre el terreno.",
+      "en": "Frame it from a low point with a hillside in view to show its height above the surrounding ground.",
+      "zh": "从低处取景，把一段山坡留在画面里，能看出岩峰比周围地面高出多少。",
+      "qu": "Uraymanta qaqata urqu waqtawan kuska rikch'aypi churay."
+    }
+  },
+  "jardin-japones": {
+    "address": "Avenida Ballivián, Calacoto",
+    "manager": "parks",
+    "related": "laguna-cota-cota",
+    "background": {
+      "es": "El jardín reúne estanque, puente y vegetación en una composición de escala íntima.",
+      "en": "The pond, bridge and planting form an intimate garden composition.",
+      "zh": "水池、桥和植栽把庭园分成几个小尺度的景框。",
+      "qu": "Qucha, chaka, yurakunapas huch'uy t'ika kanchata ruran."
+    },
+    "focus": {
+      "es": "Mira el puente primero de frente y luego desde la orilla para apreciar cómo su reflejo transforma la vista.",
+      "en": "View the bridge head-on and then from the bank to see what its reflection adds.",
+      "zh": "先正看桥，再沿岸侧看桥影，同一座桥会呈现两种构图。",
+      "qu": "Chakapa ñawpaqninmanta qhaway, chaymanta qucha patamanta llanthunta rikuy."
+    }
+  },
+  "laguna-cota-cota": {
+    "address": "Parque Tupac Katari, Cota Cota",
+    "manager": "parks",
+    "related": "museo-historia-natural",
+    "background": {
+      "es": "El parque Tupac Katari convierte la laguna en el centro de un paseo vecinal.",
+      "en": "Tupac Katari Park makes the lagoon the focus of a neighbourhood walk.",
+      "zh": "图帕克·卡塔里公园的步行线路围绕湖面展开。",
+      "qu": "Tupac Katari parkipi qucha puriypa chawpinmi."
+    },
+    "focus": {
+      "es": "Fíjate en el cambio entre la orilla arbolada y el agua abierta, y toma la foto a poca altura para incluir el reflejo.",
+      "en": "Notice the change from tree-lined bank to open water and lower the camera to include the reflection.",
+      "zh": "留意林荫岸线与开阔水面的变化，把相机放低一点，画面里就能带上倒影。",
+      "qu": "Sach'ayuq patamanta kichasqa unuman imayna tikrasqanta qhaway; rikch'ayta uraymanta ruray."
+    }
+  },
+  "museo-historia-natural": {
+    "address": "Calle 26 s/n, Cota Cota",
+    "manager": "natural",
+    "related": "laguna-cota-cota",
+    "background": {
+      "es": "El museo reúne paleontología, botánica y zoología para explicar el patrimonio natural boliviano.",
+      "en": "Palaeontology, botany and zoology explain Bolivia’s natural heritage here.",
+      "zh": "化石、植物和动物收藏共同讲述玻利维亚自然史。",
+      "qu": "Museopi ñawpa kawsaypa ruminkuna, yurakuna, uywakuna ima Bolivia suyupa kawsayninta rikuchin."
+    },
+    "focus": {
+      "es": "En fósiles, busca la edad y el lugar de hallazgo en cada cartela antes de pasar a fauna viva representada en las colecciones.",
+      "en": "In the fossil section, read the age and discovery site on the labels before moving on to the living wildlife represented in the collections.",
+      "zh": "先从化石展签里找年代与发现地点，再去对照动物展区里的现代物种。",
+      "qu": "Rumipa watanta maypi tarisqantawan ñawiriy, chaymanta uywakunata qhaway."
+    }
+  },
+  "plaza-murillo": {
+    "address": "Plaza Murillo, casco histórico",
+    "manager": "civic",
+    "related": "catedral-metropolitana",
+    "background": {
+      "es": "La plaza concentra los edificios cívicos y religiosos del centro histórico.",
+      "en": "The square gathers the historic centre’s civic and religious buildings.",
+      "zh": "广场聚集了老城的重要政务与宗教建筑。",
+      "qu": "Kanchapi ñawpa kamachiy wasikuna iglesiapas tinkun."
+    },
+    "focus": {
+      "es": "Desde el monumento a Murillo, identifica en lados distintos la catedral, el Palacio Quemado y el antiguo edificio legislativo.",
+      "en": "From the Murillo monument, locate the cathedral, Palacio Quemado and the former legislative building on different sides.",
+      "zh": "站在穆里略纪念像旁，分别辨认不同方向的主教座堂、总统府旧址和旧议会大楼。",
+      "qu": "Murillopa yuyarinanmanta hatun iglesiata, Palacio Quemadota, ñawpa kamachiy wasita riqsiy."
+    }
+  },
+  "catedral-metropolitana": {
+    "address": "Calle Comercio, Plaza Murillo",
+    "manager": "arch",
+    "related": "plaza-murillo",
+    "background": {
+      "es": "La catedral del siglo XIX domina un costado de Plaza Murillo con su fachada de columnas y torres.",
+      "en": "The nineteenth-century cathedral anchors one side of Plaza Murillo with its columned façade and towers.",
+      "zh": "这座十九世纪主教座堂以柱列和双塔占据广场一侧。",
+      "qu": "Isqun chunka ñiqin pachamanta hatun iglesia Plaza Murillopa huk ladunpi sayan."
+    },
+    "focus": {
+      "es": "Desde el borde opuesto de la plaza se leen mejor las proporciones que desde la escalinata.",
+      "en": "The opposite edge of the square gives a better sense of its proportions than the steps do.",
+      "zh": "要看清整体比例，先站到广场对面，再走近台阶看门廊。",
+      "qu": "Kanchapa huk chimpamanta sayayninta qhaway, chaymanta siqikunaman asuy."
+    }
+  },
+  "basilica-san-francisco": {
+    "address": "Plaza Mayor de San Francisco, esquina Sagárnaga",
+    "manager": "franc",
+    "related": "mercado-de-las-brujas",
+    "background": {
+      "es": "La portada barroca de la basílica franciscana destaca por su talla en piedra.",
+      "en": "The Franciscan basilica’s Baroque doorway stands out for its stone carving.",
+      "zh": "方济各会圣殿的巴洛克石雕集中在入口立面。",
+      "qu": "Franciscano iglesiapa rumi punkunpi sumaq llimp'ikuna kashan."
+    },
+    "focus": {
+      "es": "Después de mirar el conjunto desde la plaza, acércate a la puerta para distinguir los motivos vegetales y las figuras.",
+      "en": "See the whole front from the square, then move closer to pick out plant motifs and figures.",
+      "zh": "先从广场看全貌，再到门前逐层辨认植物纹样和人物。",
+      "qu": "Kanchamanta tukuy uyanta qhaway, asuykuspa yurakunapa runakunapa rikch'ayninta riqsiy."
+    }
+  },
+  "mercado-de-las-brujas": {
+    "address": "Calle Linares y entorno de Jiménez",
+    "manager": "market-street",
+    "related": "basilica-san-francisco",
+    "background": {
+      "es": "Los puestos de Linares venden materiales para ofrendas y otros usos rituales andinos.",
+      "en": "Linares stalls sell materials for offerings and other Andean ritual practices.",
+      "zh": "利纳雷斯街摊位售卖安第斯祭仪用的供品材料。",
+      "qu": "Linares qhatukunapi Andespa jaywana imankunata rantichkanku."
+    },
+    "focus": {
+      "es": "Distingue las ofrendas de los recuerdos turísticos preguntando al vendedor y pide permiso antes de fotografiar el puesto.",
+      "en": "Ask a vendor to explain the difference between offerings and souvenirs, and ask before photographing a stall.",
+      "zh": "请摊主讲讲供品与旅游纪念品的区别，要拍摊位也先打声招呼。",
+      "qu": "Qhatuqta jaywakunamanta tapuy, rikch'ayta manaraq ruraspa mañakuy."
+    }
+  },
+  "calle-jaen": {
+    "address": "Calle Apolinar Jaén, casco histórico",
+    "manager": "civic",
+    "related": "casa-murillo",
+    "background": {
+      "es": "La calle conserva una escala doméstica de fachadas estrechas, balcones y puertas de madera.",
+      "en": "The street retains a domestic scale of narrow façades, balconies and wooden doors.",
+      "zh": "这条街保留了窄立面、木门和阳台构成的老城民居尺度。",
+      "qu": "Kay ñanpi k'ullumanta punkukuna, huch'uy wasikuna, hawaman lluqsiq patakuna kashan."
+    },
+    "focus": {
+      "es": "Recorre ambos extremos y usa los números de puerta para distinguir las entradas de los museos.",
+      "en": "Walk both ends and use the door numbers to distinguish the museum entrances.",
+      "zh": "走到街道两端，再按门牌区分几座博物馆的入口。",
+      "qu": "Iskay puntanta puriy; punkupa yupayninwan museokunata riqsiy."
+    }
+  },
+  "musef": {
+    "address": "Calle Ingavi 916",
+    "manager": "fcbc",
+    "related": "museo-nacional-de-arte",
+    "background": {
+      "es": "El MUSEF ocupa el antiguo palacio de los marqueses de Villaverde.",
+      "en": "MUSEF occupies the former Villaverde palace.",
+      "zh": "民族志博物馆设在旧比利亚韦德侯爵府。",
+      "qu": "MUSEF ñawpa Villaverde hatun wasipi kashan."
+    },
+    "focus": {
+      "es": "Antes de entrar a las colecciones de máscaras y textiles, mira cómo las arquerías de piedra enmarcan el patio.",
+      "en": "Before exploring masks and textiles, notice how the stone arcades frame the courtyard.",
+      "zh": "看面具与纺织藏品前，先站在内院观察石拱廊如何围合空间。",
+      "qu": "Saynakunata awaykunata manaraq rikuspalla, kanchapi rumi punku patakunata qhaway."
+    }
+  },
+  "museo-nacional-de-arte": {
+    "address": "Calle Comercio esquina Socabaya",
+    "manager": "fcbc",
+    "related": "musef",
+    "background": {
+      "es": "El museo instalado en el Palacio Diez de Medina conecta arte y arquitectura del centro histórico.",
+      "en": "The museum in Palacio Diez de Medina connects art with historic architecture.",
+      "zh": "博物馆设在迭斯·德·梅迪纳宫，建筑本身也是老城参观的一部分。",
+      "qu": "Palacio Diez de Medina wasipi artewan ñawpa wasi kuska rikurin."
+    },
+    "focus": {
+      "es": "Cruza el patio y compara una obra colonial con otra republicana o contemporánea.",
+      "en": "Cross the courtyard and compare a colonial piece with a work from the republican or contemporary collection.",
+      "zh": "穿过内院，选一件殖民时期作品，再对照共和国时期或当代作品。",
+      "qu": "Kanchata chimpay; ñawpa pachamanta llamk'ayta kunan pachamanta hukwan tupachiy."
+    }
+  },
+  "tambo-quirquincho": {
+    "address": "Plaza Alonso de Mendoza, esquina Evaristo Valle",
+    "manager": "municipal-museum",
+    "related": "plaza-alonso-de-mendoza",
+    "background": {
+      "es": "El tambo fue una posada y su organización alrededor del patio todavía explica ese uso.",
+      "en": "The tambo was an inn, and its courtyard layout still explains that use.",
+      "zh": "这座旧驿馆围绕内院布置，从现存格局还能看出旅人投宿空间的用法。",
+      "qu": "Tamboqa ñawpa samana wasi karqa; kanchamanta wasipa ukhunta yachayta atinki."
+    },
+    "focus": {
+      "es": "Observa la fachada desde la plaza y mira cómo las salas actuales se abren hacia el interior.",
+      "en": "View the façade from the square, then notice how today’s galleries open inward.",
+      "zh": "先在广场看外墙，再进院看如今的展厅怎样向内开门。",
+      "qu": "Kanchamanta hawanta qhaway, chaymanta rikuchina wasikuna mayman kichakusqanta rikuy."
+    }
+  },
+  "mercado-lanza": {
+    "address": "Plaza Mayor de San Francisco, avenida Mariscal Santa Cruz",
+    "manager": "market",
+    "related": "basilica-san-francisco",
+    "background": {
+      "es": "El mercado reúne comercio y comedores en distintos niveles junto a San Francisco.",
+      "en": "The market gathers shops and dining stalls on several levels beside San Francisco.",
+      "zh": "市场紧邻圣方济各广场，商铺和餐饮摊位分布在不同楼层。",
+      "qu": "Qhatu San Francisco qayllanpi askha patapi rantikunata mikuykunata huñun."
+    },
+    "focus": {
+      "es": "Recorre el exterior para reconocer los accesos y luego sube a los puestos de comida para comparar los menús del día.",
+      "en": "Walk the outside to identify the entrances, then go upstairs to compare the day’s menus.",
+      "zh": "先从外侧认清几个入口，再上到餐饮区比较当天供应的菜。",
+      "qu": "Hawanta muyuspa punkukunata riqsiy; wicharispa punchawpa mikuykunata tupachiy."
+    }
+  },
+  "killi-killi": {
+    "address": "Avenida La Bandera, Villa Pabón",
+    "manager": "civic",
+    "related": "laikakota",
+    "background": {
+      "es": "La posición de Killi Killi permite leer la cuenca desde Villa Pabón.",
+      "en": "Killi Killi’s position in Villa Pabón makes the basin easy to read.",
+      "zh": "基利基利位于比亚帕翁，视野能清楚分辨盆地地形。",
+      "qu": "Villa Pabónpi Killi Killimanta wayq'uta sumaqta qhawanki."
+    },
+    "focus": {
+      "es": "Desde la plataforma distingue la ciudad del fondo y las laderas, y gira hacia el Illimani para una segunda vista.",
+      "en": "From the platform, distinguish the city below from the slopes, then turn toward Illimani for a second view.",
+      "zh": "从平台先看谷底城区和两边坡地，再转向伊伊马尼山取第二个角度。",
+      "qu": "Qhawana patamanta uray llaqtata waqtakunata riqsiy; chaymanta Illimaniman kutiriy."
+    }
+  },
+  "el-monticulo": {
+    "address": "Avenida Ecuador, Sopocachi",
+    "manager": "civic",
+    "related": "plaza-espana",
+    "background": {
+      "es": "La subida al Montículo enlaza las calles de Sopocachi con un jardín elevado.",
+      "en": "The climb to El Montículo links Sopocachi’s streets to a hillside garden.",
+      "zh": "从索波卡奇街区上坡，会来到高处的蒙蒂库洛花园。",
+      "qu": "Montículoman wichariy Sopocachipa ñankunata hanaq t'ika kanchawan tinkuchin."
+    },
+    "focus": {
+      "es": "Cruza el arco de entrada y compara la vista recogida entre árboles con el panorama desde el borde.",
+      "en": "Pass under the entrance arch and compare the sheltered, tree-framed view with the panorama at the edge.",
+      "zh": "穿过入口拱门，先看树间局部景色，再走到边缘看开阔全景。",
+      "qu": "Punku patata chimpay; sach'a ukunmanta qhawasqaykita pata qhawariywan tupachiy."
+    }
+  },
+  "laikakota": {
+    "address": "Avenida del Ejército, Miraflores",
+    "manager": "civic",
+    "related": "estadio-hernando-siles",
+    "background": {
+      "es": "Laikakota aprovecha una loma de Miraflores para abrir vistas sobre la cuenca.",
+      "en": "Laikakota uses a Miraflores ridge to open views of the basin.",
+      "zh": "莱卡科塔利用米拉弗洛雷斯的山脊打开朝向盆地的视野。",
+      "qu": "Miraflorespa lumanmanta Laikakota wayq'uta kicharin."
+    },
+    "focus": {
+      "es": "En la plataforma, deja parte de la baranda fuera del encuadre y usa las laderas para guiar la vista hacia el Illimani.",
+      "en": "From the platform, frame past the rail and let the slopes lead the eye toward Illimani.",
+      "zh": "在平台取景时少带栏杆，把两侧坡地作为引线，视线自然通向伊伊马尼山。",
+      "qu": "Qhawana patamanta urqu waqtakunata Illimaniman purichiq hina rikch'aypi churay."
+    }
+  },
+  "plaza-abaroa": {
+    "address": "Plaza Eduardo Abaroa, Sopocachi",
+    "manager": "civic",
+    "related": "el-monticulo",
+    "background": {
+      "es": "La plaza lleva el nombre de Eduardo Abaroa, recordado por la defensa de Calama.",
+      "en": "The square honours Eduardo Abaroa, remembered for defending Calama.",
+      "zh": "广场纪念因保卫卡拉马而为人所知的爱德华多·阿瓦罗阿。",
+      "qu": "Kanchapa sutin Eduardo Abaroamanta hamun, Calamata amachaq."
+    },
+    "focus": {
+      "es": "Mira el monumento desde los senderos interiores y usa los árboles para enmarcar una segunda toma.",
+      "en": "View the monument from the inner paths, then use the trees to frame a second shot.",
+      "zh": "先从内侧步道看纪念像，再用周边树木为它取一个带环境的画面。",
+      "qu": "Ukhu ñankunamanta yuyarinanta qhaway; chaymanta sach'akunawan rikch'ayta ruray."
+    }
+  },
+  "plaza-espana": {
+    "address": "Plaza España, Sopocachi",
+    "manager": "civic",
+    "related": "el-monticulo",
+    "background": {
+      "es": "En Sopocachi, Plaza España sirve de pausa antes de la subida al Montículo.",
+      "en": "Sopocachi’s Plaza España makes a natural pause before the climb to El Montículo.",
+      "zh": "索波卡奇的西班牙广场适合在爬上蒙蒂库洛前歇脚。",
+      "qu": "Sopocachipi Plaza Españaqa Montículoman manaraq wicharispa samana kiti."
+    },
+    "focus": {
+      "es": "Quédate en el perímetro para comparar la escala del espacio verde con las calles que lo rodean.",
+      "en": "From the edge, compare the scale of the green space with the streets around it.",
+      "zh": "沿广场边缘走，能看出这块绿地和四周街道的空间关系。",
+      "qu": "Kanchapa patanmanta q'umir kitita muyuriq ñankunawan tupachiy."
+    }
+  },
+  "estadio-hernando-siles": {
+    "address": "Plaza Luis Tejada Sorzano, Miraflores",
+    "manager": "sports",
+    "related": "laikakota",
+    "background": {
+      "es": "El estadio marca el paisaje deportivo de Miraflores y el exterior revela la escala de las tribunas.",
+      "en": "The stadium anchors Miraflores’ sporting landscape, and the exterior reveals the scale of the stands.",
+      "zh": "球场是米拉弗洛雷斯的体育地标，从外部便能看出看台的规模。",
+      "qu": "Estadioqa Miraflorespa pukllana k'itinmi; hawamanta tiyaranakunapa sayayninta qhaway."
+    },
+    "focus": {
+      "es": "Desde Plaza Tejada Sorzano localiza tu acceso antes de rodear la estructura.",
+      "en": "From Plaza Tejada Sorzano, identify your gate before circling the structure.",
+      "zh": "比赛日先在特哈达·索尔萨诺广场找到票面对应的入口，再决定从哪一侧绕行。",
+      "qu": "Plaza Tejada Sorzanomanta ticketniykiq punkunta ñawpaqta maskay."
+    }
+  },
+  "teatro-municipal": {
+    "address": "Calle Indaburo esquina Jenaro Sanjinés",
+    "manager": "civic",
+    "related": "musef",
+    "background": {
+      "es": "El teatro municipal lleva el nombre de Alberto Saavedra Pérez y forma parte del circuito cultural del centro.",
+      "en": "The municipal theatre bears Alberto Saavedra Pérez’s name and forms part of the downtown cultural circuit.",
+      "zh": "市立剧院以阿尔韦托·萨维德拉·佩雷斯命名，是老城文化线路的一站。",
+      "qu": "Teatropa sutin Alberto Saavedra Pérezmanta hamun; llaqta chawpipa cultura k'itinmi."
+    },
+    "focus": {
+      "es": "Mira desde la acera opuesta el ritmo de ventanas y accesos, y reserva el interior para una función programada.",
+      "en": "From across the street, follow the rhythm of windows and doors, then return for a scheduled performance.",
+      "zh": "先在对面人行道看窗与入口的排列，再选正式场次进去。",
+      "qu": "Ñan chimpamanta t'uqukunata punkukunata qhaway; rikuchiy kaptin kutiy."
+    }
+  },
+  "iglesia-santo-domingo": {
+    "address": "Calle Ingavi esquina Yanacocha",
+    "manager": "parish",
+    "related": "musef",
+    "background": {
+      "es": "La portada de piedra hace reconocible este templo en la esquina de Ingavi.",
+      "en": "The stone doorway makes the church easy to recognise at the Ingavi corner.",
+      "zh": "英加维街转角的石雕门面是辨认这座教堂的标志。",
+      "qu": "Ingavi k'uchupi rumi punkumanta iglesiata riqsinki."
+    },
+    "focus": {
+      "es": "Busca la profundidad del relieve con luz oblicua y deja el acceso principal despejado durante el culto.",
+      "en": "Look for oblique light to reveal the depth of the carving, and keep the main entrance clear during services.",
+      "zh": "找斜光时看浮雕层次，礼拜时把主入口留给进出的人。",
+      "qu": "Waqta k'anchaqwan rumipa llimp'inta qhaway; misa kaptin punkuta kichasqata saqiy."
+    }
+  },
+  "museo-litoral": {
+    "address": "Calle Apolinar Jaén 789",
+    "manager": "municipal-museum",
+    "related": "casa-murillo",
+    "background": {
+      "es": "El museo aborda la Guerra del Pacífico y la historia de la costa boliviana.",
+      "en": "The museum covers the War of the Pacific and Bolivia’s coastal history.",
+      "zh": "博物馆聚焦太平洋战争和玻利维亚海岸史。",
+      "qu": "Museoqa Pacífico awqanakuyta Bolivia suyupa mama qucha patanpa ñawpa kawsayninta rikuchin."
+    },
+    "focus": {
+      "es": "Comienza por los mapas para situar el territorio y sigue con los objetos y documentos que explican el conflicto.",
+      "en": "Begin with maps to orient yourself, then turn to the objects and documents that explain the conflict.",
+      "zh": "先通过地图建立地理概念，再读物件与档案，就能把展览线索串起来。",
+      "qu": "Suyu siq'ikunamanta qallariy, chaymanta imakunata qillqakunata qhaway."
+    }
+  },
+  "casa-murillo": {
+    "address": "Calle Apolinar Jaén 790",
+    "manager": "municipal-museum",
+    "related": "museo-litoral",
+    "background": {
+      "es": "La casa vincula espacios domésticos con la memoria de Pedro Domingo Murillo y el levantamiento de 1809.",
+      "en": "The house links domestic rooms with the memory of Pedro Domingo Murillo and the 1809 uprising.",
+      "zh": "故居把日常居住空间与穆里略及 1809 年起义的历史连接起来。",
+      "qu": "Wasiqa Pedro Domingo Murillota 1809 watapi hatariytawan yuyarichin."
+    },
+    "focus": {
+      "es": "Fíjate en la transición de la puerta estrecha al patio y en cómo cambian las salas alrededor.",
+      "en": "Notice the transition from the narrow doorway into the courtyard and the rooms arranged around it.",
+      "zh": "进门时留意窄门到内院的空间变化，以及各展室如何围绕院子分布。",
+      "qu": "K'iti punkumanta kanchaman yaykuspa muyuriq wasi ukhu k'itikunata qhaway."
+    }
+  },
+  "museo-costumbrista": {
+    "address": "Calle Apolinar Jaén, complejo municipal",
+    "manager": "municipal-museum",
+    "related": "museo-metales-preciosos",
+    "background": {
+      "es": "El museo utiliza escenas en miniatura para mostrar costumbres y celebraciones paceñas.",
+      "en": "Miniatures in the museum depict La Paz customs and celebrations.",
+      "zh": "馆内用微缩场景表现拉巴斯的习俗与节庆。",
+      "qu": "Huch'uy rikuchiykuna La Pazpa rayminkunata kawsaynintawan rikuchin."
+    },
+    "focus": {
+      "es": "Escoge una escena y examina por separado la ropa, el gesto de las figuras y el espacio que representan.",
+      "en": "Choose one scene and look separately at the clothing, the figures’ gestures and the setting.",
+      "zh": "挑一个场景细看，把服装、人物动作和发生地点分开观察。",
+      "qu": "Hukta akllay; p'achata, runakunapa kuyuriyninta, kitita sapan qhaway."
+    }
+  },
+  "museo-metales-preciosos": {
+    "address": "Calle Apolinar Jaén, complejo municipal",
+    "manager": "municipal-museum",
+    "related": "museo-instrumentos-musicales",
+    "background": {
+      "es": "La colección de metales precolombinos permite comparar el trabajo del metal entre culturas.",
+      "en": "The pre-Columbian metal collection lets you compare metalworking across cultures.",
+      "zh": "前哥伦布时期金属藏品适合对照不同文化的加工方式。",
+      "qu": "Ñawpa metal imakuna huk kawsaypa huk kawsaypa llamk'ayninta tupachichin."
+    },
+    "focus": {
+      "es": "Mira de cerca el borde y las perforaciones de cada adorno y contrástalos con lo que indica la cartela sobre su uso.",
+      "en": "Study the edges and perforations of ornaments, then compare them with what the label says about their use.",
+      "zh": "找饰物边缘与穿孔的细节，再读展签看看它们如何佩戴或使用。",
+      "qu": "Sumachana imapa patanta t'uquntawan qhaway; imapaq kasqanta qillqanmanta ñawiriy."
+    }
+  },
+  "museo-instrumentos-musicales": {
+    "address": "Calle Apolinar Jaén, casco histórico",
+    "manager": "collection",
+    "related": "museo-metales-preciosos",
+    "background": {
+      "es": "La colección nació del trabajo del músico y lutier Ernesto Cavour.",
+      "en": "Musician and instrument maker Ernesto Cavour built the collection.",
+      "zh": "收藏由音乐家兼制琴师埃内斯托·卡沃尔创立。",
+      "qu": "Ernesto Cavour takiq, takinata ruraq, kay huñuta qallarisqa."
+    },
+    "focus": {
+      "es": "Compara un charango con un instrumento de viento y observa cómo el material y la forma condicionan la manera de tocarlo.",
+      "en": "Compare a charango with a wind instrument and notice how shape and material determine how each is played.",
+      "zh": "找一把恰兰戈与一件吹奏乐器对看，留意材料和造型怎样影响演奏方式。",
+      "qu": "Charangota phukuna takinawan tupachiy; rikch'aynin imayna takinata kamachisqanta qhaway."
+    }
+  },
+  "prado-paceno": {
+    "address": "Avenida 16 de Julio, paseo central",
+    "manager": "civic",
+    "related": "plaza-murillo",
+    "background": {
+      "es": "El paseo central de la avenida 16 de Julio es el eje peatonal conocido como El Prado.",
+      "en": "The central promenade of Avenida 16 de Julio is the pedestrian axis known as El Prado.",
+      "zh": "七月十六日大道中央的步道就是拉巴斯的普拉多。",
+      "qu": "Avenida 16 de Juliopa chawpi purina ñanqa El Prado sutiyuqmi."
+    },
+    "focus": {
+      "es": "Sigue una sola dirección para apreciar la sucesión de arbolado, cruces y fachadas urbanas.",
+      "en": "Walk in one direction to take in the sequence of trees, crossings and urban façades.",
+      "zh": "选定一个方向走，行道树、过街口和城市建筑立面会依次展开。",
+      "qu": "Huk chimpaman purispa sach'akunata, chimpanakunata, wasikunapa uyanta qhaway."
+    }
+  },
+  "faro-murillo": {
+    "address": "Zona 8 de Mayo, Cerro Murillo",
+    "manager": "civic",
+    "related": "el-monticulo",
+    "background": {
+      "es": "El mirador del bicentenario abrió en 2009 para recordar el levantamiento de 1809.",
+      "en": "The bicentenary lookout opened in 2009 to commemorate the 1809 uprising.",
+      "zh": "观景塔于 2009 年启用，纪念 1809 年起义。",
+      "qu": "Qhawana 2009 watapi kichakurqa 1809 watapa hatariyninta yuyarinapaq."
+    },
+    "focus": {
+      "es": "Su torre imita una tea encendida y desde la base ya se entiende la posición del cerro sobre la ciudad.",
+      "en": "Its tower resembles a burning torch, and even from its base you can see how the hill overlooks the city.",
+      "zh": "塔形取自燃烧的火炬，在塔脚就能体会这座山丘怎样俯瞰拉巴斯。",
+      "qu": "Torreqa rawraq k'aspiman rikch'akun; sapan uraynimantapas llaqtata qhawanki."
+    }
+  },
+  "mallasa-zoologico": {
+    "address": "Calle La Florida, Mallasa",
+    "manager": "biopark",
+    "related": "jardin-japones",
+    "background": {
+      "es": "El bioparque trabaja con fauna silvestre bajo cuidado y programas de conservación.",
+      "en": "The biopark cares for wildlife and runs conservation programmes.",
+      "zh": "生物公园照护野生动物并开展保护工作。",
+      "qu": "Bioparqueqa sallqa uywakunata qhawan, kawsayninkuta amachan."
+    },
+    "focus": {
+      "es": "En el circuito, compara lo que explican los carteles sobre la alimentación y el hábitat de cada especie; observa desde los recorridos señalizados.",
+      "en": "Compare the signs on diet and habitat along the circuit, and observe from marked routes.",
+      "zh": "沿标明的游线参观，对照不同动物的食性与栖息地介绍，观察时给动物留出距离。",
+      "qu": "Señalyuq ñanpi purispa sapa uywapa mikunanmanta tiyasqanmanta qillqakunata tupachiy."
+    }
+  },
+  "plaza-alonso-de-mendoza": {
+    "address": "Plaza Alonso de Mendoza, San Sebastián",
+    "manager": "civic",
+    "related": "tambo-quirquincho",
+    "background": {
+      "es": "En San Sebastián, la plaza reúne el monumento vinculado a la fundación de La Paz y el frente del Tambo Quirquincho.",
+      "en": "In San Sebastián, the square brings together the monument associated with the founding of La Paz and the front of Tambo Quirquincho.",
+      "zh": "圣塞瓦斯蒂安区的这座广场，把拉巴斯建城纪念碑和基尔金乔驿馆摆在同一个街景里。",
+      "qu": "San Sebastiánpi kancham La Pazpa paqarichiqpa yuyarinanta Tambo Quirquinchopa uyantawan huñun."
+    },
+    "focus": {
+      "es": "Mira ambos desde el espacio abierto antes de acercarte por separado.",
+      "en": "View both from the open square before approaching each separately.",
+      "zh": "先在广场开阔处看两者的关系，再分别走近。",
+      "qu": "Kichasqa kitimanta iskayninta qhaway, chaymanta sapanman asuy."
+    }
+  }
+}

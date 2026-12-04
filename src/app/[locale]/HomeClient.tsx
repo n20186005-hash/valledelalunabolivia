@@ -91,7 +91,8 @@ function ThemeToggle() {
 }
 
 function Nav() {
-  const { t } = useLang();
+  const { t, locale } = useLang();
+  const nearbyNav = { es: "Cerca", en: "Nearby", zh: "周边游览", qu: "Qayllapi" };
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 80);
@@ -116,6 +117,7 @@ function Nav() {
           <a href="#reviews">{t.nav.reviews}</a>
           <a href="#faq">{t.nav.faq}</a>
           <a href="#location">{t.nav.location}</a>
+          <a href="#nearby-visits">{nearbyNav[locale]}</a>
         </div>
         <ThemeToggle />
         <LanguageSwitcher />
@@ -600,7 +602,7 @@ function Reviews() {
       </ScrollReveal>
 
       <ScrollReveal>
-        <div style={{ background: "#fff", borderRadius: "12px", padding: "2.5rem", border: "1px solid rgba(0,0,0,0.05)", boxShadow: "0 10px 30px rgba(0,0,0,0.03)" }}>
+        <div id="nearby-visits" style={{ scrollMarginTop: "6rem", background: "#fff", borderRadius: "12px", padding: "2.5rem", border: "1px solid rgba(0,0,0,0.05)", boxShadow: "0 10px 30px rgba(0,0,0,0.03)" }}>
           <h3 style={{ fontFamily: "var(--font-display)", fontSize: "1.4rem", fontWeight: 600, color: "var(--color-deep)", marginBottom: "1rem", textAlign: "center" }}>
             {t.reviews.nearbyTitle}
           </h3>
@@ -609,7 +611,7 @@ function Reviews() {
             {t.reviews.nearbyItems.map((item: { name: string; description: string }, i: number) => (
               <div key={i} style={{ padding: "1.5rem", background: "rgba(0,0,0,0.02)", borderRadius: "8px" }}>
                 <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.1rem", fontWeight: 600, color: "var(--color-deep)", marginBottom: "0.5rem" }}>
-                  📍 {item.name}
+                  📍 {i < 2 ? <Link href={`/${locale}/nearby/${i === 0 ? "valle-de-las-animas" : "plaza-murillo"}`}>{item.name}</Link> : item.name}
                 </h4>
                 <p style={{ fontSize: "0.9rem", color: "var(--color-earth-soft)", lineHeight: "1.5" }}>{renderText(item.description)}</p>
               </div>

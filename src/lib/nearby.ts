@@ -2,6 +2,7 @@ import { absoluteUrl } from "@/site-config";
 import places from "./nearby-places.json";
 import photos from "./nearby-photos.json";
 import ratings from "./nearby-ratings.json";
+import details from "./nearby-detail.json";
 
 export const locales = ["es", "en", "zh", "qu"] as const;
 export type NearbyLocale = (typeof locales)[number];
@@ -29,8 +30,27 @@ export function nearbyAlternates(slug?: string) {
   };
 }
 
+export const nearbyDetails: Record<string, { address: string; manager: string; related: string; background: Record<NearbyLocale, string>; focus: Record<NearbyLocale, string> }> = details;
+
+export function placeAddress(place: Place) {
+  return `${nearbyDetails[place.slug].address}, La Paz, Bolivia`;
+}
+
+export function placeQuery(place: Place) {
+  return `${place.name.es}, ${placeAddress(place)}`;
+}
+
 export function placeMap(place: Place) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name.es}, ${place.area}, La Paz, Bolivia`)}`;
+  return `https://www.google.com/maps/search/?${new URLSearchParams({ api: "1", query: placeQuery(place) })}`;
+}
+
+export function placeDirections(destination: Place, origin?: Place, walking = false) {
+  return `https://www.google.com/maps/dir/?${new URLSearchParams({
+    api: "1",
+    origin: origin ? placeQuery(origin) : "Valle de la Luna, Mallasa, La Paz, Bolivia",
+    destination: placeQuery(destination),
+    travelmode: walking ? "walking" : "driving",
+  })}`;
 }
 
 export function placeTourism(place: Place) {
