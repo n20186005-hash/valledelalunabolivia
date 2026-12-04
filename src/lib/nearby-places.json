@@ -1,0 +1,529 @@
+[
+  {
+    "slug": "valle-de-las-animas",
+    "name": {
+      "es": "Valle de las Ánimas",
+      "en": "Valley of the Souls",
+      "zh": "亡灵谷",
+      "qu": "Valle de las Ánimas"
+    },
+    "area": "Ovejuyo",
+    "zone": "Sur",
+    "tip": {
+      "es": "Mira las agujas de roca desde el fondo de la quebrada y vuelve por el mismo acceso antes de que baje la luz.",
+      "en": "Look up at the rock needles from the ravine floor and return by the same access before daylight fades.",
+      "zh": "从沟谷底部仰望石针，趁天色尚亮沿原入口折返。",
+      "qu": "Qaqa puntakunata wayq'u ukunmanta qhaway; manaraq tutayachkaptin yaykusqaykimanta kutiy."
+    }
+  },
+  {
+    "slug": "muela-del-diablo",
+    "name": {
+      "es": "Muela del Diablo",
+      "en": "Devil’s Tooth",
+      "zh": "魔鬼之牙",
+      "qu": "Muela del Diablo"
+    },
+    "area": "Pedregal",
+    "zone": "Sur",
+    "tip": {
+      "es": "Enfoca el perfil del peñasco desde los senderos bajos y deja la cumbre fuera del recorrido.",
+      "en": "Frame the rock’s silhouette from the lower paths and leave the summit out of the outing.",
+      "zh": "在低处步道取景拍下岩峰轮廓，行程安排到山脚即可。",
+      "qu": "Uray ñanmanta qaqapa rikch'ayninta qhaway; urqu puntaman ama wichariychu."
+    }
+  },
+  {
+    "slug": "jardin-japones",
+    "name": {
+      "es": "Jardín Japonés",
+      "en": "Japanese Garden",
+      "zh": "日式庭园",
+      "qu": "Jardín Japonés"
+    },
+    "area": "Calacoto",
+    "zone": "Sur",
+    "tip": {
+      "es": "Rodea el estanque para ver cómo el puente y la vegetación cambian de encuadre en cada orilla.",
+      "en": "Circle the pond to see how the bridge and planting change the view from each bank.",
+      "zh": "沿池塘走一圈，从两岸分别看桥和植物的构图。",
+      "qu": "Quchata muyuy; sapa patamanta chakata, yurakunata ima qhaway."
+    }
+  },
+  {
+    "slug": "laguna-cota-cota",
+    "name": {
+      "es": "Laguna de Cota Cota",
+      "en": "Cota Cota Lagoon",
+      "zh": "科塔科塔湖",
+      "qu": "Laguna de Cota Cota"
+    },
+    "area": "Cota Cota",
+    "zone": "Sur",
+    "tip": {
+      "es": "Dedica un paseo corto a la orilla y busca los reflejos desde el borde del sendero.",
+      "en": "Take a short walk along the water and look for reflections from the path edge.",
+      "zh": "沿湖走一小段，在步道边找水面的倒影。",
+      "qu": "Qucha patanpi pisillata puriy; ñan patamanta unu qhawarichiyninta maskay."
+    }
+  },
+  {
+    "slug": "museo-historia-natural",
+    "name": {
+      "es": "Museo Nacional de Historia Natural",
+      "en": "National Museum of Natural History",
+      "zh": "国家自然史博物馆",
+      "qu": "Museo Nacional de Historia Natural"
+    },
+    "area": "Cota Cota",
+    "zone": "Sur",
+    "tip": {
+      "es": "Empieza por los fósiles y compara después las colecciones de fauna con los paisajes que has visto al sur de La Paz.",
+      "en": "Start with the fossils, then relate the wildlife collections to the landscapes you have seen in southern La Paz.",
+      "zh": "先看化石，再把动物展品与拉巴斯南部看过的地貌和环境联系起来。",
+      "qu": "Ñawpaq rumi tukusqa ñawpa kawsaykunata qhaway; qhipata uywakunata La Pazpa urayninwan tupachiy."
+    }
+  },
+  {
+    "slug": "plaza-murillo",
+    "name": {
+      "es": "Plaza Murillo",
+      "en": "Murillo Square",
+      "zh": "穆里略广场",
+      "qu": "Plaza Murillo"
+    },
+    "area": "Casco Viejo",
+    "zone": "Centro",
+    "tip": {
+      "es": "Empieza en el monumento central y recorre el perímetro para comparar las fachadas de la catedral y los edificios públicos.",
+      "en": "Start at the central monument and circle the square to compare the cathedral and civic façades.",
+      "zh": "从中央纪念像出发，绕广场一周，对照大教堂和公共建筑的立面。",
+      "qu": "Chawpi yuyarina rumimanta qallariy; kanchata muyuspa hatun iglesiata, kamachiy wasikunata ima qhaway."
+    }
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "name": {
+      "es": "Catedral Metropolitana de La Paz",
+      "en": "La Paz Metropolitan Cathedral",
+      "zh": "拉巴斯都主教座堂",
+      "qu": "Catedral Metropolitana de La Paz"
+    },
+    "area": "Plaza Murillo",
+    "zone": "Centro",
+    "tip": {
+      "es": "Mira la fachada desde el lado opuesto de la plaza y acércate después para ver la escala de sus portadas.",
+      "en": "View the façade across the square, then approach to appreciate the scale of its entrances.",
+      "zh": "先在广场对侧看完整立面，再走近感受大门的尺度。",
+      "qu": "Kanchapa huk chimpamanta ñawpaq uyanta qhaway; qhipata punkukunaman asuy."
+    }
+  },
+  {
+    "slug": "basilica-san-francisco",
+    "name": {
+      "es": "Basílica de San Francisco",
+      "en": "Basilica of San Francisco",
+      "zh": "圣方济各圣殿",
+      "qu": "Basílica de San Francisco"
+    },
+    "area": "Plaza Mayor de San Francisco",
+    "zone": "Centro",
+    "tip": {
+      "es": "Busca las figuras talladas de la portada desde el atrio y retrocede hacia la plaza para encuadrar todo el frente.",
+      "en": "Look for the carved figures around the doorway, then step back into the square to frame the full front.",
+      "zh": "在前庭辨认门廊石雕，再退到广场拍下整面建筑。",
+      "qu": "Punkupa rumi llimp'ikunata qhaway; kanchaman kutispa tukuy ñawpaq uyanta rikuy."
+    }
+  },
+  {
+    "slug": "mercado-de-las-brujas",
+    "name": {
+      "es": "Mercado de las Brujas",
+      "en": "Witches’ Market",
+      "zh": "女巫市场",
+      "qu": "Mercado de las Brujas"
+    },
+    "area": "Calle Linares",
+    "zone": "Centro",
+    "tip": {
+      "es": "Camina por Linares y pregunta por el significado de las ofrendas antes de fotografiar un puesto.",
+      "en": "Walk along Linares and ask about the offerings before photographing a stall.",
+      "zh": "沿利纳雷斯街慢走，拍摊位之前可以先询问供品的含义。",
+      "qu": "Linares ñanta puriy; qhatuta manaraq fotografiaptiki jaywakunamanta tapuy."
+    }
+  },
+  {
+    "slug": "calle-jaen",
+    "name": {
+      "es": "Calle Jaén",
+      "en": "Jaén Street",
+      "zh": "哈恩街",
+      "qu": "Calle Jaén"
+    },
+    "area": "Casco Viejo",
+    "zone": "Centro",
+    "tip": {
+      "es": "Recorre la calle de extremo a extremo y compara los balcones, las puertas y los colores de sus casas.",
+      "en": "Walk end to end and compare the balconies, doors and house colours.",
+      "zh": "从街的一头走到另一头，对照民居的阳台、门和墙面颜色。",
+      "qu": "Ñanta puntamanta puntakama puriy; wasikunapa punkunta, llimp'inta ima tupachiy."
+    }
+  },
+  {
+    "slug": "musef",
+    "name": {
+      "es": "Museo Nacional de Etnografía y Folklore",
+      "en": "National Museum of Ethnography and Folklore",
+      "zh": "国家民族志与民俗博物馆",
+      "qu": "Museo Nacional de Etnografía y Folklore"
+    },
+    "area": "Ingavi y Jenaro Sanjinés",
+    "zone": "Centro",
+    "tip": {
+      "es": "Elige una colección, como máscaras o textiles, y usa las cartelas para distinguir procedencias y usos.",
+      "en": "Choose a collection such as masks or textiles and use the labels to compare origin and use.",
+      "zh": "挑选面具或织物等一组藏品，读展签分辨它们的产地与用途。",
+      "qu": "Saynatapas awaykunatapas akllay; qillqakunata ñawirispa maymanta kasqanta imapaq kasqanta yachay."
+    }
+  },
+  {
+    "slug": "museo-nacional-de-arte",
+    "name": {
+      "es": "Museo Nacional de Arte",
+      "en": "National Museum of Art",
+      "zh": "国家艺术博物馆",
+      "qu": "Museo Nacional de Arte"
+    },
+    "area": "Comercio y Socabaya",
+    "zone": "Centro",
+    "tip": {
+      "es": "Reserva tiempo para el patio del palacio y para comparar las obras de distintas épocas en las salas.",
+      "en": "Save time for the palace courtyard and for comparing works from different periods in the galleries.",
+      "zh": "给宫邸内院留些时间，再进展厅比较不同时期的作品。",
+      "qu": "Hatun wasipa kanchanta qhaway; qhipata huk pachamanta huk pachamanta llamk'aykunata tupachiy."
+    }
+  },
+  {
+    "slug": "tambo-quirquincho",
+    "name": {
+      "es": "Museo Tambo Quirquincho",
+      "en": "Tambo Quirquincho Museum",
+      "zh": "基尔金乔驿馆博物馆",
+      "qu": "Museo Tambo Quirquincho"
+    },
+    "area": "Plaza Alonso de Mendoza",
+    "zone": "Centro",
+    "tip": {
+      "es": "Mira el patio y la disposición de la antigua posada antes de entrar a la exposición abierta ese día.",
+      "en": "Look at the courtyard and former inn layout before visiting the exhibition open that day.",
+      "zh": "先看老驿馆的内院和布局，再参观当天开放的展览。",
+      "qu": "Ñawpa samana wasipa kanchanta qhaway; qhipata chay punchaw kichasqa rikuchiyta rikuy."
+    }
+  },
+  {
+    "slug": "mercado-lanza",
+    "name": {
+      "es": "Mercado Lanza",
+      "en": "Lanza Market",
+      "zh": "兰萨市场",
+      "qu": "Mercado Lanza"
+    },
+    "area": "Plaza Mayor de San Francisco",
+    "zone": "Centro",
+    "tip": {
+      "es": "Sube por los pasillos hasta los puestos de comida y elige dónde parar después de mirar qué se está sirviendo.",
+      "en": "Follow the aisles up to the food stalls and see what is being served before choosing where to stop.",
+      "zh": "沿通道上到餐饮摊位，看看当天做什么，再选一家坐下。",
+      "qu": "Qhatu ukhunta wichariy mikuy k'itikunakama; ima mikuy kasqanta qhawaspa akllay."
+    }
+  },
+  {
+    "slug": "killi-killi",
+    "name": {
+      "es": "Mirador Killi Killi",
+      "en": "Killi Killi Lookout",
+      "zh": "基利基利观景台",
+      "qu": "Mirador Killi Killi"
+    },
+    "area": "Villa Pabón",
+    "zone": "Miradores",
+    "tip": {
+      "es": "Desde la plataforma gira hacia el centro y luego hacia el Illimani para leer la forma de la hoyada.",
+      "en": "Turn from the downtown basin toward Illimani to see how the city sits in the valley.",
+      "zh": "在平台上先望市中心，再转向伊伊马尼山，看城区如何铺展在盆地里。",
+      "qu": "Qhawana patamanta llaqta chawpita qhaway; qhipata Illimani urquman kutiriy."
+    }
+  },
+  {
+    "slug": "el-monticulo",
+    "name": {
+      "es": "Mirador El Montículo",
+      "en": "El Montículo Lookout",
+      "zh": "蒙蒂库洛观景台",
+      "qu": "Mirador El Montículo"
+    },
+    "area": "Sopocachi",
+    "zone": "Miradores",
+    "tip": {
+      "es": "Recorre el jardín antes de asomarte sobre Sopocachi y vuelve por el arco para fotografiar el acceso.",
+      "en": "Cross the garden before looking out over Sopocachi, then return by the arch for a photograph of the entrance.",
+      "zh": "先穿过花园俯瞰索波卡奇，回来时从拱门方向拍入口。",
+      "qu": "T'ika kanchata chimpay Sopocachita qhawanaykipaq; kutimuptiki punkuta qhaway."
+    }
+  },
+  {
+    "slug": "laikakota",
+    "name": {
+      "es": "Parque Mirador Laikakota",
+      "en": "Laikakota Viewpoint Park",
+      "zh": "莱卡科塔观景公园",
+      "qu": "Parque Mirador Laikakota"
+    },
+    "area": "Miraflores",
+    "zone": "Centro",
+    "tip": {
+      "es": "Camina hasta el mirador para alinear los barrios de la ladera con el Illimani en un mismo panorama.",
+      "en": "Walk up to the lookout to align the hillside districts and Illimani in one panorama.",
+      "zh": "走到观景台，把坡地街区与伊伊马尼山收进同一幅全景。",
+      "qu": "Qhawana patakama puriy; urqu waqtapi kitikunata Illimaniwan kuska qhaway."
+    }
+  },
+  {
+    "slug": "plaza-abaroa",
+    "name": {
+      "es": "Plaza Abaroa",
+      "en": "Abaroa Square",
+      "zh": "阿瓦罗阿广场",
+      "qu": "Plaza Abaroa"
+    },
+    "area": "Sopocachi",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Usa la plaza como pausa entre el Montículo y las calles de Sopocachi y rodea el monumento a Eduardo Abaroa.",
+      "en": "Use the square as a pause between the Montículo and Sopocachi’s streets and circle the Eduardo Abaroa monument.",
+      "zh": "把这里作为蒙蒂库洛与索波卡奇街区之间的休息点，绕看阿瓦罗阿纪念像。",
+      "qu": "Kay kanchapi samay; Eduardo Abaroapa yuyarina ruminta muyuy."
+    }
+  },
+  {
+    "slug": "plaza-espana",
+    "name": {
+      "es": "Plaza España",
+      "en": "Spain Square",
+      "zh": "西班牙广场",
+      "qu": "Plaza España"
+    },
+    "area": "Sopocachi",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Detente en la plaza antes de subir al Montículo y encuadra sus árboles con el movimiento del barrio al fondo.",
+      "en": "Pause in the square before climbing to the Montículo and frame its trees against the busy neighbourhood.",
+      "zh": "上蒙蒂库洛之前在广场歇脚，把树木和街区日常一起拍下来。",
+      "qu": "Montículoman manaraq wicharispa kanchapi samay; sach'akunata kitiwan kuska qhaway."
+    }
+  },
+  {
+    "slug": "estadio-hernando-siles",
+    "name": {
+      "es": "Estadio Hernando Siles",
+      "en": "Hernando Siles Stadium",
+      "zh": "埃尔南多·西莱斯体育场",
+      "qu": "Estadio Hernando Siles"
+    },
+    "area": "Miraflores",
+    "zone": "Centro",
+    "tip": {
+      "es": "Da una vuelta por el exterior para ver cómo el estadio se abre a Miraflores y busca la puerta de tu sector si hay partido.",
+      "en": "Circle the exterior to see how the stadium opens onto Miraflores and locate your gate on match day.",
+      "zh": "绕看体育场外部与米拉弗洛雷斯街区的衔接，比赛日先找清票面对应的入口。",
+      "qu": "Pukllana wasi hawanta muyuy; pukllay punchaw ticketniykiq punkunta maskay."
+    }
+  },
+  {
+    "slug": "teatro-municipal",
+    "name": {
+      "es": "Teatro Municipal Alberto Saavedra Pérez",
+      "en": "Alberto Saavedra Pérez Municipal Theatre",
+      "zh": "阿尔韦托·萨维德拉·佩雷斯市立剧院",
+      "qu": "Teatro Municipal Alberto Saavedra Pérez"
+    },
+    "area": "Indaburo y Jenaro Sanjinés",
+    "zone": "Centro",
+    "tip": {
+      "es": "Mira la fachada con luz de día y regresa para la función que hayas elegido en cartelera.",
+      "en": "See the façade in daylight and return for the performance you select from the programme.",
+      "zh": "白天看剧院外立面，按节目单选好演出再回来。",
+      "qu": "Punchawpi wasipa ñawpaq uyanta qhaway; akllasqayki rikuchiyman kutiy."
+    }
+  },
+  {
+    "slug": "iglesia-santo-domingo",
+    "name": {
+      "es": "Templo de Santo Domingo",
+      "en": "Santo Domingo Church",
+      "zh": "圣多明各教堂",
+      "qu": "Templo de Santo Domingo"
+    },
+    "area": "Ingavi y Yanacocha",
+    "zone": "Centro",
+    "tip": {
+      "es": "Acércate a la portada de piedra para fijarte en la decoración y deja libre el acceso si hay misa.",
+      "en": "Approach the stone entrance to see the decoration and keep the doorway clear during services.",
+      "zh": "走近看石门饰纹，礼拜时给出入口留出空间。",
+      "qu": "Rumi punkuman asuy llimp'ikunata qhawanaykipaq; misa kaptin punkuta kichasqata saqiy."
+    }
+  },
+  {
+    "slug": "museo-litoral",
+    "name": {
+      "es": "Museo del Litoral Boliviano",
+      "en": "Bolivian Coastal Museum",
+      "zh": "玻利维亚海岸博物馆",
+      "qu": "Museo del Litoral Boliviano"
+    },
+    "area": "Calle Jaén",
+    "zone": "Centro",
+    "tip": {
+      "es": "Sigue los mapas de la exposición para situar el litoral del Pacífico antes de examinar los objetos.",
+      "en": "Follow the exhibition maps to locate the Pacific coast before looking closely at the objects.",
+      "zh": "先用展厅地图找到太平洋沿岸，再细看馆内实物。",
+      "qu": "Rikuchiypi suyup qillqakunata qhaway mama quchapa patanta tarinaykipaq; qhipata imakunata rikuy."
+    }
+  },
+  {
+    "slug": "casa-murillo",
+    "name": {
+      "es": "Casa Museo Pedro Domingo Murillo",
+      "en": "Pedro Domingo Murillo House Museum",
+      "zh": "佩德罗·多明戈·穆里略故居博物馆",
+      "qu": "Casa Museo Pedro Domingo Murillo"
+    },
+    "area": "Calle Jaén",
+    "zone": "Centro",
+    "tip": {
+      "es": "Observa el trazado doméstico de la casa y usa los retratos y objetos para seguir la historia de Murillo.",
+      "en": "Notice the house’s domestic layout and follow Murillo’s story through portraits and objects.",
+      "zh": "先看故居的生活空间，再顺着肖像和物件了解穆里略的经历。",
+      "qu": "Wasipa ukhunta qhaway; Murillopa rikch'ayninwan imankunawan kawsayninta yachay."
+    }
+  },
+  {
+    "slug": "museo-costumbrista",
+    "name": {
+      "es": "Museo Costumbrista Juan de Vargas",
+      "en": "Juan de Vargas Museum of Customs",
+      "zh": "胡安·德·巴尔加斯民俗博物馆",
+      "qu": "Museo Costumbrista Juan de Vargas"
+    },
+    "area": "Calle Jaén",
+    "zone": "Centro",
+    "tip": {
+      "es": "Mira con calma las escenas en miniatura para identificar trajes y celebraciones paceñas.",
+      "en": "Study the miniature scenes to identify La Paz costumes and celebrations.",
+      "zh": "慢慢看微缩场景，辨认拉巴斯当地的服装和节庆。",
+      "qu": "Huch'uy rikuchiykunata allinta qhaway; La Pazpa p'achankunata rayminkunata ima riqsiy."
+    }
+  },
+  {
+    "slug": "museo-metales-preciosos",
+    "name": {
+      "es": "Museo de Metales Preciosos Precolombinos",
+      "en": "Museum of Pre-Columbian Precious Metals",
+      "zh": "前哥伦布时期贵金属博物馆",
+      "qu": "Museo de Metales Preciosos Precolombinos"
+    },
+    "area": "Calle Jaén",
+    "zone": "Centro",
+    "tip": {
+      "es": "Compara las formas de los adornos y busca en las cartelas qué culturas trabajaron cada pieza.",
+      "en": "Compare the forms of the ornaments and read the labels for the cultures that made each piece.",
+      "zh": "对照不同饰件的造型，读展签了解各件器物所属的文化。",
+      "qu": "Sumachana imakunata tupachiy; qillqakunamanta pi rurashanta yachay."
+    }
+  },
+  {
+    "slug": "museo-instrumentos-musicales",
+    "name": {
+      "es": "Museo de Instrumentos Musicales de Bolivia",
+      "en": "Museum of Musical Instruments of Bolivia",
+      "zh": "玻利维亚乐器博物馆",
+      "qu": "Museo de Instrumentos Musicales de Bolivia"
+    },
+    "area": "Calle Jaén",
+    "zone": "Centro",
+    "tip": {
+      "es": "Compara los instrumentos de cuerda y viento y fíjate en cómo cambian sus materiales y formas.",
+      "en": "Compare strings and wind instruments, paying attention to the different materials and shapes.",
+      "zh": "对照弦乐器和吹奏乐器，留意材料与造型的差异。",
+      "qu": "Waskayuq takinakunata phukuna takinakunawan tupachiy; imamanta rurasqa kasqanta qhaway."
+    }
+  },
+  {
+    "slug": "prado-paceno",
+    "name": {
+      "es": "Prado Paceño",
+      "en": "El Prado Promenade",
+      "zh": "拉巴斯普拉多大道",
+      "qu": "Prado Paceño"
+    },
+    "area": "Avenida 16 de Julio",
+    "zone": "Centro",
+    "tip": {
+      "es": "Sigue el paseo central de la avenida y busca un cruce señalizado antes de acercarte a sus edificios.",
+      "en": "Follow the central promenade and use a marked crossing before approaching the buildings beside it.",
+      "zh": "沿大道中央步道走，到有标线的路口再过街看两侧建筑。",
+      "qu": "Hatun ñanpa chawpinta puriy; wasikunaman chayanaykipaq señalyuq ñanta chimpay."
+    }
+  },
+  {
+    "slug": "faro-murillo",
+    "name": {
+      "es": "Faro Murillo",
+      "en": "Murillo Lighthouse Monument",
+      "zh": "穆里略灯塔纪念碑",
+      "qu": "Faro Murillo"
+    },
+    "area": "Cerro Murillo",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Encuadra el monumento en primer plano y gira después hacia Sopocachi y El Alto para comparar las laderas.",
+      "en": "Frame the monument in the foreground, then turn toward Sopocachi and El Alto to compare the slopes.",
+      "zh": "先把纪念碑放在前景，再转向索波卡奇和埃尔阿尔托看两侧山坡。",
+      "qu": "Yuyarina rumita ñawpaqman churay; qhipata Sopocachiman El Altoman ima qhaway."
+    }
+  },
+  {
+    "slug": "mallasa-zoologico",
+    "name": {
+      "es": "Bioparque Municipal Vesty Pakos",
+      "en": "Vesty Pakos Municipal Biopark",
+      "zh": "韦斯蒂·帕科斯市立生物公园",
+      "qu": "Bioparque Municipal Vesty Pakos"
+    },
+    "area": "Mallasa",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Lee los paneles dedicados a fauna andina y sigue el circuito sin alimentar a los animales.",
+      "en": "Read the signs about Andean wildlife and follow the circuit without feeding the animals.",
+      "zh": "边走边读安第斯动物介绍牌，沿园内动线参观。",
+      "qu": "Andespa uywankunamanta qillqakunata ñawiriy; ñanta qatipay, uywakunaman ama mikuyta quy."
+    }
+  },
+  {
+    "slug": "plaza-alonso-de-mendoza",
+    "name": {
+      "es": "Plaza Alonso de Mendoza",
+      "en": "Alonso de Mendoza Square",
+      "zh": "阿隆索·德·门多萨广场",
+      "qu": "Plaza Alonso de Mendoza"
+    },
+    "area": "San Sebastián",
+    "zone": "Centro",
+    "tip": {
+      "es": "Ubica el monumento al fundador y mira la fachada del Tambo Quirquincho desde el espacio abierto.",
+      "en": "Find the founder’s monument and view the Tambo Quirquincho façade from the open square.",
+      "zh": "先找建城人物纪念像，再从广场开阔处望向基尔金乔驿馆外墙。",
+      "qu": "Llaqtata paqarichiqpa yuyarina ruminta maskay; kanchamanta Tambo Quirquinchopa uyanta qhaway."
+    }
+  }
+]

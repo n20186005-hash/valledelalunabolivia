@@ -178,18 +178,7 @@ export function generateStaticParams() {
   ];
 }
 
-import { generateSchema } from "../schema";
 import HtmlLangSetter from "@/components/HtmlLangSetter";
-
-function SchemaScript({ locale }: { locale: string }) {
-  const schema = generateSchema(locale);
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
-}
 
 export default async function LocaleLayout({
   children,
@@ -205,7 +194,6 @@ export default async function LocaleLayout({
     <>
       {/* 动态设置 <html lang> 属性（客户端组件） */}
       <HtmlLangSetter htmlLang={htmlLang} />
-      <SchemaScript locale={locale} />
       {children}
     </>
   );

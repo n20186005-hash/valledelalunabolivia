@@ -1,53 +1,19 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from "next";
+import { locales, nearbyAlternates, nearbyPath, nearbyPlaces } from "@/lib/nearby";
+import { absoluteUrl } from "@/site-config";
 
-export const dynamic = 'force-static';
+export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = `https://${process.env.CURRENT_SITE_DOMAIN || 'valledelalunabolivia.com'}`;
-
-  const languages = {
-    es: `${baseUrl}/es`,
-    en: `${baseUrl}/en`,
-    zh: `${baseUrl}/zh`,
-    qu: `${baseUrl}/qu`,
-  };
-
-  return [
-    {
-      url: `${baseUrl}/es`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-      alternates: {
-        languages,
-      },
-    },
-    {
-      url: `${baseUrl}/en`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-      alternates: {
-        languages,
-      },
-    },
-    {
-      url: `${baseUrl}/zh`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-      alternates: {
-        languages,
-      },
-    },
-    {
-      url: `${baseUrl}/qu`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.9,
-      alternates: {
-        languages,
-      },
-    },
-  ];
+  const homeAlternates = { languages: {
+    es: absoluteUrl("/es"), en: absoluteUrl("/en"), zh: absoluteUrl("/zh"), qu: absoluteUrl("/qu"),
+    "x-default": absoluteUrl("/es"),
+  } };
+  return locales.flatMap((locale) => [
+    { url: absoluteUrl(`/${locale}`), alternates: homeAlternates },
+    { url: absoluteUrl(nearbyPath(locale)), alternates: { languages: nearbyAlternates() } },
+    ...nearbyPlaces.map(({ slug }) => ({
+      url: absoluteUrl(nearbyPath(locale, slug)), alternates: { languages: nearbyAlternates(slug) },
+    })),
+  ]);
 }
