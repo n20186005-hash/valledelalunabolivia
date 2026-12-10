@@ -525,5 +525,90 @@
       "zh": "先找建城人物纪念像，再从广场开阔处望向基尔金乔驿馆外墙。",
       "qu": "Llaqtata paqarichiqpa yuyarina ruminta maskay; kanchamanta Tambo Quirquinchopa uyanta qhaway."
     }
+  },
+  {
+    "slug": "calle-sagarnaga",
+    "name": {
+      "es": "Calle Sagárnaga",
+      "en": "Sagárnaga Street",
+      "zh": "萨加纳加街",
+      "qu": "Calle Sagárnaga"
+    },
+    "area": "San Francisco",
+    "zone": "Centro",
+    "tip": {
+      "es": "Sube desde San Francisco hasta Linares y compara los talleres y tiendas de la cuesta.",
+      "en": "Walk uphill from San Francisco to Linares past workshops and shops.",
+      "zh": "从圣方济各广场沿坡路上行至利纳雷斯街，沿途看手工作坊和店铺。",
+      "qu": "San Franciscomanta Linarezman wichariy; maki llamk'ana wasikunata qhaway."
+    }
+  },
+  {
+    "slug": "palacio-quemado",
+    "name": {
+      "es": "Palacio Quemado",
+      "en": "Palacio Quemado",
+      "zh": "克马多宫",
+      "qu": "Palacio Quemado"
+    },
+    "area": "Plaza Murillo",
+    "zone": "Centro",
+    "tip": {
+      "es": "Observa el antiguo palacio de gobierno desde plaza Murillo y busca su balcón central.",
+      "en": "View the former government palace from Plaza Murillo and look for its central balcony.",
+      "zh": "在穆里略广场看旧政府宫外观，留意正中的阳台。",
+      "qu": "Murillo kanchamanta ñawpa kamachiy wasita qhaway; chawpi balconta maskay."
+    }
+  },
+  {
+    "slug": "chualluma",
+    "name": {
+      "es": "Chualluma",
+      "en": "Chualluma",
+      "zh": "丘亚尤马彩绘街区",
+      "qu": "Chualluma"
+    },
+    "area": "Chualluma",
+    "zone": "Miradores",
+    "tip": {
+      "es": "Mira las fachadas de colores desde el teleférico rojo y dedica otro tramo a los murales de las calles del barrio.",
+      "en": "See the colourful façades from the Red Line cable car, then set aside time for the murals on neighbourhood streets.",
+      "zh": "先从红线缆车俯看成片的彩色外墙，再留一段时间到街巷里看壁画。",
+      "qu": "Puka teleféricomanta llimp'isqa wasikunata qhaway; chaymanta kitipa ñankunapi perqa siq'ikunata qhaway."
+    }
+  },
+  {
+    "slug": "parque-urbano-central",
+    "name": {
+      "es": "Parque Urbano Central",
+      "en": "Central Urban Park",
+      "zh": "中央城市公园",
+      "qu": "Parque Urbano Central"
+    },
+    "area": "Parque Urbano Central",
+    "zone": "Centro",
+    "tip": {
+      "es": "Recorre a pie los espacios abiertos y las áreas deportivas del parque en el fondo del valle.",
+      "en": "Walk through the park's open spaces and sports areas on the valley floor.",
+      "zh": "沿公园开放的步道穿过绿地和运动区，看看谷底的城市休闲空间。",
+      "qu": "Wayq'u urayninpi parquepa kichasqa kitikunanta pukllana kitikunantawan chakillapi puriy."
+    }
+  },
+  {
+    "slug": "cementerio-general",
+    "name": {
+      "es": "Cementerio General de La Paz",
+      "en": "La Paz General Cemetery",
+      "zh": "拉巴斯总公墓",
+      "qu": "La Pazpa hatun aya p’ampanan"
+    },
+    "area": "Callampaya",
+    "zone": "Centro",
+    "tip": {
+      "es": "Entra por la avenida Baptista y recorre las avenidas de mausoleos sin interrumpir las visitas familiares.",
+      "en": "Enter on Avenida Baptista and walk the avenues of mausoleums while giving visiting families space.",
+      "zh": "从巴蒂斯塔大道入口进入，沿陵墓之间的主道参观，给来祭扫的家属留出空间。",
+      "qu": "Baptista ñanmanta yaykuy; aya p’ampanakunapa ñanninta puriy, ayllukunata ama hark’aychu."
+    }
   }
 ]

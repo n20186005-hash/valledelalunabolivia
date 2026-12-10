@@ -122,5 +122,25 @@
   "estadio-hernando-siles": {
     "image": "/nearby/estadio-hernando-siles.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Hernando_Siles_Stadium_-_La_Paz.jpg"
+  },
+  "calle-sagarnaga": {
+    "image": "/nearby/calle-sagarnaga.webp",
+    "source": "https://www.guidebolivia.com/lapaz/es_sagarnaga.htm"
+  },
+  "palacio-quemado": {
+    "image": "/nearby/palacio-quemado.webp",
+    "source": "https://www.planet2go.de/bolivien/la-paz-sehenswuerdigkeiten/"
+  },
+  "chualluma": {
+    "image": "/nearby/chualluma.webp",
+    "source": "https://thepartyingtraveler.com/2019/12/16/how-to-visit-the-colorful-neighborhood-of-chualluma-in-la-paz/"
+  },
+  "parque-urbano-central": {
+    "image": "/nearby/parque-urbano-central.webp",
+    "source": "https://www.tripadvisor.es/Attraction_Review-g294072-d7724953-Reviews-Parque_Urbano_Central-La_Paz_La_Paz_Department.html"
+  },
+  "cementerio-general": {
+    "image": "/nearby/cementerio-general.webp",
+    "source": "https://www.civitatis.com/mx/la-paz-bolivia/tour-la-paz-cementerio-general/"
   }
 }

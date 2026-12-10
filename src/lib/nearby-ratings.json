@@ -68,5 +68,89 @@
     "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d318828-Reviews-Mirador_Laikakota-La_Paz_La_Paz_Department.html",
     "rating": 4.1,
     "count": 161
+  },
+  "catedral-metropolitana": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d5036721-Reviews-Catedral_Basilica_Menor_de_Nuestra_Senora_de_la_Paz-La_Paz_La_Paz_Department.html",
+    "rating": 4.1,
+    "count": 198,
+    "consultedOn": "2026-12-10"
+  },
+  "basilica-san-francisco": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d317325-Reviews-Iglesia_de_San_Francisco-La_Paz_La_Paz_Department.html",
+    "rating": 4.3,
+    "count": 1031,
+    "consultedOn": "2026-12-10"
+  },
+  "mercado-de-las-brujas": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d7231160-Reviews-Mercado_de_Las_Brujas-La_Paz_La_Paz_Department.html",
+    "rating": 3.9,
+    "count": 1323,
+    "consultedOn": "2026-12-10"
+  },
+  "museo-nacional-de-arte": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d318835-Reviews-National_Museum_of_Art_Museo_Nacional_de_Arte-La_Paz_La_Paz_Department.html",
+    "rating": 4.1,
+    "count": 104,
+    "consultedOn": "2026-12-10"
+  },
+  "el-monticulo": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d4677746-Reviews-Parque_del_Monticulo-La_Paz_La_Paz_Department.html",
+    "rating": 4.2,
+    "count": 125,
+    "consultedOn": "2026-12-10"
+  },
+  "teatro-municipal": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d7727686-Reviews-Teatro_Municipal_de_La_Paz-La_Paz_La_Paz_Department.html",
+    "rating": 4.0,
+    "count": 10,
+    "consultedOn": "2026-12-10"
+  },
+  "museo-litoral": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d12152509-Reviews-Museo_Litoral_Boliviano-La_Paz_La_Paz_Department.html",
+    "rating": 3.7,
+    "count": 6,
+    "consultedOn": "2026-12-10"
+  },
+  "casa-murillo": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d554766-Reviews-Museo_Murillo-La_Paz_La_Paz_Department.html",
+    "rating": 4.0,
+    "count": 42,
+    "consultedOn": "2026-12-10"
+  },
+  "museo-instrumentos-musicales": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d318830-Reviews-Museum_of_Musical_Instruments_Museo_Instrumentos_Musicales_de_Bolivia-La_Paz_La_Paz_Department.html",
+    "rating": 4.5,
+    "count": 194,
+    "consultedOn": "2026-12-10"
+  },
+  "prado-paceno": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d7298546-Reviews-Paseo_El_Prado-La_Paz_La_Paz_Department.html",
+    "rating": 4.4,
+    "count": 26,
+    "consultedOn": "2026-12-10"
+  },
+  "calle-sagarnaga": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d3729603-Reviews-Calle_Sagarnaga-La_Paz_La_Paz_Department.html",
+    "rating": 4.2,
+    "count": 936,
+    "consultedOn": "2026-12-10"
+  },
+  "palacio-quemado": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d554771-Reviews-Palacio_Quemado-La_Paz_La_Paz_Department.html",
+    "rating": 4.0,
+    "count": 231,
+    "consultedOn": "2026-12-10"
+  },
+  "parque-urbano-central": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d7724953-Reviews-Parque_Urbano_Central-La_Paz_La_Paz_Department.html",
+    "rating": 3.9,
+    "count": 67,
+    "consultedOn": "2026-12-10"
+  },
+  "cementerio-general": {
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294072-d4604203-Reviews-Cementerio_General-La_Paz_La_Paz_Department.html",
+    "rating": 4.1,
+    "count": 102,
+    "consultedOn": "2026-12-10"
   }
 }

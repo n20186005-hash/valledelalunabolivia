@@ -4,6 +4,18 @@ type Visit = { hours: string; tickets?: string; operator?: string };
 type LocalVisit = Record<NearbyLocale, Visit>;
 
 export const nearbyVisit: Partial<Record<string, LocalVisit>> = {
+  "cementerio-general": {
+    es: { hours: "Todos los días 08:00–16:00.", tickets: "Consulta en la entrada las condiciones para recorridos guiados." },
+    en: { hours: "Daily 08:00–16:00.", tickets: "Ask at the entrance about arrangements for guided visits." },
+    zh: { hours: "每日 08:00–16:00。", tickets: "导览安排可在入口咨询。" },
+    qu: { hours: "Sapa punchaw 08:00–16:00.", tickets: "Punkupi pusasqa watukuykunamanta tapuy." },
+  },
+  "palacio-quemado": {
+    es: { hours: "Visita la fachada de día. La visita interior es programada.", tickets: "La vista desde la plaza es gratuita." },
+    en: { hours: "See the façade in daylight. Indoor visits are scheduled.", tickets: "Free to view from the square." },
+    zh: { hours: "白天适合看外观，室内参观按预约安排。", tickets: "在广场观看外观免费。" },
+    qu: { hours: "Punchawpi wasipa uyanta qhaway. Ukhuman yaykuyqa wakichisqa pachallapi.", tickets: "Kanchamanta qhawayqa qullqinnaqmi." },
+  },
   "valle-de-las-animas": {
     es: { hours: "Acceso abierto. Planifica la salida antes de las 16:00.", tickets: "Entrada gratuita." },
     en: { hours: "Open access. Plan to leave by 16:00.", tickets: "Free admission." },

@@ -29,6 +29,33 @@ const operators: Record<string, { source: string; copy: Record<NearbyLocale, str
       qu: "Kay llapa runapaq kitiqa La Paz llaqta kamachiypa kiti huñunpi kashan.",
     },
   },
+  cemetery: {
+    source: "https://lapaz.bo/cementerios-de-la-paz-gamlp/",
+    copy: {
+      es: "La Entidad Descentralizada Municipal de Cementerios de La Paz gestiona el Cementerio General.",
+      en: "La Paz’s municipal cemetery authority, the Entidad Descentralizada Municipal de Cementerios, runs the General Cemetery.",
+      zh: "总公墓由拉巴斯市立公墓管理机构负责运营。",
+      qu: "La Pazpa Entidad Descentralizada Municipal de Cementerios nisqa t'aqan hatun aya p'ampanata qhawan.",
+    },
+  },
+  palace: {
+    source: "https://lapaz.bo/turismo/centro-palacio-de-gobierno/",
+    copy: {
+      es: "El Palacio Quemado es el histórico Palacio de Gobierno del Estado boliviano. La Alcaldía indica que las visitas al interior son programadas.",
+      en: "Palacio Quemado is Bolivia’s historic Government Palace. The city lists indoor visits as scheduled visits.",
+      zh: "克马多宫是玻利维亚的历史政府宫。拉巴斯市旅游部门将室内参观列为预约安排。",
+      qu: "Palacio Quemadoqa Bolivia suyupa ñawpa kamachiy wasinmi. Llaqta kamachiyqa ukhuman yaykuna watukuy pachata wakichisqa kananpaq nin.",
+    },
+  },
+  chualluma: {
+    source: "https://bolivianexpress.org/magazine-sub-item/1024",
+    copy: {
+      es: "Chualluma es un barrio residencial. Sus vecinos participaron en el proyecto de murales del programa Mi Barrio, Mi Hogar.",
+      en: "Chualluma is a residential neighbourhood. Residents took part in its mural project under the Mi Barrio, Mi Hogar programme.",
+      zh: "丘亚尤马是居民社区，当地居民参与了「我的街区，我的家」计划下的壁画项目。",
+      qu: "Chuallumaqa runakuna tiyanku chay kitimi. Tiyakuqkuna Mi Barrio, Mi Hogar nisqa perqa siq'i llamk'aypi yanaparqanku.",
+    },
+  },
   "municipal-museum": {
     source: "https://lapaz.bo/agendajiwaki/contactos/",
     copy: {

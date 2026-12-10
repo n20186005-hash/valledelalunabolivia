@@ -10,7 +10,7 @@ export type Place = (typeof places)[number];
 export const nearbyPlaces = places;
 export const nearbyPhotos: Record<string, { image: string; source: string }> = photos;
 
-export const nearbyRatings: Partial<Record<string, { url: string; rating: number; count: number }>> = ratings;
+export const nearbyRatings: Partial<Record<string, { url: string; rating: number; count: number; consultedOn?: string }>> = ratings;
 
 export function isNearbyLocale(locale: string): locale is NearbyLocale {
   return locales.some((item) => item === locale);
@@ -30,7 +30,7 @@ export function nearbyAlternates(slug?: string) {
   };
 }
 
-export const nearbyDetails: Record<string, { address: string; manager: string; related: string; background: Record<NearbyLocale, string>; focus: Record<NearbyLocale, string> }> = details;
+export const nearbyDetails: Record<string, { address: string; manager: string; related: string; background: Record<NearbyLocale, string>; focus: Record<NearbyLocale, string>; arrival?: Record<NearbyLocale, string>; source?: string }> = details;
 
 export function placeAddress(place: Place) {
   return `${nearbyDetails[place.slug].address}, La Paz, Bolivia`;
@@ -54,6 +54,8 @@ export function placeDirections(destination: Place, origin?: Place, walking = fa
 }
 
 export function placeTourism(place: Place) {
+  const source = nearbyDetails[place.slug].source;
+  if (source) return source;
   if (place.slug === "valle-de-las-animas") return "https://lapaz.bo/turismo/sur-valle-de-las-animas/";
   if (place.slug === "jardin-japones") return "https://lapaz.bo/turismo/sur-jardin-japones/";
   if (place.slug === "tambo-quirquincho") return "https://lapaz.bo/agendajiwaki/tambo-quirquincho/";

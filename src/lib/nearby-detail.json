@@ -525,5 +525,125 @@
       "zh": "先在广场开阔处看两者的关系，再分别走近。",
       "qu": "Kichasqa kitimanta iskayninta qhaway, chaymanta sapanman asuy."
     }
+  },
+  "calle-sagarnaga": {
+    "address": "Calle Sagárnaga, esquina Linares",
+    "manager": "civic",
+    "related": "basilica-san-francisco",
+    "background": {
+      "es": "La calle dio alojamiento a viajeros que recorrían antiguas rutas comerciales y hoy concentra tiendas de artesanía.",
+      "en": "The street once offered lodging to travellers on old trade routes and now has a concentration of craft shops.",
+      "zh": "旧时商路上的旅人曾在这条街歇脚，如今坡道两侧聚集了手工艺品店。",
+      "qu": "Ñawpa p'unchawkunapi puriqkuna kay ñanpi samarqanku; kunan maki rurasqakunata kaypi rantichinku."
+    },
+    "focus": {
+      "es": "En la esquina de Linares encuadra la pendiente y las fachadas desde la acera. Deja la visita a los puestos rituales para la calle Linares.",
+      "en": "At Linares, frame the slope and façades from the pavement. Visit the ritual stalls separately on Calle Linares.",
+      "zh": "在利纳雷斯街口从人行道拍坡道和外墙。要看传统祭祀用品摊位，再转入利纳雷斯街。",
+      "qu": "Linarez k'uchupi wichay ñanta wasikunapa uyantawan qhaway. Iñiy qhatukunata Linarez ñanpi sapan watukuy."
+    },
+    "arrival": {
+      "es": "Camina desde la plaza San Francisco. La subida empieza junto al conjunto franciscano.",
+      "en": "Walk from Plaza San Francisco. The climb starts beside the Franciscan complex.",
+      "zh": "从圣方济各广场步行，坡路从圣方济各会建筑群旁开始。",
+      "qu": "San Francisco kanchamanta chakillapi puriy. Wichay ñan San Francisco wasipa qayllanpi qallarin."
+    },
+    "source": "https://www.lapazlife.com/places/sagarnaga-street-calle-sagarnaga/"
+  },
+  "palacio-quemado": {
+    "address": "Calle Ayacucho, Plaza Murillo",
+    "manager": "palace",
+    "related": "plaza-murillo",
+    "background": {
+      "es": "Su nombre recuerda el incendio del siglo XIX. La fachada histórica se distingue de la torre moderna de la Casa Grande del Pueblo.",
+      "en": "Its name recalls a nineteenth-century fire. The historic façade stands apart from the modern tower of the Casa Grande del Pueblo.",
+      "zh": "宫名纪念十九世纪的一场火灾。历史立面与后方现代化的人民之家大楼形成鲜明对比。",
+      "qu": "Sutinqa XIX watakuna pachapi kaq ninata yuyarichin. Ñawpa wasipa uyanqa Casa Grande del Pueblo musuq hatun wasimanta hukniraymi."
+    },
+    "focus": {
+      "es": "Desde el lado peatonal de la plaza, alinea las columnas de la entrada con el balcón. El recorrido se concentra en el exterior.",
+      "en": "From the pedestrian part of the square, line up the entrance columns and balcony. Plan this as an exterior stop.",
+      "zh": "在广场的步行区把入口立柱和阳台对齐取景，本篇路线以宫殿外观为主。",
+      "qu": "Kanchapa chakip ñannimanta punkupa sayaq ruminkunata balconwan tupachiy. Hawallapi qhaway."
+    },
+    "arrival": {
+      "es": "Llega a pie por la calle Ayacucho y cruza a la zona peatonal de plaza Murillo.",
+      "en": "Approach on Calle Ayacucho and cross into the pedestrian area of Plaza Murillo.",
+      "zh": "沿阿亚库乔街步行，到穆里略广场后进入行人区。",
+      "qu": "Ayacucho ñanta chakillapi puriy, Murillo kanchapa chakip ñanninman chimpay."
+    },
+    "source": "https://lapaz.bo/turismo/centro-palacio-de-gobierno/"
+  },
+  "chualluma": {
+    "address": "Barrio Chualluma, ladera de La Paz",
+    "manager": "chualluma",
+    "related": "killi-killi",
+    "background": {
+      "es": "El proyecto de pintura iniciado en 2019 reunió a artistas y vecinos. Sus murales muestran oficios e historias del barrio.",
+      "en": "Starting in 2019, a painting project brought artists and residents together. Its murals depict local trades and stories.",
+      "zh": "2019 年开始的彩绘项目由艺术家与居民共同参与，壁画呈现了社区的职业和故事。",
+      "qu": "2019 watapi siq'i llamk'ayta artistakunawan tiyakuqkunawan qallarisqaku. Perqakunapi kitipa llamk'ayninta willakuynintawan rikuchinku."
+    },
+    "focus": {
+      "es": "Busca una escalera pública donde se vean varios planos de color. Respeta las entradas de las casas y pide permiso antes de retratar a alguien.",
+      "en": "Find public steps with several layers of colour in view. Keep doorways clear and ask before photographing people.",
+      "zh": "找一段公共台阶，把不同层次的色块纳入画面。给住宅入口留出空间，拍摄人物前先征得同意。",
+      "qu": "Llapa runapaq patakunamanta achka llimp'ikunata qhaway. Wasipa punkunta kichasqata saqiy; runata siq'inaykipaq ñawpaqta tapuy."
+    },
+    "arrival": {
+      "es": "La Línea Roja ofrece la vista aérea. Para el tramo a pie, marca Chualluma como destino y cuenta con escaleras y pendientes.",
+      "en": "Ride the Red Line for the aerial view. For the walk, set Chualluma as the destination and allow for steps and steep streets.",
+      "zh": "红线缆车能看空中全景。地面游览请把丘亚尤马设为目的地，预留走台阶和陡坡的时间。",
+      "qu": "Hanaqmanta qhawanaykipaq puka teleféricopi puriy. Chakillapi rinaykipaq Chuallumata maskay; patakuna wichaykunapas kan."
+    },
+    "source": "https://bolivianexpress.org/magazine-sub-item/1024"
+  },
+  "parque-urbano-central": {
+    "address": "Parque Urbano Central, acceso por avenida del Ejército",
+    "manager": "civic",
+    "related": "laikakota",
+    "background": {
+      "es": "El parque reúne espacios de recreación y deporte de la ciudad. El municipio presentó un plan de renovación en septiembre de 2026.",
+      "en": "The park brings together recreation and sports areas. The city presented a renewal plan in September 2026.",
+      "zh": "公园汇集城市休闲和运动空间。市政府在 2026 年 9 月公布了改造计划。",
+      "qu": "Parquepi samana pukllana kitikuna huñusqa kanku. Llaqta kamachiyqa 2026 wata setiembre killapi musuqyachina yuyayta rikuchirqan."
+    },
+    "focus": {
+      "es": "Desde los senderos habilitados, encuadra los árboles del parque con los edificios del valle al fondo. Deja el mirador de Laikakota para una parada aparte.",
+      "en": "From open paths, frame the park's trees against the valley buildings. Keep the Laikakota lookout as a separate stop.",
+      "zh": "站在开放步道上，让公园树木与谷地建筑同框；莱卡科塔观景台可另排一站。",
+      "qu": "Kichasqa ñankunamanta sach'akunata wayq'upa wasinkunawan qhaway. Laikakota qhawanata sapan watukuy."
+    },
+    "arrival": {
+      "es": "Entra por avenida del Ejército y sigue la señalización de los recorridos habilitados.",
+      "en": "Enter from Avenida del Ejército and follow signs for open routes.",
+      "zh": "从军队大道一侧进入，按现场指示走开放路线。",
+      "qu": "Avenida del Ejército nisqamanta yaykuy; kichasqa ñankunapa señalkunanta qatipay."
+    },
+    "source": "https://lapaz.bo/parque-urbano-central-sera-revitalizado-con-50-proyectos-y-una-inversion-aproximada-de-bs-360-millones/"
+  },
+  "cementerio-general": {
+    "address": "Avenida Baptista 1199, Callampaya",
+    "manager": "cemetery",
+    "related": "calle-sagarnaga",
+    "source": "https://lapaz.bo/cementerios-de-la-paz-gamlp/",
+    "background": {
+      "es": "El cementerio reúne mausoleos familiares y galerías de nichos. La avenida Baptista lleva al arco de la entrada principal.",
+      "en": "The cemetery brings together family mausoleums and rows of burial niches. Avenida Baptista leads to the main entrance arch.",
+      "zh": "公墓内可以看到家族陵墓和成排的墓龛。巴蒂斯塔大道通向入口拱门。",
+      "qu": "Kay aya p’ampanapi ayllukunapa aya wasinkuna, achka aya t’aqakunapas kanku. Baptista ñan hatun punkuman apan."
+    },
+    "focus": {
+      "es": "Desde la entrada busca el arco y el eje del camino principal. Fotografía el conjunto sin encuadrar a las familias.",
+      "en": "At the entrance, frame the arch and the main avenue. Keep visiting families out of the picture.",
+      "zh": "从入口把石拱和主道的中轴线一起取景，避开前来祭扫的家属。",
+      "qu": "Yaykunamanta punkuta hatun ñantawan qhaway. Rikch’aypi watukuq ayllukunata ama churaychu."
+    },
+    "arrival": {
+      "es": "Toma la Línea Roja hasta la estación Cementerio. Desde allí camina hasta el acceso de avenida Baptista 1199.",
+      "en": "Take the Red Line to Cementerio station, then walk to the entrance at Avenida Baptista 1199.",
+      "zh": "搭红线缆车到公墓站，再步行至巴蒂斯塔大道 1199 号的入口。",
+      "qu": "Puka teleféricopi Cementerio sayanankama riy; chaymanta Baptista ñan 1199 punkuman chakillapi puriy."
+    }
   }
 }
