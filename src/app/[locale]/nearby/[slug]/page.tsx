@@ -1,3 +1,4 @@
+import { extraNearbyFaq } from "@/i18n/nearby-extra-faq";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -48,7 +49,7 @@ export default async function NearbyPlace(props: Props) {
   const detail = nearbyDetails[place.slug];
   const operator = operatorFor(detail.manager, locale);
   const arrival = detail.arrival?.[locale] ?? defaultArrival;
-  const advice = detail.arrival ? detail.focus[locale] : defaultAdvice;
+  const advice = detail.advice?.[locale] ?? defaultAdvice;
   const framing = detail.arrival ? detail.focus[locale] : defaultFraming;
   const nextPlace = nearbyPlaces.find((entry) => entry.slug === detail.related);
   const onFoot = !["valle-de-las-animas", "muela-del-diablo", "jardin-japones", "killi-killi", "faro-murillo", "mallasa-zoologico", "chualluma"].includes(place.slug);
@@ -81,6 +82,11 @@ export default async function NearbyPlace(props: Props) {
     nextLink, <a key="map" href={map}>{placeQuery(place)}</a>,
     basics.time, basics.practice, basics.stay,
   ];
+  const extraFaq = extraNearbyFaq[place.slug]?.[locale];
+  if (extraFaq) {
+    questions.push(extraFaq[0]);
+    answers.push(extraFaq[1]);
+  }
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction",
     name, description, url, hasMap: map,
@@ -95,9 +101,17 @@ export default async function NearbyPlace(props: Props) {
         {rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>}
       </>}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      <section className="nearby-info" aria-labelledby="nearby-management">
+        <h2 id="nearby-management" className="section-title">{copy.about} {name}</h2>
+        <p><strong>{copy.manager}</strong> · {manager}</p>
+        {visit?.operator && <p>{operator.text}</p>}
+        <p>{detail.background[locale]}</p>
+        <p><a href={detail.source || detail.manager === "civic" || place.slug === "museo-nacional-de-arte" ? source : operator.source}>{t.source}</a></p>
+      </section>
       <section>
         <h2 className="section-title">{basics.label("explore")}</h2>
         <p>{description}</p>
+        <p>{arrival}</p>
       </section>
       <section>
         <h2 className="section-title">{t.plan}</h2>
@@ -108,13 +122,6 @@ export default async function NearbyPlace(props: Props) {
         <h2 className="section-title">{basics.label("see")}</h2>
         <p>{detail.focus[locale]}</p>
       </section>
-      <section className="nearby-info" aria-labelledby="nearby-management">
-        <h2 id="nearby-management" className="section-title">{copy.about} {name}</h2>
-        <p><strong>{copy.manager}</strong> · {manager}</p>
-        {visit?.operator && <p>{operator.text}</p>}
-        <p>{detail.background[locale]}</p>
-        <p><a href={detail.source || detail.manager === "civic" || place.slug === "museo-nacional-de-arte" ? source : operator.source}>{t.source}</a></p>
-      </section>
       <section>
         <h2 className="section-title">{t.info}</h2>
         <dl className="nearby-info">
@@ -122,6 +129,8 @@ export default async function NearbyPlace(props: Props) {
           <div><dt>{basics.label("locality")}</dt><dd>La Paz, Bolivia</dd></div>
           <div><dt>{t.address}</dt><dd>{address}</dd></div>
           <div><dt>{copy.manager}</dt><dd>{manager}</dd></div>
+          <div><dt>{t.hours}</dt><dd>{hours}</dd></div>
+          <div><dt>{t.tickets}</dt><dd>{admissionInfo}</dd></div>
           <div><dt>{basics.label("stop")}</dt><dd>{basics.time}</dd></div>
           <div><dt>{copy.reviews}</dt><dd><a href={rating?.url || map}>{ratingLabel || t.reviews}</a></dd></div>
         </dl>
@@ -146,7 +155,7 @@ export default async function NearbyPlace(props: Props) {
         <h3>{basics.label("history")}</h3>
         <p>{detail.background[locale]}</p>
         <h3>{basics.label("form")}</h3>
-        <p>{detail.focus[locale]}</p>
+        <p>{detail.form?.[locale] ?? detail.focus[locale]}</p>
         <h3>{basics.label("experience")}</h3>
         <p>{description}</p>
       </section>
@@ -154,7 +163,7 @@ export default async function NearbyPlace(props: Props) {
         <h2 className="section-title">{t.route}</h2>
         <ol>
           <li><a href={map}>{detail.address}</a></li>
-          <li>{description}</li>
+          <li>{detail.walk?.[locale] ?? detail.focus[locale]}</li>
           {nextRoute && <li>{copy.continue} {nextLink}. <a href={nextRoute}>{onFoot ? copy.walk : copy.transfer}</a></li>}
         </ol>
       </section>

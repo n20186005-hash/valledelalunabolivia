@@ -610,5 +610,39 @@
       "zh": "从巴蒂斯塔大道入口进入，沿陵墓之间的主道参观，给来祭扫的家属留出空间。",
       "qu": "Baptista ñanmanta yaykuy; aya p’ampanakunapa ñanninta puriy, ayllukunata ama hark’aychu."
     }
+  },
+  {
+    "slug": "parque-valle-del-sol",
+    "name": {
+      "es": "Parque Valle del Sol",
+      "en": "Valle del Sol Park",
+      "zh": "马亚萨太阳谷公园",
+      "qu": "Valle del Sol parki"
+    },
+    "area": "Mallasa",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Combina los juegos infantiles con un paseo por las áreas verdes de Mallasa.",
+      "en": "Combine the playgrounds with a walk through the green spaces of Mallasa.",
+      "zh": "先逛马亚萨公园的绿地，再带孩子去游乐区。",
+      "qu": "Mallasa q’umir kitikunapi puriy, chaymanta wawakunapa pukllananman riy."
+    }
+  },
+  {
+    "slug": "mirador-mallasilla",
+    "name": {
+      "es": "Mirador Mallasilla",
+      "en": "Mallasilla Viewpoint",
+      "zh": "马亚西利亚观景台",
+      "qu": "Mallasilla qhawana"
+    },
+    "area": "Mallasilla",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Busca la silueta del Cristo blanco entre las formaciones de roca de Mallasilla.",
+      "en": "Look for the silhouette of the white Christ statue among Mallasilla’s rock formations.",
+      "zh": "在马亚西利亚的岩石地貌间辨认白色基督像。",
+      "qu": "Mallasilla qaqakunapa chawpinpi yuraq Cristo rikch’ayninta qhaway."
+    }
   }
 ]

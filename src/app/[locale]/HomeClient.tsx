@@ -8,6 +8,7 @@ import { useTheme } from "next-themes";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { WeatherWidget } from "@/components/WeatherWidget";
 import { StructuredData } from "@/components/StructuredData";
+import places from "@/lib/nearby-places.json";
 import galleryImagesData from "@/gallery-data.json";
 import {
   ATTRACTION_FULL_NAME,
@@ -16,6 +17,11 @@ import {
   STREET_ADDRESS,
   TELEPHONE,
 } from "@/site-config";
+
+const featuredNearby = places.filter(({ slug }) => [
+  "calle-sagarnaga", "palacio-quemado", "chualluma", "parque-urbano-central",
+  "cementerio-general", "parque-valle-del-sol", "mirador-mallasilla",
+].includes(slug));
 
 const MAPS_URL = "https://maps.app.goo.gl/5qCYWLKm9uo4G8Jh9";
 
@@ -614,6 +620,14 @@ function Reviews() {
                   📍 {i < 2 ? <Link href={`/${locale}/nearby/${i === 0 ? "valle-de-las-animas" : "plaza-murillo"}`}>{item.name}</Link> : item.name}
                 </h4>
                 <p style={{ fontSize: "0.9rem", color: "var(--color-earth-soft)", lineHeight: "1.5" }}>{renderText(item.description)}</p>
+              </div>
+            ))}
+            {featuredNearby.map(({ slug, name, tip }) => (
+              <div key={slug} style={{ padding: "1.5rem", background: "rgba(0,0,0,0.02)", borderRadius: "8px" }}>
+                <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.1rem", fontWeight: 600, color: "var(--color-deep)", marginBottom: "0.5rem" }}>
+                  <Link href={`/${locale}/nearby/${slug}`}>{name[locale]}</Link>
+                </h4>
+                <p style={{ fontSize: "0.9rem", color: "var(--color-earth-soft)", lineHeight: "1.5" }}>{tip[locale]}</p>
               </div>
             ))}
           </div>

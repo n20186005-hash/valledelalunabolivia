@@ -4,6 +4,12 @@ type Visit = { hours: string; tickets?: string; operator?: string };
 type LocalVisit = Record<NearbyLocale, Visit>;
 
 export const nearbyVisit: Partial<Record<string, LocalVisit>> = {
+  "parque-valle-del-sol": {
+    es: { hours: "Horario de referencia: 09:00–17:00. Consulta el aviso del parque para el día de visita.", tickets: "Tarifas publicadas: adultos Bs 3,50 y menores Bs 1,50." },
+    en: { hours: "Listed hours: 09:00–17:00. Check the park’s notice for the day of your visit.", tickets: "Published prices: adults Bs 3.50 and children Bs 1.50." },
+    zh: { hours: "公布时段为 09:00–17:00，出发前查看当日园方公告。", tickets: "公布票价为成人 3.50、儿童 1.50 玻利维亚诺。" },
+    qu: { hours: "Qillqasqa pacha: 09:00–17:00. Watukuq punchawpa willakuyninta qhaway.", tickets: "Hatun runakunapaq Bs 3,50, wawakunapaq Bs 1,50." },
+  },
   "cementerio-general": {
     es: { hours: "Todos los días 08:00–16:00.", tickets: "Consulta en la entrada las condiciones para recorridos guiados." },
     en: { hours: "Daily 08:00–16:00.", tickets: "Ask at the entrance about arrangements for guided visits." },

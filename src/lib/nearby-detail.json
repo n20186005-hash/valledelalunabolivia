@@ -645,5 +645,89 @@
       "zh": "搭红线缆车到公墓站，再步行至巴蒂斯塔大道 1199 号的入口。",
       "qu": "Puka teleféricopi Cementerio sayanankama riy; chaymanta Baptista ñan 1199 punkuman chakillapi puriy."
     }
+  },
+  "parque-valle-del-sol": {
+    "address": "Calle Las Flores 5115, frente al Bioparque Vesty Pakos",
+    "manager": "parks",
+    "related": "mallasa-zoologico",
+    "background": {
+      "es": "La guía turística municipal sitúa la creación del parque en 1956. Las áreas de recreación incorporan juegos, canchas y parrilleros.",
+      "en": "The municipal tourism guide dates the park to 1956. Its recreation areas include playgrounds, sports courts and barbecue areas.",
+      "zh": "市旅游指南将建园时间记为 1956 年。休闲区设有儿童游乐设施、球场和烧烤区。",
+      "qu": "Llaqta kamachiypa willakuyninman hina 1956 watapi parki qallarisqa. Wawakunapa pukllanan, pukllana pampakuna, aycha kusana kitikunapas kan."
+    },
+    "focus": {
+      "es": "Desde el paseo floral, encuadra los árboles y las laderas de Mallasa. Deja libres los pasos que conectan las canchas y los juegos.",
+      "en": "From the planted walk, frame the trees against the Mallasa hillsides. Keep the paths between the courts and playgrounds clear.",
+      "zh": "在花木步道上把树木和马亚萨山坡一起入镜，给往返球场和游乐区的人留出通道。",
+      "qu": "T’ika ñanmanta sach’akunata Mallasa qhatakunawan siq’iy. Pukllana pampakunaman purina ñanta kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Sigue la carretera a Río Abajo y baja frente al Bioparque Vesty Pakos; busca la entrada del parque en el lado opuesto.",
+      "en": "Follow the Río Abajo road and get off opposite Vesty Pakos Biopark, then look for the park entrance on the other side of the road.",
+      "zh": "沿里奥阿瓦霍公路到韦斯蒂·帕科斯生物公园附近，在生物公园对面找公园入口。",
+      "qu": "Río Abajo hatun ñanta qatipay. Vesty Pakos bioparquepa chimpampi parkipa punkunta maskay."
+    },
+    "source": "https://lapaz.bo/turismo/mallasa-paque-valle-del-sol/",
+    "advice": {
+      "es": "Si vas con niños, empieza por los juegos y deja las canchas para después. Pregunta en la entrada por la reserva de parrilleros.",
+      "en": "With children, start at the playground and save the courts for later. Ask at the entrance about booking a grill.",
+      "zh": "带孩子可以先去游乐区，再去球场。打算烧烤的话，到入口先问烤位预约。",
+      "qu": "Wawakunawan rispa pukllana kitimanta qallariy; qhipata pukllana pampaman riy. Punkupi aycha kusanapaq tapuy."
+    },
+    "form": {
+      "es": "Los paseos florales conectan zonas de juego y de descanso; las canchas y los parrilleros ocupan espacios propios.",
+      "en": "Planted walks connect play and rest areas, with separate spaces for sports courts and grills.",
+      "zh": "花木步道把游乐区与休息区串在一起，球场和烧烤区各有独立场地。",
+      "qu": "T’ika ñankuna pukllana samana kitikunata tinkuchinku. Pukllana pampakunapaq, aycha kusanapaqpas sapan kiti kan."
+    },
+    "walk": {
+      "es": "Desde el acceso sigue el paseo floral hacia los juegos. Pasa luego por las áreas verdes y regresa por los caminos interiores señalizados.",
+      "en": "From the entrance, follow the planted walk to the playground. Continue through the green areas and return on marked park paths.",
+      "zh": "进门沿花木步道到游乐区，再穿过绿地，沿园内有标识的步道返回。",
+      "qu": "Punkumanta t’ika ñanta qatipay pukllana kitikama. Q’umir kitikunata purispa señalyuq ñankunamanta kutiy."
+    }
+  },
+  "mirador-mallasilla": {
+    "address": "Calle Cotapata, cerca de avenida Altamirano, Mallasilla",
+    "manager": "mallasilla-municipal",
+    "related": "parque-valle-del-sol",
+    "background": {
+      "es": "El mirador forma parte del circuito turístico cultural que el municipio de La Paz estableció en Mallasa en 2003.",
+      "en": "The viewpoint belongs to the cultural tourism circuit La Paz established in Mallasa in 2003.",
+      "zh": "观景台属于拉巴斯市在 2003 年设立的马亚萨文化旅游线路。",
+      "qu": "Kay qhawanaqa La Paz llaqta kamachiypa 2003 watapi Mallasapi rurasqan watukuy ñanpi kashan."
+    },
+    "focus": {
+      "es": "Desde un punto firme, contrapón la figura de brazos abiertos y las crestas de roca. Evita los bordes erosionados.",
+      "en": "From stable ground, frame the outstretched arms against the rocky ridges. Stay clear of eroded edges.",
+      "zh": "站在坚实地面，用岩脊衬托雕像张开的双臂，避开侵蚀形成的崖边。",
+      "qu": "Sinchi allpamanta kichasqa makikunata qaqa patakunawan siq’iy. Qaqa patapa kantunman ama asuychu."
+    },
+    "arrival": {
+      "es": "Usa avenida Altamirano como referencia para llegar a Mallasilla. La subida final es a pie; vuelve por el mismo acceso.",
+      "en": "Use Avenida Altamirano as your reference in Mallasilla. Walk the last uphill stretch and return along the same approach.",
+      "zh": "以马亚西利亚的阿尔塔米拉诺大道为参照，最后一段步行上坡，原路下山。",
+      "qu": "Mallasillapi Altamirano ñanta maskay. Qhipa wichayta chakillapi puriy, kikin ñanmanta kutiy."
+    },
+    "source": "https://sim.lapaz.bo/anuario/2021/cuadros/html/ca04/ca404.html",
+    "advice": {
+      "es": "Haz la subida con luz de día y calzado con agarre. Deja tiempo para bajar por el mismo camino.",
+      "en": "Make the climb in daylight with shoes that grip well. Allow time to walk back down the same way.",
+      "zh": "白天穿抓地力好的鞋上坡，留出沿原路下山的时间。",
+      "qu": "Punchawpi sinchi hap’iq usutawan wichariy. Kikin ñanmanta uraykamunaykipaq pachata saqiy."
+    },
+    "form": {
+      "es": "La figura blanca de brazos abiertos destaca sobre las crestas erosionadas que rodean el mirador.",
+      "en": "The white figure with outstretched arms stands out against the eroded ridges around the viewpoint.",
+      "zh": "白色基督像张开双臂，周围是侵蚀形成的岩脊。",
+      "qu": "Yuraq Cristo kichasqa makikunawan muyuriq qaqa patakunapa chawpinpi rikhurin."
+    },
+    "walk": {
+      "es": "Desde Cotapata toma la subida hacia la figura blanca. Detente donde el terreno sea firme y vuelve por la misma subida.",
+      "en": "From Cotapata, take the uphill approach toward the white figure. Stop on firm ground and retrace your steps.",
+      "zh": "从科塔帕塔街朝白色雕像方向走上坡路，在坚实地面停留，沿原路返回。",
+      "qu": "Cotapatamanta yuraq Cristoman wichariy. Sinchi allpapi sayay, kikin ñanmanta kutiy."
+    }
   }
 }

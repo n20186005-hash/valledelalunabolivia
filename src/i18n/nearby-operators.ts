@@ -20,6 +20,15 @@ const operators: Record<string, { source: string; copy: Record<NearbyLocale, str
       qu: "La Pazpa EMAVERDE nisqa llaqta kamachiy t'aqan kay q'umir kitita qhawan.",
     },
   },
+  "mallasilla-municipal": {
+    source: "https://sitservicios.lapaz.bo/sit/LUSU/docs/omd/distrito%2020/Ord.512.pdf#page=3",
+    copy: {
+      es: "El Gobierno Autónomo Municipal de La Paz regula el entorno del mirador mediante una ordenanza del distrito 20.",
+      en: "The Municipal Government of La Paz regulates the area around the viewpoint through a District 20 ordinance.",
+      zh: "拉巴斯市政府通过第 20 区条例管理观景台周边用地。",
+      qu: "La Paz llaqta kamachiyqa distrito 20 kamachiywan qhawana muyuriq kitita kamachin.",
+    },
+  },
   civic: {
     source: city,
     copy: {

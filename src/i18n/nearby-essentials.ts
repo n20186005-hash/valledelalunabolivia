@@ -31,6 +31,24 @@ const eventHours: Words = ["El acceso al interior sigue la programación de acto
 const eventTickets: Words = ["La entrada se compra para la función o el partido elegido.", "Buy admission for the performance or match you choose.", "室内活动按演出或赛事场次购票。", "Akllasqayki rikuchiy utaq pukllaypaq yaykuna qullqita quy."];
 
 const profiles = {
+  cemetery: {
+    type: ["Cementerio y patrimonio funerario", "Cemetery and funerary heritage", "公墓与陵墓建筑", "Aya p’ampana, ñawpa aya wasikuna"],
+    time: "45–60",
+    practice: ["Deja paso a las familias y evita fotografiar ceremonias.", "Give visiting families space and avoid photographing ceremonies.", "给祭扫家属留出通道，避免拍摄仪式。", "Watukuq ayllukunata ama hark’aychu; ayapa ruwayninta ama siq’iychu."],
+    hours: notice, tickets: admission,
+  },
+  palace: {
+    type: ["Palacio de gobierno histórico", "Historic government palace", "历史政府宫", "Ñawpa kamachiy wasi"],
+    time: "15–30",
+    practice: ["Observa el exterior desde la plaza y deja despejados los accesos.", "View the exterior from the square and keep entrances clear.", "在广场看外观，给宫门出入口留出通道。", "Kanchamanta wasipa uyanta qhaway; punkukunata kichasqata saqiy."],
+    hours: eventHours, tickets: eventTickets,
+  },
+  hillside: {
+    type: ["Mirador en ladera", "Hillside viewpoint", "山坡观景台", "Qhatapi qhawana"],
+    time: "45–75",
+    practice: ["Vuelve por el camino de subida y evita cruzar por tierra suelta.", "Retrace the uphill path and avoid shortcuts over loose ground.", "沿原上坡路返回，避免从松土坡抄近路。", "Kikin wichay ñanmanta kutiy; t’iwu allpata ama chimpaychu."],
+    hours: outdoor, tickets: admission,
+  },
   trail: {
     type: ["Paisaje natural y sendero", "Natural landscape and trail", "自然地貌与步道", "Sallqa pacha, purina ñan"],
     time: "90–150",
@@ -90,7 +108,7 @@ const profiles = {
 } satisfies Record<string, Profile>;
 
 const trails = new Set(["valle-de-las-animas", "muela-del-diablo"]);
-const gardens = new Set(["jardin-japones", "laguna-cota-cota"]);
+const gardens = new Set(["jardin-japones", "laguna-cota-cota", "parque-valle-del-sol", "parque-urbano-central"]);
 const lookouts = new Set(["killi-killi", "el-monticulo", "laikakota", "faro-murillo"]);
 const churches = new Set(["catedral-metropolitana", "basilica-san-francisco", "iglesia-santo-domingo"]);
 
@@ -101,6 +119,9 @@ export function nearbyEssentials(place: Place, locale: NearbyLocale) {
   const profile = trails.has(slug) ? profiles.trail
     : gardens.has(slug) ? profiles.garden
     : lookouts.has(slug) ? profiles.lookout
+    : slug === "mirador-mallasilla" ? profiles.hillside
+    : slug === "cementerio-general" ? profiles.cemetery
+    : slug === "palacio-quemado" ? profiles.palace
     : churches.has(slug) ? profiles.church
     : theatreOrStadium ? profiles.events
     : slug === "mallasa-zoologico" ? profiles.biopark

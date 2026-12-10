@@ -142,5 +142,13 @@
   "cementerio-general": {
     "image": "/nearby/cementerio-general.webp",
     "source": "https://www.civitatis.com/mx/la-paz-bolivia/tour-la-paz-cementerio-general/"
+  },
+  "parque-valle-del-sol": {
+    "image": "/nearby/parque-valle-del-sol.webp",
+    "source": "https://www.urgente.bo/noticia/parque-valle-del-sol-fue-ampliado-y-luce-un-patio-de-comidas-y-juegos-inflables"
+  },
+  "mirador-mallasilla": {
+    "image": "/nearby/mirador-mallasilla.webp",
+    "source": "https://eju.tv/2023/07/oh-linda-la-paz-21-miradores-para-ver-la-ciudad-maravilla-a-360-grados/"
   }
 }
