@@ -84,12 +84,12 @@ const operators: Record<string, { source: string; copy: Record<NearbyLocale, str
     },
   },
   "coca-institute": {
-    source: "https://es.wikipedia.org/wiki/Museo_de_la_Coca",
+    source: "https://www.correodelalba.org/2021/09/22/de-paseo-por-el-museo-de-la-coca-en-bolivia/",
     copy: {
-      es: "El museo está vinculado al Instituto Internacional de Investigación de la Coca.",
-      en: "The museum is affiliated with the International Coca Research Institute.",
-      zh: "博物馆与国际古柯研究所关联。",
-      qu: "Museoqa hatun Instituto de Investigación de la Coca nisqawan tinkisqa.",
+      es: "Es un museo independiente fundado por Sdenka Silva y Jorge Hurtado.",
+      en: "It is an independent museum founded by Sdenka Silva and Jorge Hurtado.",
+      zh: "这是由斯登卡·席尔瓦和豪尔赫·乌尔塔多创办的独立博物馆。",
+      qu: "Kay museoqa sapanmi. Sdenka Silva Jorge Hurtado ima qallarisqaku.",
     },
   },
   "solon-foundation": {
@@ -126,6 +126,15 @@ const operators: Record<string, { source: string; copy: Record<NearbyLocale, str
       en: "The Municipal Government of La Paz runs the Pipiripi interactive centre.",
       zh: "皮皮里皮互动中心由拉巴斯市政府运营。",
       qu: "La Paz llaqta kamachiy Pipiripi pukllay kitita qhawan.",
+    },
+  },
+  "bus-terminal-agency": {
+    source: "https://sim.lapaz.bo/mof/2026/mof-2026/",
+    copy: {
+      es: "La Entidad Descentralizada Municipal Terminal de Buses La Paz administra la terminal.",
+      en: "La Paz’s decentralised municipal bus terminal agency manages the station.",
+      zh: "车站由拉巴斯市长途汽车站管理机构运营。",
+      qu: "La Pazpa terminal antawa kamachiy t’aqan kay sayanata qhawan.",
     },
   },
   parks: {

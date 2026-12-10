@@ -1183,7 +1183,7 @@
   },
   "terminal-de-buses": {
     "address": "Avenida Perú, acceso principal de la Terminal de Buses",
-    "manager": "civic",
+    "manager": "bus-terminal-agency",
     "related": "estacion-central",
     "source": "https://lapaz.bo/alcalde-entrega-restauracion-de-la-historica-fachada-de-la-terminal-de-buses-que-recupero-su-color-original/",
     "background": {

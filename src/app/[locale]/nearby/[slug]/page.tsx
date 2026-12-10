@@ -106,7 +106,7 @@ export default async function NearbyPlace(props: Props) {
         <p><strong>{copy.manager}</strong> · {manager}</p>
         {visit?.operator && <p>{operator.text}</p>}
         <p>{detail.background[locale]}</p>
-        <p><a href={detail.source || detail.manager === "civic" || place.slug === "museo-nacional-de-arte" ? source : operator.source}>{t.source}</a></p>
+        <p><a href={detail.manager === "civic" || place.slug === "museo-nacional-de-arte" ? source : operator.source}>{t.source}</a></p>
       </section>
       <section>
         <h2 className="section-title">{basics.label("explore")}</h2>
