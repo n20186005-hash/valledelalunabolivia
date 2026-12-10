@@ -30,10 +30,11 @@ export function nearbyAlternates(slug?: string) {
   };
 }
 
-export const nearbyDetails: Record<string, { address: string; manager: string; related: string; background: Record<NearbyLocale, string>; focus: Record<NearbyLocale, string>; arrival?: Record<NearbyLocale, string>; advice?: Record<NearbyLocale, string>; form?: Record<NearbyLocale, string>; walk?: Record<NearbyLocale, string>; source?: string }> = details;
+export const nearbyDetails: Record<string, { address: string; locality?: string; manager: string; related: string; background: Record<NearbyLocale, string>; focus: Record<NearbyLocale, string>; arrival?: Record<NearbyLocale, string>; advice?: Record<NearbyLocale, string>; form?: Record<NearbyLocale, string>; walk?: Record<NearbyLocale, string>; source?: string }> = details;
 
 export function placeAddress(place: Place) {
-  return `${nearbyDetails[place.slug].address}, La Paz, Bolivia`;
+  const { address, locality } = nearbyDetails[place.slug];
+  return `${address}, ${locality ? locality + ", " : ""}La Paz, Bolivia`;
 }
 
 export function placeQuery(place: Place) {

@@ -52,7 +52,7 @@ export default async function NearbyPlace(props: Props) {
   const advice = detail.advice?.[locale] ?? defaultAdvice;
   const framing = detail.arrival ? detail.focus[locale] : defaultFraming;
   const nextPlace = nearbyPlaces.find((entry) => entry.slug === detail.related);
-  const onFoot = !["valle-de-las-animas", "muela-del-diablo", "jardin-japones", "killi-killi", "faro-murillo", "mallasa-zoologico", "chualluma"].includes(place.slug);
+  const onFoot = !["valle-de-las-animas", "muela-del-diablo", "jardin-japones", "killi-killi", "faro-murillo", "mallasa-zoologico", "chualluma", "parque-bartolina-sisa", "sendero-del-aguila", "parque-las-cholas", "laguna-pacajes", "mirador-alto-seguencoma", "mirador-jacha-kollo", "penones-aranjuez"].includes(place.slug);
   const nextRoute = nextPlace ? placeDirections(nextPlace, place, onFoot) : null;
   const nextLink = nextPlace && <Link key={nextPlace.slug} href={nearbyPath(locale, nextPlace.slug)}>{nextPlace.name[locale]}</Link>;
   const address = placeAddress(place);
@@ -90,7 +90,7 @@ export default async function NearbyPlace(props: Props) {
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction",
     name, description, url, hasMap: map,
-    address: { "@type": "PostalAddress", streetAddress: detail.address, addressLocality: "La Paz", addressCountry: "BO" },
+    address: { "@type": "PostalAddress", streetAddress: detail.address, addressLocality: detail.locality ?? "La Paz", addressCountry: "BO" },
     ...(photo ? { image: absoluteUrl(photo.image) } : {}),
   };
   return (
@@ -126,7 +126,7 @@ export default async function NearbyPlace(props: Props) {
         <h2 className="section-title">{t.info}</h2>
         <dl className="nearby-info">
           <div><dt>{basics.label("type")}</dt><dd>{basics.kind}</dd></div>
-          <div><dt>{basics.label("locality")}</dt><dd>La Paz, Bolivia</dd></div>
+          <div><dt>{basics.label("locality")}</dt><dd>{detail.locality ? `${detail.locality}, La Paz, Bolivia` : "La Paz, Bolivia"}</dd></div>
           <div><dt>{t.address}</dt><dd>{address}</dd></div>
           <div><dt>{copy.manager}</dt><dd>{manager}</dd></div>
           <div><dt>{t.hours}</dt><dd>{hours}</dd></div>

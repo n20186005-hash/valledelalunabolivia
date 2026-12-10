@@ -644,5 +644,396 @@
       "zh": "在马亚西利亚的岩石地貌间辨认白色基督像。",
       "qu": "Mallasilla qaqakunapa chawpinpi yuraq Cristo rikch’ayninta qhaway."
     }
+  },
+  {
+    "slug": "parque-bartolina-sisa",
+    "name": {
+      "es": "Parque Bartolina Sisa",
+      "en": "Bartolina Sisa Park",
+      "zh": "巴托利娜·西萨公园",
+      "qu": "Bartolina Sisa parki"
+    },
+    "area": "Aranjuez",
+    "zone": "Sur",
+    "tip": {
+      "es": "Haz una parada en Aranjuez para recorrer las áreas verdes y los juegos junto al río.",
+      "en": "Stop in Aranjuez for the green spaces and riverside playground.",
+      "zh": "去马亚萨途中可在阿兰胡埃斯停一站，逛河边绿地和儿童游乐区。",
+      "qu": "Aranjuezpi sayay, mayu qayllanpi q’umir kitikunata wawakunapa pukllanantawan qhaway."
+    }
+  },
+  {
+    "slug": "sendero-del-aguila",
+    "name": {
+      "es": "Sendero del Águila",
+      "en": "Eagle Trail",
+      "zh": "鹰之步道",
+      "qu": "Thakhi Paka purina ñan"
+    },
+    "area": "Amor de Dios",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Sal desde Amor de Dios para ver las laderas rojizas que dominan el corredor de Mallasa.",
+      "en": "Start at Amor de Dios to see the red slopes above the Mallasa corridor.",
+      "zh": "从阿莫尔德迪奥斯一侧出发，沿步道看马亚萨通道上方的红色山坡。",
+      "qu": "Amor de Diosmanta qallariy, Mallasa ñanpa hanaq puka qhatakunanta qhaway."
+    }
+  },
+  {
+    "slug": "parque-las-cholas",
+    "name": {
+      "es": "Parque Las Cholas",
+      "en": "Las Cholas Park",
+      "zh": "拉斯乔拉斯公园",
+      "qu": "Las Cholas parki"
+    },
+    "area": "La Florida",
+    "zone": "Sur",
+    "tip": {
+      "es": "Haz una pausa en los juegos de La Florida antes de seguir por la Costanera hacia Aranjuez.",
+      "en": "Take a playground break in La Florida before continuing along Costanera toward Aranjuez.",
+      "zh": "沿滨河大道前往阿兰胡埃斯前，可以先在拉弗洛里达的游乐区休息。",
+      "qu": "Aranjuezman manaraq rispa La Floridapa pukllana kitinpi samay."
+    }
+  },
+  {
+    "slug": "bosquecillo-auquisamana",
+    "name": {
+      "es": "Bosquecillo de Auquisamaña",
+      "en": "Auquisamaña Woodland",
+      "zh": "奥基萨马尼亚林地",
+      "qu": "Auquisamaña sach’a sacha"
+    },
+    "area": "Auquisamaña",
+    "zone": "Sur",
+    "tip": {
+      "es": "Entra por el sector norte y sigue los senderos del bosquecillo.",
+      "en": "Use the northern access and follow the woodland trails.",
+      "zh": "从北侧入口进入，沿林地步道慢走。",
+      "qu": "Chinchay punkumanta yaykuy, sach’a sachapa ñankunanta qatipay."
+    }
+  },
+  {
+    "slug": "bosque-bolognia",
+    "name": {
+      "es": "Bosque de Bolognia",
+      "en": "Bolognia Forest",
+      "zh": "博洛尼亚森林",
+      "qu": "Bolognia sach’a sacha"
+    },
+    "area": "Bolognia",
+    "zone": "Sur",
+    "tip": {
+      "es": "Sube por los tramos habilitados para mirar las laderas que separan Irpavi y Cota Cota.",
+      "en": "Follow open sections for views of the slopes between Irpavi and Cota Cota.",
+      "zh": "沿开放步道上行，观察伊尔帕维与科塔科塔之间的山坡。",
+      "qu": "Kichasqa ñankunata puriy, Irpavi Cota Cotawan chawpinpi qhatakunata qhaway."
+    }
+  },
+  {
+    "slug": "parque-gimnasio-achumani",
+    "name": {
+      "es": "Parque Gimnasio de Achumani",
+      "en": "Achumani Fitness Park",
+      "zh": "阿丘马尼健身公园",
+      "qu": "Achumani pukllana parki"
+    },
+    "area": "Meseta de Achumani",
+    "zone": "Sur",
+    "tip": {
+      "es": "Combina un paseo por las áreas verdes con una parada en los aparatos de ejercicio.",
+      "en": "Combine a stroll through the green areas with a stop at the exercise equipment.",
+      "zh": "沿绿地散步，也可以停下来用一用户外健身器材。",
+      "qu": "Q’umir kitikunapi puriy, chaymanta kallpachana imakunapi sayay."
+    }
+  },
+  {
+    "slug": "iglesia-san-miguel-calacoto",
+    "name": {
+      "es": "Iglesia San Miguel Arcángel",
+      "en": "San Miguel Arcángel Church",
+      "zh": "卡拉科托圣弥额尔教堂",
+      "qu": "San Miguel Arcángel yupaychana wasi"
+    },
+    "area": "Calacoto",
+    "zone": "Sur",
+    "tip": {
+      "es": "Llega por la plaza de San Miguel para ver la fachada y los accesos de la iglesia de Calacoto.",
+      "en": "Approach through Plaza San Miguel to see the façade and entrances of the Calacoto church.",
+      "zh": "从圣弥额尔广场走到教堂前，可以一起看卡拉科托这座教堂的立面和入口。",
+      "qu": "San Miguel kanchamanta hamuy, Calacoto yupaychana wasipa ñawpan punkunkunatawan qhaway."
+    }
+  },
+  {
+    "slug": "penones-aranjuez",
+    "name": {
+      "es": "Peñones de Aranjuez",
+      "en": "Aranjuez Rock Formations",
+      "zh": "阿兰胡埃斯岩峰",
+      "qu": "Aranjuez qaqa sayaqkuna"
+    },
+    "area": "Aranjuez",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Mira las paredes rojizas desde el acceso de El Peñón, en el valle de Aranjuez.",
+      "en": "See the red rock walls from the El Peñón approach in Aranjuez Valley.",
+      "zh": "从阿兰胡埃斯山谷的 El Peñón 入口一侧看红色岩壁。",
+      "qu": "Aranjuez qhichwapi El Peñón yaykunamanta puka qaqa perqakunata qhaway."
+    }
+  },
+  {
+    "slug": "mirador-alto-seguencoma",
+    "name": {
+      "es": "Mirador de Alto Següencoma",
+      "en": "Alto Següencoma Viewpoint",
+      "zh": "上塞圭恩科马观景台",
+      "qu": "Alto Següencoma qhawana"
+    },
+    "area": "Alto Següencoma",
+    "zone": "Sur",
+    "tip": {
+      "es": "Sube al mirador de Alto Següencoma y busca la silueta de la Muela del Diablo.",
+      "en": "Head up to Alto Següencoma for views toward the Devil’s Tooth.",
+      "zh": "登上观景台，找找远处魔鬼之牙的轮廓。",
+      "qu": "Alto Següencoma qhawanaman wichariy, Muela del Diablo urqupa rikch’ayninta maskay."
+    }
+  },
+  {
+    "slug": "laguna-pacajes",
+    "name": {
+      "es": "Laguna de Pacajes",
+      "en": "Pacajes Lagoon",
+      "zh": "帕卡赫斯湖",
+      "qu": "Pacajes qucha"
+    },
+    "area": "Achocalla",
+    "zone": "Mallasa",
+    "tip": {
+      "es": "Recorre la orilla de Jach’a Quta en la comunidad Pacajes, en Achocalla.",
+      "en": "Walk along the shore of Jach’a Quta in the Pacajes community of Achocalla.",
+      "zh": "到阿乔卡亚帕卡赫斯社区，沿当地称为 Jach’a Quta 的湖岸走走。",
+      "qu": "Achocallapa Pacajes ayllunpi Jach’a Quta quchapa patanta puriy."
+    }
+  },
+  {
+    "slug": "estacion-irpavi",
+    "name": {
+      "es": "Estación Irpavi",
+      "en": "Irpavi Cable Car Station",
+      "zh": "伊尔帕维缆车站",
+      "qu": "Irpawi wayra antawa sayana"
+    },
+    "area": "Calacoto",
+    "zone": "Sur",
+    "tip": {
+      "es": "Usa Irpavi, terminal de la Línea Verde, para comenzar un recorrido aéreo por la zona Sur.",
+      "en": "Start an aerial trip over southern La Paz at Irpavi, the Green Line terminus.",
+      "zh": "从绿线终点伊尔帕维站出发，从空中看拉巴斯南区。",
+      "qu": "Irpawimanta q’umir wayra antawapi La Pazpa urayninta hanaqmanta qhaway."
+    }
+  },
+  {
+    "slug": "mirador-jacha-kollo",
+    "name": {
+      "es": "Mirador Jach’a Kollo",
+      "en": "Jach’a Kollo Viewpoint",
+      "zh": "哈查科约观景台",
+      "qu": "Jach’a Kollo qhawana"
+    },
+    "area": "Villa Nuevo Potosí",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Mira la cuenca de La Paz desde la ladera de Villa Nuevo Potosí.",
+      "en": "Look out over the La Paz basin from the Villa Nuevo Potosí hillside.",
+      "zh": "从新波托西山坡俯看拉巴斯盆地。",
+      "qu": "Villa Nuevo Potosí qhatamanta La Paz wayq’uta qhaway."
+    }
+  },
+  {
+    "slug": "plaza-san-pedro",
+    "name": {
+      "es": "Plaza Sucre de San Pedro",
+      "en": "San Pedro’s Plaza Sucre",
+      "zh": "圣佩德罗苏克雷广场",
+      "qu": "San Pedro Sucre kancha"
+    },
+    "area": "San Pedro",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Cruza la plaza arbolada y encuentra el monumento a Antonio José de Sucre.",
+      "en": "Cross the tree-lined square to find the monument to Antonio José de Sucre.",
+      "zh": "穿过绿荫广场，找安东尼奥·何塞·德·苏克雷纪念像。",
+      "qu": "Sach’ayuq kanchata chimpay, Antonio José de Sucrepa rikch’ayninta tariy."
+    }
+  },
+  {
+    "slug": "iglesia-san-pedro",
+    "name": {
+      "es": "Iglesia de San Pedro",
+      "en": "San Pedro Church",
+      "zh": "圣佩德罗教堂",
+      "qu": "San Pedro yupaychana wasi"
+    },
+    "area": "San Pedro",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Llega por la Plaza Sucre para apreciar la fachada de la iglesia de San Pedro.",
+      "en": "Approach from Plaza Sucre for a view of San Pedro Church’s façade.",
+      "zh": "从苏克雷广场一侧走近，先看圣佩德罗教堂正立面。",
+      "qu": "Sucre kanchamanta San Pedro yupaychana wasipa ñawpanta qhaway."
+    }
+  },
+  {
+    "slug": "mercado-rodriguez",
+    "name": {
+      "es": "Mercado Rodríguez",
+      "en": "Rodríguez Market",
+      "zh": "罗德里格斯市场",
+      "qu": "Rodríguez qhatu"
+    },
+    "area": "Belén",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Camina por la calle Rodríguez para ver los puestos de frutas, verduras y productos de temporada.",
+      "en": "Walk along Calle Rodríguez for stalls selling fruit, vegetables and seasonal produce.",
+      "zh": "沿罗德里格斯街走一段，看看水果、蔬菜和时令农产摊位。",
+      "qu": "Rodríguez ñanpi puriy, rurukuna yurakuna pacha mikuykunapa qhatunkunata qhaway."
+    }
+  },
+  {
+    "slug": "museo-coca",
+    "name": {
+      "es": "Museo de la Coca",
+      "en": "Coca Museum",
+      "zh": "古柯博物馆",
+      "qu": "Kuka museo"
+    },
+    "area": "Centro histórico",
+    "zone": "Centro",
+    "tip": {
+      "es": "Busca la entrada en Linares para conocer los diversos usos tradicionales de la hoja de coca.",
+      "en": "Find the Linares entrance to learn about traditional uses of the coca leaf.",
+      "zh": "从利纳雷斯街入口进去，了解古柯叶在安第斯地区的传统用途。",
+      "qu": "Linares punkuta maskay, kuka raphipa ñawpa ruwanakunanta riqsiy."
+    }
+  },
+  {
+    "slug": "casa-museo-solon",
+    "name": {
+      "es": "Casa Museo Solón",
+      "en": "Solón House Museum",
+      "zh": "索隆故居博物馆",
+      "qu": "Solón wasi museo"
+    },
+    "area": "Sopocachi",
+    "zone": "Cotahuma",
+    "tip": {
+      "es": "Visita la casa de Walter Solón en una caminata por Sopocachi.",
+      "en": "Visit Walter Solón’s home on a walk through Sopocachi.",
+      "zh": "散步逛索波卡奇时，可以顺路到沃尔特·索隆故居。",
+      "qu": "Sopocachipi purispa Walter Solónpa wasinta watukuy."
+    }
+  },
+  {
+    "slug": "munarq",
+    "name": {
+      "es": "Museo Nacional de Arqueología",
+      "en": "National Museum of Archaeology",
+      "zh": "玻利维亚国家考古博物馆",
+      "qu": "Bolivia ñawpa kawsay museo"
+    },
+    "area": "Centro",
+    "zone": "Centro",
+    "tip": {
+      "es": "Busca el museo en la esquina de Tiahuanacu y Federico Zuazo para ver arqueología boliviana.",
+      "en": "Find the museum at Tiahuanacu and Federico Zuazo for an introduction to Bolivian archaeology.",
+      "zh": "到蒂亚瓦纳库街与费德里科·苏亚索街口，看玻利维亚考古展。",
+      "qu": "Tiahuanacu Federico Zuazo tinkunanpi museota tariy, Bolivia ñawpa imakunata riqsiy."
+    }
+  },
+  {
+    "slug": "terminal-de-buses",
+    "name": {
+      "es": "Terminal de Buses de La Paz",
+      "en": "La Paz Bus Terminal",
+      "zh": "拉巴斯长途汽车站",
+      "qu": "La Paz hatun antawa sayana"
+    },
+    "area": "Centro",
+    "zone": "Centro",
+    "tip": {
+      "es": "Antes de entrar a la terminal, detente en la acera para mirar la fachada histórica.",
+      "en": "Before entering the bus terminal, pause on the pavement to look at the historic façade.",
+      "zh": "进长途汽车站之前，可先在行人道上看历史建筑立面。",
+      "qu": "Hatun antawa sayanaman manaraq yaykuspa chaki ñanmanta ñawpa wasipa ñawpanta qhaway."
+    }
+  },
+  {
+    "slug": "estacion-central",
+    "name": {
+      "es": "Estación Central Taypi Uta",
+      "en": "Taypi Uta Central Cable Car Station",
+      "zh": "塔伊皮乌塔中央缆车站",
+      "qu": "Taypi Uta wayra antawa sayana"
+    },
+    "area": "Exestación de ferrocarriles",
+    "zone": "Centro",
+    "tip": {
+      "es": "Empieza el recorrido de la Línea Roja en la antigua estación ferroviaria de La Paz.",
+      "en": "Begin a Red Line ride at La Paz’s former railway station.",
+      "zh": "在拉巴斯旧火车站搭乘红线缆车。",
+      "qu": "La Pazpa ñawpa tren sayananmanta puka wayra antawapi qallariy."
+    }
+  },
+  {
+    "slug": "iglesia-san-agustin",
+    "name": {
+      "es": "Templo de San Agustín",
+      "en": "San Agustín Church",
+      "zh": "圣奥古斯丁教堂",
+      "qu": "San Agustín yupaychana wasi"
+    },
+    "area": "Centro histórico",
+    "zone": "Centro",
+    "tip": {
+      "es": "Busca la entrada de San Agustín en la calle Mercado, entre Ayacucho y Colón.",
+      "en": "Find the church entrance on Calle Mercado between Ayacucho and Colón.",
+      "zh": "沿梅尔卡多街，在阿亚库乔街和科隆街之间找教堂入口。",
+      "qu": "Mercado ñanpi Ayacucho Colón chawpinpi San Agustínpa punkunta maskay."
+    }
+  },
+  {
+    "slug": "jardin-botanico",
+    "name": {
+      "es": "Jardín Botánico Municipal",
+      "en": "Municipal Botanical Garden",
+      "zh": "拉巴斯市立植物园",
+      "qu": "Llaqta yurakuna kancha"
+    },
+    "area": "Miraflores",
+    "zone": "Centro",
+    "tip": {
+      "es": "Entra por Lucas Jaimes para recorrer las colecciones vegetales del jardín de Miraflores.",
+      "en": "Enter on Lucas Jaimes and walk through the plant collections in Miraflores.",
+      "zh": "从卢卡斯·海梅斯街进入，沿步道看米拉弗洛雷斯植物园的植物收藏。",
+      "qu": "Lucas Jaimes punkumanta yaykuy, Miraflores kanchapa yurakunanta qhaway."
+    }
+  },
+  {
+    "slug": "pipiripi",
+    "name": {
+      "es": "Museo Interactivo Pipiripi",
+      "en": "Pipiripi Interactive Museum",
+      "zh": "皮皮里皮互动博物馆",
+      "qu": "Pipiripi pukllay museo"
+    },
+    "area": "Parque Urbano Central",
+    "zone": "Centro",
+    "tip": {
+      "es": "Entra por avenida del Ejército para una visita familiar centrada en el juego y la exploración.",
+      "en": "Enter from Avenida del Ejército for a family visit centred on play and exploration.",
+      "zh": "从军队大道入口进馆，安排一段适合孩子动手探索的亲子行程。",
+      "qu": "Avenida del Ejército punkumanta aylluykiwan yaykuy, pukllaspa musuq imakunata riqsiy."
+    }
   }
 ]

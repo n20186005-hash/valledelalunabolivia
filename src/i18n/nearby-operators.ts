@@ -11,6 +11,123 @@ const operators: Record<string, { source: string; copy: Record<NearbyLocale, str
       qu: "La Paz llaqta kamachiy kay sallqa kitita amachana kiti hina qillqan.",
     },
   },
+  "eagle-trail": {
+    source: "https://sitservicios.lapaz.bo/biodiversidad/capitulo-2-flora-y-vegetacion/",
+    copy: {
+      es: "El Gobierno Autónomo Municipal de La Paz incorpora este sendero al circuito ecoturístico de Mallasa, ámbito de la Subalcaldía de Mallasa.",
+      en: "La Paz’s municipal government includes this trail in the Mallasa ecotourism circuit, within the remit of the Mallasa submunicipal office.",
+      zh: "拉巴斯市政府将这条步道纳入马亚萨生态旅游线路，属马亚萨分区政府辖区。",
+      qu: "La Paz llaqta kamachiyqa kay ñanta Mallasapa sallqa watukuy ñanninman churan. Mallasa subalcaldíapa suyumpi kashan.",
+    },
+  },
+  auquisamana: {
+    source: "https://sitservicios.lapaz.bo/biodiversidad/pig-auquisamana/",
+    copy: {
+      es: "El Gobierno Autónomo Municipal de La Paz cuenta con un plan de gestión integral para el área protegida de Auquisamaña.",
+      en: "The Municipal Government of La Paz has an integrated management plan for the Auquisamaña protected area.",
+      zh: "奥基萨马尼亚保护区纳入拉巴斯市政府的综合管理规划。",
+      qu: "La Paz llaqta kamachiyqa Auquisamaña amachana kitipaq huñusqa kamachiy yuyayniyuqmi.",
+    },
+  },
+  bolognia: {
+    source: "https://lapaz.bo/alcaldia-de-la-paz-interviene-area-protegida-en-bolognia-para-preservar-la-zona-y-paraliza-trabajos-irregulares/",
+    copy: {
+      es: "La Subalcaldía Sur y las unidades técnicas del Gobierno Municipal de La Paz intervienen en la protección del bosque.",
+      en: "La Paz’s South Submunicipal Office and municipal technical units oversee protection of the forest.",
+      zh: "拉巴斯市政府南区分区政府与市政技术部门负责森林保护工作。",
+      qu: "La Pazpa Sur subalcaldían, llaqta kamachiypa técnico t’aqakunapas, sach’a sachata amachanku.",
+    },
+  },
+  "san-miguel-parish": {
+    source: "https://misas.uachatec.com.mx/horarios-de-misa-la-paz-bolivia/zona/sur/",
+    copy: {
+      es: "La iglesia es sede de la parroquia de San Miguel Arcángel de Calacoto.",
+      en: "The church serves as the seat of Calacoto’s San Miguel Arcángel parish.",
+      zh: "这座教堂是卡拉科托圣弥额尔堂区的主堂。",
+      qu: "Kay yupaychana wasiqa Calacoto San Miguel Arcángel parroquiapa hatun wasinmi.",
+    },
+  },
+  "aranjuez-area": {
+    source: "https://www.conservation.org/docs/default-source/bolivia-documents/atlas-de-las-%C3%A1reas-protegidas-municipales-de-bolivia-2022.pdf#page=118",
+    copy: {
+      es: "El Gobierno Municipal de La Paz tutela el Parque de Aranjuez como área protegida municipal.",
+      en: "The Municipal Government of La Paz has responsibility for the protected Parque de Aranjuez area.",
+      zh: "阿兰胡埃斯公园属于拉巴斯市级保护区，由拉巴斯市政府负责保护。",
+      qu: "La Paz llaqta kamachiy Aranjuez parki amachana kitita qhawan.",
+    },
+  },
+  "achocalla": {
+    source: "https://achocalla.com.bo/",
+    copy: {
+      es: "El municipio de Achocalla incluye la laguna en su oferta recreativa local.",
+      en: "The Municipality of Achocalla includes the lagoon among its local recreation sites.",
+      zh: "阿乔卡亚市政府将这片湖泊列为本地游憩点。",
+      qu: "Achocalla llaqta kamachiy kay quchata samana kitikunaman churan.",
+    },
+  },
+  "teleferico": {
+    source: "https://www.miteleferico.bo/",
+    copy: {
+      es: "La empresa pública Mi Teleférico opera la estación.",
+      en: "The public operator Mi Teleférico runs the station.",
+      zh: "车站由公共运营商 Mi Teleférico 运营。",
+      qu: "Mi Teleférico llapa runapa empresan kay sayanata purichin.",
+    },
+  },
+  "san-pedro-parish": {
+    source: "https://www.findglocal.com/BO/La-Paz/2268097353471590/Parroquia-San-Pedro---La-Paz",
+    copy: {
+      es: "La Parroquia San Pedro se encarga de la actividad litúrgica del templo.",
+      en: "San Pedro Parish oversees worship at the church.",
+      zh: "教堂的礼拜活动由圣佩德罗堂区负责。",
+      qu: "San Pedro parroquia kay iglesiapa misankunata wakichin.",
+    },
+  },
+  "coca-institute": {
+    source: "https://es.wikipedia.org/wiki/Museo_de_la_Coca",
+    copy: {
+      es: "El museo está vinculado al Instituto Internacional de Investigación de la Coca.",
+      en: "The museum is affiliated with the International Coca Research Institute.",
+      zh: "博物馆与国际古柯研究所关联。",
+      qu: "Museoqa hatun Instituto de Investigación de la Coca nisqawan tinkisqa.",
+    },
+  },
+  "solon-foundation": {
+    source: "https://fundacionsolon.org/circuito-solon-xvii-larga-noche-de-museos/",
+    copy: {
+      es: "La Fundación Solón gestiona la casa museo.",
+      en: "The Solón Foundation manages the house museum.",
+      zh: "故居博物馆由索隆基金会管理。",
+      qu: "Fundación Solón kay wasi museota qhawan.",
+    },
+  },
+  "munarq-team": {
+    source: "https://munarq.turismoyculturas.gob.bo/",
+    copy: {
+      es: "El Museo Nacional de Arqueología publica su programación y atiende las consultas desde su portal institucional.",
+      en: "The National Museum of Archaeology publishes its programme and handles enquiries through its institutional website.",
+      zh: "国家考古博物馆通过馆方网站发布展览安排和联系信息。",
+      qu: "Bolivia ñawpa kawsay museoq llamk’aqkuna rikuchiy pachakunata web nisqanpi willanku.",
+    },
+  },
+  "san-agustin-church": {
+    source: "https://misas.uachatec.com.mx/templo/",
+    copy: {
+      es: "La parroquia de San Agustín de La Paz se ocupa de las celebraciones del templo.",
+      en: "La Paz’s San Agustín parish oversees worship at the church.",
+      zh: "教堂礼拜活动由拉巴斯圣奥古斯丁堂区负责。",
+      qu: "La Pazpa San Agustín parroquian kay iglesiapa misankunata wakichin.",
+    },
+  },
+  "pipiripi-municipal": {
+    source: "https://lapaz.bo/agendajiwaki/instalan-una-red-de-sombra-en-el-arenero-del-museo-pipiripi/",
+    copy: {
+      es: "El Gobierno Autónomo Municipal de La Paz gestiona el espacio interactivo Pipiripi.",
+      en: "The Municipal Government of La Paz runs the Pipiripi interactive centre.",
+      zh: "皮皮里皮互动中心由拉巴斯市政府运营。",
+      qu: "La Paz llaqta kamachiy Pipiripi pukllay kitita qhawan.",
+    },
+  },
   parks: {
     source: "https://sim.lapaz.bo/anuario/2021/cuadros/html/c03/eje03/c303010302.html",
     copy: {

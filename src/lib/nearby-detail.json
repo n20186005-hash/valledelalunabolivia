@@ -729,5 +729,576 @@
       "zh": "从科塔帕塔街朝白色雕像方向走上坡路，在坚实地面停留，沿原路返回。",
       "qu": "Cotapatamanta yuraq Cristoman wichariy. Sinchi allpapi sayay, kikin ñanmanta kutiy."
     }
+  },
+  "parque-bartolina-sisa": {
+    "address": "Avenida Hernán Siles Suazo, Aranjuez",
+    "manager": "parks",
+    "related": "parque-valle-del-sol",
+    "source": "https://amun.bo/avanza-la-renovacion-del-parque-bartolina-sisa-con-una-ejecucion-fisica-que-alcanza-el-47/",
+    "background": {
+      "es": "La crecida del río La Paz dañó el parque en 2024. El municipio reconstruyó el acceso y reabrió el recinto en septiembre de 2025.",
+      "en": "The La Paz River flood damaged the park in 2024. The city rebuilt the entrance and reopened the grounds in September 2025.",
+      "zh": "2024 年拉巴斯河洪水损坏了公园。市政府重修入口，园区于 2025 年 9 月重新开放。",
+      "qu": "2024 watapi La Paz mayu hunt’aspa parkita waqllichirqan. Llaqta kamachiy punkuta musuqmanta ruraspa 2025 wata setiembre killapi kicharirqan."
+    },
+    "focus": {
+      "es": "Encuadra el tobogán multicolor desde el paseo lateral, dejando libre la salida del juego.",
+      "en": "Frame the multicoloured slide from the side path and leave its exit clear.",
+      "zh": "从侧边步道拍彩色滑梯，给滑梯出口留出空间。",
+      "qu": "Waqta ñanmanta achka llimp’iyuq lluchk’anata siq’iy; lluqsina kitita kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Busca la entrada de avenida Hernán Siles Suazo, en Aranjuez, por la vía que lleva a Mallasa.",
+      "en": "Use the entrance on Avenida Hernán Siles Suazo in Aranjuez, on the road to Mallasa.",
+      "zh": "走通往马亚萨的公路，经阿兰胡埃斯到埃尔南·西莱斯·苏亚索大道入口。",
+      "qu": "Mallasaman riq ñanpi Aranjuez Hernán Siles Suazo hatun ñanpa punkunta maskay."
+    },
+    "walk": {
+      "es": "Busca la entrada de avenida Hernán Siles Suazo, en Aranjuez, por la vía que lleva a Mallasa.",
+      "en": "Use the entrance on Avenida Hernán Siles Suazo in Aranjuez, on the road to Mallasa.",
+      "zh": "走通往马亚萨的公路，经阿兰胡埃斯到埃尔南·西莱斯·苏亚索大道入口。",
+      "qu": "Mallasaman riq ñanpi Aranjuez Hernán Siles Suazo hatun ñanpa punkunta maskay."
+    }
+  },
+  "sendero-del-aguila": {
+    "address": "Sector Amor de Dios–Següencoma, entrada del Sendero del Águila",
+    "manager": "eagle-trail",
+    "related": "parque-bartolina-sisa",
+    "source": "https://sitservicios.lapaz.bo/biodiversidad/capitulo-2-flora-y-vegetacion/",
+    "background": {
+      "es": "El camino, también llamado Thakhi Paka en aimara, forma parte del circuito ecoturístico y cultural de Mallasa.",
+      "en": "The trail, also known by its Aymara name Thakhi Paka, forms part of the Mallasa ecotourism and cultural circuit.",
+      "zh": "这条步道也以艾马拉语名称 Thakhi Paka 为人所知，是马亚萨生态文化游览线路的一部分。",
+      "qu": "Kay ñanqa aymara simipi Thakhi Paka sutiyuqmi, Mallasapa sallqa kawsay watukuy ñanninpi kashan."
+    },
+    "focus": {
+      "es": "Desde un tramo firme del sendero, usa el perfil de las crestas rojizas para componer la foto. Evita acercarte a los bordes.",
+      "en": "From a stable stretch of trail, use the outline of the red ridges to frame your photo. Stay away from the edges.",
+      "zh": "在地面坚实的步道上用红色岩脊构图，避开坡缘。",
+      "qu": "Sinchi ñanmanta puka qaqa patakunata siq’iy. Qhata kantunman ama asuychu."
+    },
+    "arrival": {
+      "es": "Usa Amor de Dios–Següencoma como referencia del acceso. Recorre solo tramos habilitados y regresa por el mismo camino.",
+      "en": "Use Amor de Dios–Següencoma as the access reference. Stay on open stretches and retrace the same route.",
+      "zh": "用阿莫尔德迪奥斯—塞圭恩科马定位入口，只走开放路段并原路返回。",
+      "qu": "Amor de Dios–Següencomata yaykunapaq maskay. Kichasqa ñankunallata puriy, kikin ñanmanta kutiy."
+    },
+    "walk": {
+      "es": "Usa Amor de Dios–Següencoma como referencia del acceso. Recorre solo tramos habilitados y regresa por el mismo camino.",
+      "en": "Use Amor de Dios–Següencoma as the access reference. Stay on open stretches and retrace the same route.",
+      "zh": "用阿莫尔德迪奥斯—塞圭恩科马定位入口，只走开放路段并原路返回。",
+      "qu": "Amor de Dios–Següencomata yaykunapaq maskay. Kichasqa ñankunallata puriy, kikin ñanmanta kutiy."
+    }
+  },
+  "parque-las-cholas": {
+    "address": "Avenida Costanera, La Florida",
+    "manager": "parks",
+    "related": "parque-bartolina-sisa",
+    "source": "https://sim.lapaz.bo/anuario/2021/cuadros/html/ca04/ca408.html",
+    "background": {
+      "es": "El inventario municipal registra Las Cholas como espacio deportivo de La Florida bajo EMAVERDE.",
+      "en": "The city inventory lists Las Cholas as a recreation site in La Florida under EMAVERDE.",
+      "zh": "市政体育设施名录将拉斯乔拉斯列为拉弗洛里达的休闲运动场地，管理单位为 EMAVERDE。",
+      "qu": "Llaqta kamachiypa qillqanpi Las Cholasqa La Floridapa pukllana kitinmi; EMAVERDE payta qhawan."
+    },
+    "focus": {
+      "es": "Desde el paseo toma una vista general de los juegos, dejando libres los accesos y respetando la privacidad de los niños.",
+      "en": "Take a wide shot of the play area from the path, keeping entrances clear and respecting children’s privacy.",
+      "zh": "从步道拍游乐区全景，避开出入口，也别把其他孩子拍进画面。",
+      "qu": "Ñanmanta pukllana pampata siq’iy; punkukunata kichasqata saqiy, wawakunata ama siq’iychu."
+    },
+    "arrival": {
+      "es": "Marca Parque Las Cholas en avenida Costanera, zona La Florida, para llegar por la entrada del parque.",
+      "en": "Set your destination to Parque Las Cholas on Avenida Costanera in La Florida for the park entrance.",
+      "zh": "导航设为拉弗洛里达区滨河大道的 Parque Las Cholas，目的地是公园入口。",
+      "qu": "La Floridapi avenida Costanera nisqapi Parque Las Cholas punkunta maskay."
+    },
+    "walk": {
+      "es": "Marca Parque Las Cholas en avenida Costanera, zona La Florida, para llegar por la entrada del parque.",
+      "en": "Set your destination to Parque Las Cholas on Avenida Costanera in La Florida for the park entrance.",
+      "zh": "导航设为拉弗洛里达区滨河大道的 Parque Las Cholas，目的地是公园入口。",
+      "qu": "La Floridapi avenida Costanera nisqapi Parque Las Cholas punkunta maskay."
+    }
+  },
+  "bosquecillo-auquisamana": {
+    "address": "Acceso norte al Bosquecillo de Auquisamaña, zona Sur",
+    "manager": "auquisamana",
+    "related": "laguna-cota-cota",
+    "source": "https://sitservicios.lapaz.bo/biodiversidad/pig-auquisamana/",
+    "background": {
+      "es": "El plan municipal de Auquisamaña integra el bosque y las laderas vecinas en una misma área protegida, con varios accesos desde los barrios del sur.",
+      "en": "The municipal plan protects the woodland and neighbouring slopes together, with several approaches from the southern neighbourhoods.",
+      "zh": "市政保护规划把林地和相邻山坡纳入同一保护区，从拉巴斯南部街区设有多处抵达线路。",
+      "qu": "Llaqta kamachiypa yuyaynin sach’a sachata qaylla qhatakunatawan kuska amachan. Uray kitikunamanta achka yaykuna ñankuna kan."
+    },
+    "focus": {
+      "es": "Desde los caminos del bosque, encuadra los árboles del primer plano con la ladera al fondo.",
+      "en": "From the woodland path, frame nearby trees against the slope behind them.",
+      "zh": "从林间步道让近处树木与远处山坡同框。",
+      "qu": "Sach’a sachapa ñanninmanta qaylla sach’akunata karu qhatawan rikch’aypi huñuy."
+    },
+    "arrival": {
+      "es": "Pide el ingreso norte al Bosquecillo de Auquisamaña y usa la entrada señalizada del recinto.",
+      "en": "Ask for the north access to Bosquecillo de Auquisamaña and use the signed entrance.",
+      "zh": "请司机送到奥基萨马尼亚林地北侧，从有标识的入口进入。",
+      "qu": "Auquisamaña sach’a sachapa chinchay punkunta maskay. Señalyuq punkumanta yaykuy."
+    }
+  },
+  "bosque-bolognia": {
+    "address": "Sector Bolognia, entre Irpavi y Cota Cota",
+    "manager": "bolognia",
+    "related": "laguna-cota-cota",
+    "source": "https://lapaz.bo/alcaldia-de-la-paz-interviene-area-protegida-en-bolognia-para-preservar-la-zona-y-paraliza-trabajos-irregulares/",
+    "background": {
+      "es": "La declaratoria municipal protege las laderas de Bolognia como patrimonio natural y paisajístico de La Paz.",
+      "en": "The municipal designation protects the Bolognia slopes as part of La Paz’s natural and landscape heritage.",
+      "zh": "拉巴斯市将博洛尼亚山坡划为市级保护区，保护当地的自然景观。",
+      "qu": "La Paz llaqta kamachiyqa Bolognia qhatakunata sallqa pacha hina amachan."
+    },
+    "focus": {
+      "es": "Desde un tramo abierto del sendero, busca el contraste entre la vegetación de la ladera y las viviendas de Irpavi.",
+      "en": "From an open stretch of trail, frame hillside vegetation against the houses of Irpavi.",
+      "zh": "在视野开阔的步道上取景，把坡上的植被和伊尔帕维的街区纳入同一画面。",
+      "qu": "Kichasqa ñanmanta qhatapa yurakunata Irpavipa wasinkunawan kuska siq’iy."
+    },
+    "arrival": {
+      "es": "Navega hacia el sector Bolognia. Mantente en los senderos habilitados y vuelve por el mismo acceso.",
+      "en": "Navigate to the Bolognia neighbourhood. Stay on open trails and return by the same approach.",
+      "zh": "先导航到博洛尼亚片区，沿开放步道游览，再从原入口返回。",
+      "qu": "Bolognia kitiman riy. Kichasqa ñankunallata puriy, kikin punkumanta kutiy."
+    }
+  },
+  "parque-gimnasio-achumani": {
+    "address": "Calles Enrique Hertzong y Julio Méndez, Meseta de Achumani",
+    "manager": "parks",
+    "related": "laguna-cota-cota",
+    "source": "https://estamosvivos.com.bo/a-disfrutar-el-doble-feriado-parques-de-la-paz-abriran-sus-puertas-para-las-familias/",
+    "background": {
+      "es": "La ciudad inauguró este parque en 2016 para reunir áreas verdes y espacios de ejercicio al aire libre en la meseta de Achumani.",
+      "en": "The city opened the park in 2016, combining green areas and outdoor exercise spaces on the Achumani plateau.",
+      "zh": "公园于 2016 年开放，把绿地和户外健身场地结合在阿丘马尼台地上。",
+      "qu": "2016 watapi llaqta kamachiy kay parkita kicharirqan; Achumani patapi q’umir kitikunata hawa kallpachana kitikunawan huñurqan."
+    },
+    "focus": {
+      "es": "Desde el paseo, encuadra los aparatos con las laderas de Achumani al fondo. Deja libre el espacio de ejercicio.",
+      "en": "From the path, frame the equipment against the Achumani slopes. Keep the exercise area clear.",
+      "zh": "从步道把健身器材与远处的阿丘马尼山坡一起拍入镜头，给锻炼的人留出空间。",
+      "qu": "Ñanmanta kallpachana imakunata Achumani qhatakunawan siq’iy. Kallpachana kitita kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Busca el cruce de Enrique Hertzong y Julio Méndez en la meseta de Achumani.",
+      "en": "Navigate to the junction of Enrique Hertzong and Julio Méndez on the Achumani plateau.",
+      "zh": "导航到阿丘马尼台地的恩里克·赫尔措恩与胡利奥·门德斯街口。",
+      "qu": "Achumani patapi Enrique Hertzong Julio Méndez ñankunapa tinkunanman riy."
+    }
+  },
+  "iglesia-san-miguel-calacoto": {
+    "address": "Calle 21 n.º 8066, Plaza San Miguel, Calacoto",
+    "manager": "san-miguel-parish",
+    "related": "jardin-japones",
+    "source": "https://misas.uachatec.com.mx/horarios-de-misa-la-paz-bolivia/zona/sur/",
+    "background": {
+      "es": "La parroquia de San Miguel Arcángel es un punto de reunión de la zona Sur. La plaza abre un espacio entre la iglesia y las calles comerciales de Calacoto.",
+      "en": "San Miguel Arcángel parish is a gathering place in southern La Paz. Its square opens up a space between the church and Calacoto’s shopping streets.",
+      "zh": "圣弥额尔堂区是拉巴斯南部的社区聚会点。教堂前的广场把礼拜空间与卡拉科托的商业街分开。",
+      "qu": "San Miguel Arcángel parroquia La Pazpa urayninpi huñunakuypaq kiti. Kanchanqa yupaychana wasita Calacoto qhatu ñankunamanta t’aqan."
+    },
+    "focus": {
+      "es": "Haz la foto desde la plaza para abarcar la fachada. Si hay misa, deja libre el acceso.",
+      "en": "Photograph the façade from the square. During Mass, keep the entrance clear.",
+      "zh": "站在广场上拍完整立面，弥撒期间给教堂入口留出通道。",
+      "qu": "Kanchamanta wasipa ñawpanta rikch’ay. Misa kaptinqa punkuta kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Pon Calle 21 n.º 8066, Plaza San Miguel, Calacoto, como destino.",
+      "en": "Set your destination to 8066 Calle 21, Plaza San Miguel, Calacoto.",
+      "zh": "把目的地设为卡拉科托圣弥额尔广场、21 街 8066 号。",
+      "qu": "Calacoto, San Miguel kancha, Calle 21 nisqa 8066 wasiman riy."
+    }
+  },
+  "penones-aranjuez": {
+    "address": "Carretera a Mallasa, sector de escalada El Peñón, Aranjuez",
+    "manager": "aranjuez-area",
+    "related": "sendero-del-aguila",
+    "source": "https://www.mountainproject.com/area/110175503/valle-de-aranjuez",
+    "background": {
+      "es": "Los peñones integran el corredor de aventura de Mallasa. El Peñón es un sector de escalada de Aranjuez.",
+      "en": "The outcrops form part of the Mallasa adventure corridor. El Peñón is one of the Aranjuez climbing sectors.",
+      "zh": "这些岩峰属于马亚萨户外游览走廊，El Peñón 是阿兰胡埃斯的一个攀岩区。",
+      "qu": "Kay qaqakunaqa Mallasapa aventura ñanninpi kanku. El Peñónqa Aranjuezpi qaqaman siqana kitimi."
+    },
+    "focus": {
+      "es": "Quédate en el acceso habilitado para observar las paredes. Respeta a los escaladores y mantente fuera de la base de las vías.",
+      "en": "View the cliffs from the open approach. Give climbers room and stay clear of the base of climbing routes.",
+      "zh": "在开放入口一侧观察岩壁，给攀岩者留空间，避开攀岩线路下方。",
+      "qu": "Kichasqa yaykunamanta qaqakunata qhaway. Qaqaman siqaqkunapa ñanninta ama hark’aychu."
+    },
+    "arrival": {
+      "es": "Usa como destino: Carretera a Mallasa, sector de escalada El Peñón, Aranjuez.",
+      "en": "Set your destination to Carretera a Mallasa, sector de escalada El Peñón, Aranjuez.",
+      "zh": "导航目的地设为：Carretera a Mallasa, sector de escalada El Peñón, Aranjuez。",
+      "qu": "Kay yaykuna kitita maskay: Carretera a Mallasa, sector de escalada El Peñón, Aranjuez."
+    }
+  },
+  "mirador-alto-seguencoma": {
+    "address": "Barrio Alto Següencoma, macrodistrito Sur",
+    "manager": "civic",
+    "related": "parque-bartolina-sisa",
+    "source": "https://lapaz.bo/turismo/sur-mirador-de-alto-seguencoma/",
+    "background": {
+      "es": "El mirador figura en el inventario municipal y permite ver barrios del sur como Calacoto y Alto Obrajes.",
+      "en": "Listed by the city, the lookout overlooks southern neighbourhoods including Calacoto and Alto Obrajes.",
+      "zh": "观景台列入市政名录，可俯看卡拉科托和上奥布拉赫斯等南区街区。",
+      "qu": "Llaqta kamachiypa qillqanpi kay qhawana kashan. Kaymanta Calacoto Alto Obrajes kitikunata rikunki."
+    },
+    "focus": {
+      "es": "Usa el área del mirador para fotografiar el relieve. Compara las casas de la ladera con la silueta de la Muela del Diablo al fondo.",
+      "en": "Photograph the valley from the viewing area, using the hillside houses to frame the distant Devil’s Tooth.",
+      "zh": "从观景区把山坡房屋与远处的魔鬼之牙纳入同一画面。",
+      "qu": "Qhawana kitimanta qhata wasikunata karu Muela del Diablo urquwan kuska siq’iy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Barrio Alto Següencoma, macrodistrito Sur.",
+      "en": "Set your destination to Barrio Alto Següencoma, macrodistrito Sur.",
+      "zh": "导航目的地设为：Barrio Alto Següencoma, macrodistrito Sur。",
+      "qu": "Kay yaykuna kitita maskay: Barrio Alto Següencoma, macrodistrito Sur."
+    }
+  },
+  "laguna-pacajes": {
+    "address": "Comunidad Pacajes, municipio de Achocalla",
+    "manager": "achocalla",
+    "related": "parque-valle-del-sol",
+    "source": "https://achocalla.com.bo/",
+    "background": {
+      "es": "La laguna de Pacajes es la mayor de Achocalla y forma parte de la oferta recreativa del municipio.",
+      "en": "Pacajes is the larger lagoon in Achocalla and is part of the municipality’s recreation offering.",
+      "zh": "帕卡赫斯湖是阿乔卡亚较大的湖泊，也是当地的游憩点。",
+      "qu": "Pacajesqa Achocallapa aswan hatun quchanmi, llaqta samana kitikunaman yapakun."
+    },
+    "focus": {
+      "es": "Quédate en la orilla pública para fotografiar los botes y el paisaje de alrededor.",
+      "en": "Stay on the public shore for photographs of the boats and surrounding landscape.",
+      "zh": "在公共岸边取景，把湖上的小船和周围山坡一起拍进去。",
+      "qu": "Llapa runapa qucha patanpi kay, barcukuna muyuriq kitikunata siq’iy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Comunidad Pacajes, municipio de Achocalla.",
+      "en": "Set your destination to Comunidad Pacajes, municipio de Achocalla.",
+      "zh": "导航目的地设为：Comunidad Pacajes, municipio de Achocalla。",
+      "qu": "Kay yaykuna kitita maskay: Comunidad Pacajes, municipio de Achocalla."
+    },
+    "locality": "Achocalla"
+  },
+  "estacion-irpavi": {
+    "address": "Avenida Rafael Pabón y calle 12 de Calacoto",
+    "manager": "teleferico",
+    "related": "iglesia-san-miguel-calacoto",
+    "source": "https://www.miteleferico.bo/lineas/linea-verde",
+    "background": {
+      "es": "La estación Irpawi conecta Calacoto con el corredor de la Línea Verde de Mi Teleférico.",
+      "en": "Irpawi station links Calacoto to Mi Teleférico’s Green Line corridor.",
+      "zh": "伊尔帕维站把卡拉科托接入 Mi Teleférico 的绿线。",
+      "qu": "Irpawi sayanaqa Calacotota Mi Teleféricopa q’umir ñanninwan tinkuchin."
+    },
+    "focus": {
+      "es": "Desde la zona peatonal, fotografía el nombre de la estación y la dirección de los cables antes de entrar.",
+      "en": "From the pedestrian area, frame the station name with the cables before you enter.",
+      "zh": "进站前从行人通道把站名和缆索一起拍进画面。",
+      "qu": "Chaki ñanmanta sayanapa sutinta cablekunawan kuska siq’iy, manaraq yaykuspa."
+    },
+    "arrival": {
+      "es": "Usa como destino: Avenida Rafael Pabón y calle 12 de Calacoto.",
+      "en": "Set your destination to Avenida Rafael Pabón y calle 12 de Calacoto.",
+      "zh": "导航目的地设为：Avenida Rafael Pabón y calle 12 de Calacoto。",
+      "qu": "Kay yaykuna kitita maskay: Avenida Rafael Pabón y calle 12 de Calacoto."
+    }
+  },
+  "mirador-jacha-kollo": {
+    "address": "Calle 3 de Mayo, Alto Villa Nuevo Potosí",
+    "manager": "civic",
+    "related": "faro-murillo",
+    "source": "https://sim.lapaz.bo/anuario/2021/cuadros/html/ca04/ca404.html",
+    "background": {
+      "es": "El plano municipal ubica Jach’a Kollo en la parte alta de Villa Nuevo Potosí y delimita su campo visual.",
+      "en": "The municipal plan places Jach’a Kollo in upper Villa Nuevo Potosí and maps its sightlines.",
+      "zh": "市政规划把观景台定位在上新波托西，并标出观景视域。",
+      "qu": "Llaqta kamachiypa llimp’in Jach’a Kollota Villa Nuevo Potosí hanaqninpi churan, mayman qhawakun chaytapas rikuchin."
+    },
+    "focus": {
+      "es": "En el punto de observación utiliza las viviendas de primer plano para mostrar la profundidad del valle.",
+      "en": "Use the nearby houses from the lookout to convey the depth of the valley.",
+      "zh": "从观景点以近处房屋为前景，表现谷地的纵深。",
+      "qu": "Qhawanamanta qaylla wasikunata ñawpaqman churaspa wayq’upa ukhunta rikuchiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle 3 de Mayo, Alto Villa Nuevo Potosí.",
+      "en": "Set your destination to Calle 3 de Mayo, Alto Villa Nuevo Potosí.",
+      "zh": "导航目的地设为：Calle 3 de Mayo, Alto Villa Nuevo Potosí。",
+      "qu": "Kay yaykuna kitita maskay: Calle 3 de Mayo, Alto Villa Nuevo Potosí."
+    }
+  },
+  "plaza-san-pedro": {
+    "address": "Plaza Sucre, barrio San Pedro",
+    "manager": "civic",
+    "related": "iglesia-san-pedro",
+    "source": "https://lapaz.bo/desinfectaran-y-desratizaran-plaza-sucre-de-san-pedro-para-precautelar-la-salud-ciudadana-21/",
+    "background": {
+      "es": "También llamada Plaza San Pedro, la plaza articula el barrio en torno a la iglesia y al monumento a Sucre.",
+      "en": "Also known as Plaza San Pedro, the square connects the neighbourhood around its church and Sucre monument.",
+      "zh": "这里也叫圣佩德罗广场，教堂和苏克雷纪念像是街区的两个地标。",
+      "qu": "San Pedro kancha nisqapas, iglesiata Sucrepa rikch’aynintawan kiti runakunapaq huñun."
+    },
+    "focus": {
+      "es": "Desde uno de los senderos interiores, encuadra el monumento entre los árboles.",
+      "en": "Frame the monument between the trees from one of the paths inside the square.",
+      "zh": "从广场内部步道取景，让树木衬托纪念像。",
+      "qu": "Kancha ukhu ñanmanta sach’akunapa chawpinpi rikch’ayta siq’iy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Plaza Sucre, barrio San Pedro.",
+      "en": "Set your destination to Plaza Sucre, barrio San Pedro.",
+      "zh": "导航目的地设为：Plaza Sucre, barrio San Pedro。",
+      "qu": "Kay yaykuna kitita maskay: Plaza Sucre, barrio San Pedro."
+    }
+  },
+  "iglesia-san-pedro": {
+    "address": "Calle Colombia y General Gonzales, Plaza Sucre",
+    "manager": "san-pedro-parish",
+    "related": "plaza-san-pedro",
+    "source": "https://misas.uachatec.com.mx/horarios-de-misa-la-paz-bolivia/",
+    "background": {
+      "es": "El templo da nombre al barrio de San Pedro y se abre a la plaza del mismo sector.",
+      "en": "The church gives its name to the San Pedro neighbourhood and faces the district square.",
+      "zh": "教堂与圣佩德罗街区同名，正对街区广场。",
+      "qu": "San Pedro kitiqa kay yupaychana wasipa sutinta apanku, wasipas kanchaman qhawan."
+    },
+    "focus": {
+      "es": "Observa el conjunto desde la plaza y deja despejado el acceso durante los servicios religiosos.",
+      "en": "Look at the church from the square and leave the entrance clear during services.",
+      "zh": "从广场看教堂整体，礼拜期间给出入口留出通道。",
+      "qu": "Kanchamanta iglesiata qhaway, misa kaptinqa punkuta kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Colombia y General Gonzales, Plaza Sucre.",
+      "en": "Set your destination to Calle Colombia y General Gonzales, Plaza Sucre.",
+      "zh": "导航目的地设为：Calle Colombia y General Gonzales, Plaza Sucre。",
+      "qu": "Kay yaykuna kitita maskay: Calle Colombia y General Gonzales, Plaza Sucre."
+    }
+  },
+  "mercado-rodriguez": {
+    "address": "Calle Rodríguez, zona Belén",
+    "manager": "civic",
+    "related": "plaza-san-pedro",
+    "source": "https://sitservicios.lapaz.bo/mapas/abasto/",
+    "background": {
+      "es": "El directorio municipal de abasto sitúa el mercado en la zona Belén. El comercio se extiende a las calles del entorno.",
+      "en": "The city’s market directory places it in Belén, with trading extending into the surrounding streets.",
+      "zh": "市政市场名录把这里列在贝伦区，摊贩交易也延伸至周围街道。",
+      "qu": "Llaqta qhatu qillqanqa kayta Belén kitipi churan. Qhatuqa qaylla ñankunaman mast’akun."
+    },
+    "focus": {
+      "es": "Recorre una cuadra de puestos y pide permiso antes de fotografiar a los vendedores.",
+      "en": "Walk one block of stalls and ask before taking photos of vendors.",
+      "zh": "沿摊位走一个街区，拍摄摊主前先征得同意。",
+      "qu": "Huk cuadra qhatukunanta puriy; qhatuqkunata siq’inapaq ñawpaqta tapuy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Rodríguez, zona Belén.",
+      "en": "Set your destination to Calle Rodríguez, zona Belén.",
+      "zh": "导航目的地设为：Calle Rodríguez, zona Belén。",
+      "qu": "Kay yaykuna kitita maskay: Calle Rodríguez, zona Belén."
+    }
+  },
+  "museo-coca": {
+    "address": "Calle Linares 906",
+    "manager": "coca-institute",
+    "related": "mercado-de-las-brujas",
+    "source": "https://lapaz.bo/turismo/cotahuma/",
+    "background": {
+      "es": "El museo vincula la historia de la coca con las prácticas y la vida cotidiana de los Andes.",
+      "en": "The museum connects the history of coca to everyday life and cultural practices in the Andes.",
+      "zh": "展览把古柯叶的历史放在安第斯地区的日常生活和文化习俗中介绍。",
+      "qu": "Museoqa kuka ñawpa kawsayninta Andeskuna sapa punchaw kawsayninwan tinkuchin."
+    },
+    "focus": {
+      "es": "Reserva un momento para leer las cartelas y pregunta en recepción antes de fotografiar las salas.",
+      "en": "Leave time to read the labels and ask at reception before photographing the galleries.",
+      "zh": "留点时间看展签，拍展厅前先在接待处问清楚。",
+      "qu": "Willakuy qillqakunata ñawiriy, ukhu kitikunata siq’inapaq punkupi tapuy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Linares 906.",
+      "en": "Set your destination to Calle Linares 906.",
+      "zh": "导航目的地设为：Calle Linares 906。",
+      "qu": "Kay yaykuna kitita maskay: Calle Linares 906."
+    }
+  },
+  "casa-museo-solon": {
+    "address": "Avenida Ecuador 2517, casi Belisario Salinas, Sopocachi",
+    "manager": "solon-foundation",
+    "related": "el-monticulo",
+    "source": "https://fundacionsolon.org/circuito-solon-xvii-larga-noche-de-museos/",
+    "background": {
+      "es": "Walter Solón adquirió la casa en 1964. El museo conserva parte del legado del pintor y muralista boliviano.",
+      "en": "Walter Solón acquired the house in 1964. The museum preserves part of the Bolivian painter and muralist’s legacy.",
+      "zh": "沃尔特·索隆于 1964 年买下这座房子。博物馆保存了这位玻利维亚画家和壁画家留下的部分作品。",
+      "qu": "Walter Solónqa 1964 watapi wasita rantirqan. Museoqa Bolivia llimp’iqpa llamk’ayninkunata waqaychan."
+    },
+    "focus": {
+      "es": "En la avenida Ecuador, localiza el número 2517. Dentro, pregunta qué salas y exposiciones puedes visitar.",
+      "en": "On Avenida Ecuador, look for number 2517. Inside, ask which rooms and exhibitions are open to visitors.",
+      "zh": "在厄瓜多尔大道找 2517 号，进门后询问当天开放的房间和展览。",
+      "qu": "Ecuador ñanpi 2517 yupayta maskay. Ukhupi mayqin rikuchinakuna kichasqa kashanku chayta tapuy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Avenida Ecuador 2517, casi Belisario Salinas, Sopocachi.",
+      "en": "Set your destination to Avenida Ecuador 2517, casi Belisario Salinas, Sopocachi.",
+      "zh": "导航目的地设为：Avenida Ecuador 2517, casi Belisario Salinas, Sopocachi。",
+      "qu": "Kay yaykuna kitita maskay: Avenida Ecuador 2517, casi Belisario Salinas, Sopocachi."
+    }
+  },
+  "munarq": {
+    "address": "Calle Tiahuanacu 93, esquina Federico Zuazo",
+    "manager": "munarq-team",
+    "related": "prado-paceno",
+    "source": "https://munarq.turismoyculturas.gob.bo/contacto/",
+    "background": {
+      "es": "Sus colecciones incluyen piezas del horizonte Tiwanaku con procedencias registradas en distintas regiones de Bolivia.",
+      "en": "Its collections include objects from the Tiwanaku horizon with recorded origins in different parts of Bolivia.",
+      "zh": "馆藏包括蒂瓦纳库时期的文物，并标明它们在玻利维亚各地的出土地。",
+      "qu": "Museopa waqaychasqa imankunapi Tiwanaku pachamanta, Boliviapa huk huk suyunkunamanta imakuna kan."
+    },
+    "focus": {
+      "es": "Lee la procedencia de cada pieza antes de comparar materiales y formas entre vitrinas.",
+      "en": "Read each object’s provenance before comparing materials and shapes across cases.",
+      "zh": "先看展签上的出土地，再对比不同展柜里器物的材质和形态。",
+      "qu": "Sapa imapa maymanta kasqanta ñawiriy; chaymanta imawan rurasqa, imayna nisqata tupachiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Tiahuanacu 93, esquina Federico Zuazo.",
+      "en": "Set your destination to Calle Tiahuanacu 93, esquina Federico Zuazo.",
+      "zh": "导航目的地设为：Calle Tiahuanacu 93, esquina Federico Zuazo。",
+      "qu": "Kay yaykuna kitita maskay: Calle Tiahuanacu 93, esquina Federico Zuazo."
+    }
+  },
+  "terminal-de-buses": {
+    "address": "Avenida Perú, acceso principal de la Terminal de Buses",
+    "manager": "civic",
+    "related": "estacion-central",
+    "source": "https://lapaz.bo/alcalde-entrega-restauracion-de-la-historica-fachada-de-la-terminal-de-buses-que-recupero-su-color-original/",
+    "background": {
+      "es": "El municipio restauró la fachada histórica y recuperó su esquema de color. La terminal sigue funcionando como estación de autobuses.",
+      "en": "The city restored the historic façade and its colour scheme. The terminal remains a working bus station.",
+      "zh": "市政府修复了车站历史立面并恢复原有配色，这里仍是正常运营的长途汽车站。",
+      "qu": "Llaqta kamachiyqa ñawpa wasipa ñawpanta allicharqan, ñawpa llimp’inkunata kutichirqan. Kunanpas antawa sayana hina llamk’an."
+    },
+    "focus": {
+      "es": "Usa la acera pública para fotografiar el frente. Mantén libres las puertas donde circulan pasajeros.",
+      "en": "Photograph the front from the public pavement and keep passenger entrances clear.",
+      "zh": "在公共行人道拍正立面，为进出站旅客留出通行空间。",
+      "qu": "Chaki ñanmanta wasipa ñawpanta siq’iy. Puriqkunapa yaykunankunata kichasqata saqiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Avenida Perú, acceso principal de la Terminal de Buses.",
+      "en": "Set your destination to Avenida Perú, acceso principal de la Terminal de Buses.",
+      "zh": "导航目的地设为：Avenida Perú, acceso principal de la Terminal de Buses。",
+      "qu": "Kay yaykuna kitita maskay: Avenida Perú, acceso principal de la Terminal de Buses."
+    }
+  },
+  "estacion-central": {
+    "address": "Avenida Manco Cápac, exestación de ferrocarriles",
+    "manager": "teleferico",
+    "related": "terminal-de-buses",
+    "source": "https://www.miteleferico.bo/lineas/linea-roja",
+    "background": {
+      "es": "Taypi Uta reutiliza el emplazamiento de la antigua estación ferroviaria y hoy conecta La Paz con El Alto por la Línea Roja.",
+      "en": "Taypi Uta occupies the former railway site and now links La Paz and El Alto by the Red Line.",
+      "zh": "中央站利用旧铁路车站所在地，今天的红线由此连接拉巴斯与埃尔阿尔托。",
+      "qu": "Taypi Utaqa ñawpa tren sayananpa kitinmi. Puka wayra antawañan La Pazta El Altowan tinkuchin."
+    },
+    "focus": {
+      "es": "Distingue los accesos del teleférico desde la explanada y ten lista la tarifa antes de cruzar el control.",
+      "en": "Locate the cable car doors from the forecourt and have your fare ready before the gates.",
+      "zh": "先在站前辨认缆车入口，过闸机前备好车费。",
+      "qu": "Kancha ñawpanmanta wayra antawapa punkunta tariy. Punkuta manaraq chimpaspa qullqita wakichiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Avenida Manco Cápac, exestación de ferrocarriles.",
+      "en": "Set your destination to Avenida Manco Cápac, exestación de ferrocarriles.",
+      "zh": "导航目的地设为：Avenida Manco Cápac, exestación de ferrocarriles。",
+      "qu": "Kay yaykuna kitita maskay: Avenida Manco Cápac, exestación de ferrocarriles."
+    }
+  },
+  "iglesia-san-agustin": {
+    "address": "Calle Mercado 1266, junto a plaza Emilio Villanueva",
+    "manager": "san-agustin-church",
+    "related": "plaza-murillo",
+    "source": "https://lapaz.bolivialocal.net/lugar/templo-de-san-agustin",
+    "background": {
+      "es": "El templo figura en el inventario turístico del municipio como una de las iglesias del centro histórico.",
+      "en": "The city tourism inventory lists the church among the historic centre’s religious sites.",
+      "zh": "市政旅游名录把圣奥古斯丁教堂列为历史中心的宗教景点之一。",
+      "qu": "Llaqta watukuy qillqan kay iglesiata ñawpa llaqta chawpipi yupaychana kitikunaman churan."
+    },
+    "focus": {
+      "es": "Mira la fachada desde un tramo de acera que no interrumpa el paso de los vecinos.",
+      "en": "View the façade from a spot on the pavement that leaves room for passers-by.",
+      "zh": "在不妨碍行人的位置看教堂立面。",
+      "qu": "Chaki ñanpi runakunapa purinanta mana hark’aspa wasipa ñawpanta qhaway."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Mercado, entre Ayacucho y Colón.",
+      "en": "Set your destination to Calle Mercado, entre Ayacucho y Colón.",
+      "zh": "导航目的地设为：Calle Mercado, entre Ayacucho y Colón。",
+      "qu": "Kay yaykuna kitita maskay: Calle Mercado, entre Ayacucho y Colón."
+    }
+  },
+  "jardin-botanico": {
+    "address": "Calle Lucas Jaimes, esquina Nicaragua, Miraflores",
+    "manager": "parks",
+    "related": "laikakota",
+    "source": "https://www.museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/GuiaAmericaLatinaEspanhol.pdf#page=40",
+    "background": {
+      "es": "El jardín municipal cultiva especies de distintas partes de Bolivia y del exterior en sus áreas de exhibición.",
+      "en": "The municipal garden grows plants from different parts of Bolivia and abroad in its display areas.",
+      "zh": "市立植物园的展示区栽种了来自玻利维亚各地及国外的植物。",
+      "qu": "Llaqta yurakuna kanchapi Bolivia huk huk suyunkunamanta, hawa suyukunamantapas yurakuna wiñachinku."
+    },
+    "focus": {
+      "es": "Usa los senderos para acercarte a las etiquetas y toma las fotos sin salir de ellos.",
+      "en": "Use the paths to get close to plant labels and take photos without stepping into the beds.",
+      "zh": "沿步道靠近植物标牌，从步道上拍摄，不踩进种植区。",
+      "qu": "Ñankunamanta yurakunapa qillqankunata asuy; ñanmanta mana lluqsispa siq’iy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Calle Lucas Jaimes, esquina Nicaragua, Miraflores.",
+      "en": "Set your destination to Calle Lucas Jaimes, esquina Nicaragua, Miraflores.",
+      "zh": "导航目的地设为：Calle Lucas Jaimes, esquina Nicaragua, Miraflores。",
+      "qu": "Kay yaykuna kitita maskay: Calle Lucas Jaimes, esquina Nicaragua, Miraflores."
+    }
+  },
+  "pipiripi": {
+    "address": "Avenida del Ejército, frente al Mirador Laikakota",
+    "manager": "pipiripi-municipal",
+    "related": "laikakota",
+    "source": "https://lapaz.bo/agendajiwaki/instalan-una-red-de-sombra-en-el-arenero-del-museo-pipiripi/",
+    "background": {
+      "es": "Pipiripi es el espacio municipal Memoria y Futuro. Sus áreas de juego incluyen un arenero para niños.",
+      "en": "Pipiripi is the city’s Memoria y Futuro interactive space. Its play areas include a children’s sandpit.",
+      "zh": "皮皮里皮是市立「记忆与未来」互动空间，儿童活动区设有沙坑。",
+      "qu": "Pipiripiqa llaqta kamachiypa Memoria y Futuro kitinmi. Wawakunapa t’iwu pukllananpas kan."
+    },
+    "focus": {
+      "es": "Pregunta al entrar qué actividades están disponibles, y reserva tiempo para el espacio exterior si viajas con niños.",
+      "en": "Ask at the entrance which activities are available and leave time for the outdoor space if visiting with children.",
+      "zh": "入馆先问当天有哪些活动，带孩子的话给户外区留点时间。",
+      "qu": "Punkupi kunaq punchaw ima ruwanakuna kan chayta tapuy. Wawakunawan kaspayki hawapi pukllanapaq pachata saqiy."
+    },
+    "arrival": {
+      "es": "Usa como destino: Avenida del Ejército, frente al Mirador Laikakota.",
+      "en": "Set your destination to Avenida del Ejército, frente al Mirador Laikakota.",
+      "zh": "导航目的地设为：Avenida del Ejército, frente al Mirador Laikakota。",
+      "qu": "Kay yaykuna kitita maskay: Avenida del Ejército, frente al Mirador Laikakota."
+    }
   }
 }

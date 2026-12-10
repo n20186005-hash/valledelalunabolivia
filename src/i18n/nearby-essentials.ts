@@ -107,10 +107,10 @@ const profiles = {
   },
 } satisfies Record<string, Profile>;
 
-const trails = new Set(["valle-de-las-animas", "muela-del-diablo"]);
-const gardens = new Set(["jardin-japones", "laguna-cota-cota", "parque-valle-del-sol", "parque-urbano-central"]);
-const lookouts = new Set(["killi-killi", "el-monticulo", "laikakota", "faro-murillo"]);
-const churches = new Set(["catedral-metropolitana", "basilica-san-francisco", "iglesia-santo-domingo"]);
+const trails = new Set(["valle-de-las-animas", "muela-del-diablo", "sendero-del-aguila", "bosquecillo-auquisamana", "bosque-bolognia", "penones-aranjuez", "laguna-pacajes"]);
+const gardens = new Set(["jardin-japones", "laguna-cota-cota", "parque-valle-del-sol", "parque-urbano-central", "parque-bartolina-sisa", "parque-las-cholas", "parque-gimnasio-achumani", "jardin-botanico"]);
+const lookouts = new Set(["killi-killi", "el-monticulo", "laikakota", "faro-murillo", "mirador-alto-seguencoma", "mirador-jacha-kollo"]);
+const churches = new Set(["catedral-metropolitana", "basilica-san-francisco", "iglesia-santo-domingo", "iglesia-san-miguel-calacoto", "iglesia-san-pedro", "iglesia-san-agustin"]);
 
 export function nearbyEssentials(place: Place, locale: NearbyLocale) {
   const p = position[locale];
@@ -126,7 +126,7 @@ export function nearbyEssentials(place: Place, locale: NearbyLocale) {
     : theatreOrStadium ? profiles.events
     : slug === "mallasa-zoologico" ? profiles.biopark
     : slug.startsWith("mercado-") ? profiles.market
-    : slug.startsWith("museo-") || ["musef", "tambo-quirquincho", "casa-murillo"].includes(slug) ? profiles.museum
+    : slug.startsWith("museo-") || ["musef", "tambo-quirquincho", "casa-murillo", "munarq", "pipiripi", "casa-museo-solon"].includes(slug) ? profiles.museum
     : profiles.square;
   const stay: Words = place.zone === "Sur" || place.zone === "Mallasa"
     ? ["Calacoto o San Miguel son buenas bases para agrupar esta visita con Mallasa y Cota Cota. Elige alojamiento con acceso sencillo a un punto de recogida.", "Use Calacoto or San Miguel as a base for combining this visit with Mallasa and Cota Cota. Look for lodging with an easy pickup point.", "想把这里和马亚萨、科塔科塔排在同一天，可以住卡拉科托或圣米格尔，优先选门口方便上车的住处。", "Calacoto utaq San Miguelpi samay; chaymanta Mallasa Cota Cotawan kuska watukuy. Antawaman facil siqana samana wasita akllay."]
