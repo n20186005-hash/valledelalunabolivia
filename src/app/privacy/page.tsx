@@ -53,6 +53,9 @@ export default function PrivacyPage() {
           <p style={{ lineHeight: "1.8", color: "var(--color-earth-soft)" }}>
             我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。
           </p>
+          <p id="affiliate-bookings" style={{ lineHeight: "1.8", color: "var(--color-earth-soft)", marginTop: "1rem" }}>
+            点击联盟链接后，你会前往 Viator，由 Viator 处理预订和付款。Viator 可能使用 Cookie 和链接中的参数识别推广来源。详情见 <a href="https://www.viator.com/support/privacyPolicy" style={{ textDecoration: "underline" }}>Viator 的隐私与 Cookie 声明</a>。
+          </p>
         </section>
 
         <section style={{ marginBottom: "2rem" }}>

@@ -1,0 +1,48 @@
+.tour {
+  background: color-mix(in srgb, var(--color-gold) 13%, var(--color-cream));
+  padding: clamp(1rem, 3vw, 1.75rem);
+}
+
+.tour p + p {
+  margin-top: .5rem;
+}
+
+.tour .disclosure {
+  margin-block: .875rem .5rem;
+}
+
+.tour .action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  min-width: 280px;
+  max-width: 100%;
+  padding: .625rem 1rem;
+  margin-bottom: .625rem;
+  border-radius: .45rem;
+  background: #2d5a27;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+}
+
+.tour .action:hover {
+  background: #21461e;
+  text-decoration: underline;
+}
+
+.tour .action:focus-visible {
+  outline: 3px solid var(--color-deep);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .tour .action {
+    width: 100%;
+    min-width: 0;
+  }
+}

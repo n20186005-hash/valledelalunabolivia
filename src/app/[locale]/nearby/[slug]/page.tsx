@@ -6,10 +6,14 @@ import { nearbyEssentials } from "@/i18n/nearby-essentials";
 import { visitorPlan } from "@/i18n/nearby-planning";
 import { detailCopy, operatorFor } from "@/i18n/nearby-operators";
 import { nearbyCopy } from "@/i18n/nearby-copy";
+import { plazaMurilloTour } from "@/i18n/plaza-murillo-tour";
 import { isNearbyLocale, nearbyAlternates, nearbyDetails, nearbyPath, nearbyPhotos, nearbyPlaces, nearbyRatings, placeAddress, placeDirections, placeMap, placeQuery, placeTourism } from "@/lib/nearby";
 import { nearbyVisit } from "@/lib/nearby-visit";
 import { absoluteUrl } from "@/site-config";
 import { Guide, PlaceCards } from "../Guide";
+import styles from "./plaza-murillo-tour.module.css";
+
+const plazaMurilloTourUrl = "https://www.viator.com/en-CA/tours/La-Paz/City-Tour-La-Paz/d5027-149664P2?pid=P00339361&mcid=42383&medium=link&campaign=valledelalunabolivia";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -87,6 +91,11 @@ export default async function NearbyPlace(props: Props) {
     questions.push(extraFaq[0]);
     answers.push(extraFaq[1]);
   }
+  const tour = place.slug === "plaza-murillo" ? plazaMurilloTour[locale] : null;
+  for (const [question, answer] of tour?.faq ?? []) {
+    questions.push(question);
+    answers.push(answer);
+  }
   const schema = {
     "@context": "https://schema.org", "@type": "TouristAttraction",
     name, description, url, hasMap: map,
@@ -101,6 +110,17 @@ export default async function NearbyPlace(props: Props) {
         {rating ? <a href={rating.url}>{ratingLabel}</a> : <a href={map}>{t.reviews}</a>}
       </>}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      {tour && (
+        <section className={`nearby-info ${styles.tour}`} aria-labelledby="plaza-murillo-tour">
+          <h2 id="plaza-murillo-tour" className="section-title">{tour.title}</h2>
+          <p>{tour.itinerary}</p>
+          <p><strong>{tour.independent}</strong></p>
+          <p id="plaza-murillo-disclosure" className={styles.disclosure}>{tour.disclosure}</p>
+          <a className={styles.action} href={plazaMurilloTourUrl} rel="sponsored"
+            aria-describedby="plaza-murillo-disclosure">{tour.action}</a>
+          <p><a href="https://www.viator.com/support/privacyPolicy">{tour.privacy}</a></p>
+        </section>
+      )}
       <section className="nearby-info" aria-labelledby="nearby-management">
         <h2 id="nearby-management" className="section-title">{copy.about} {name}</h2>
         <p><strong>{copy.manager}</strong> · {manager}</p>
